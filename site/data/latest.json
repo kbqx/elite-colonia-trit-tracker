@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T23:01:00.000Z",
+  "generatedAt": "2026-11-28T23:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1811,7 +1811,7 @@
       "typeLabel": "Settlement",
       "maxPad": "S",
       "distanceLy": 8.62460370466377,
-      "arrivalLs": 1732.684624,
+      "arrivalLs": 1729.754968,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57414,
@@ -3491,12 +3491,12 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 10.2365097964345,
-      "arrivalLs": 2423.672746,
+      "arrivalLs": 2423.586385,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53747,
       "demand": 36,
-      "marketUpdatedAt": "2026-11-28T17:34:12.000Z"
+      "marketUpdatedAt": "2026-11-28T22:48:24.000Z"
     },
     {
       "id": "3709873152",
@@ -5188,24 +5188,6 @@
       "marketUpdatedAt": "2026-01-06T06:00:57.000Z"
     },
     {
-      "id": "3712336896",
-      "station": "PAN I PANI",
-      "callsign": "W5W-05G",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Luchtaine",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 19.6307963175848,
-      "arrivalLs": 0,
-      "buyPrice": 52229,
-      "supply": 738,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2026-04-09T20:51:02.000Z"
-    },
-    {
       "id": "128791778",
       "station": "Neugebauer Mines",
       "system": "Luchtaine",
@@ -5213,7 +5195,7 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1504.175124,
+      "arrivalLs": 1503.17359,
       "buyPrice": 53317,
       "supply": 292,
       "sellPrice": 52222,
@@ -5237,6 +5219,24 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-09-21T17:15:48.000Z"
+    },
+    {
+      "id": "3712336896",
+      "station": "PAN I PANI",
+      "callsign": "W5W-05G",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Luchtaine",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 19.6307963175848,
+      "arrivalLs": 0,
+      "buyPrice": 52229,
+      "supply": 738,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2026-04-09T20:51:02.000Z"
     },
     {
       "id": "3714797824",
