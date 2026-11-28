@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T18:01:00.000Z",
+  "generatedAt": "2026-11-28T18:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -403,21 +403,6 @@
       "marketUpdatedAt": "2026-10-26T00:37:19.000Z"
     },
     {
-      "id": "3810706944",
-      "station": "Diawara Biochemical Facility",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "S",
-      "distanceLy": 0,
-      "arrivalLs": 1495.651987,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53781,
-      "demand": 164,
-      "marketUpdatedAt": "2026-11-22T23:04:04.000Z"
-    },
-    {
       "id": "3810709760",
       "station": "Bak Industrial Facility",
       "system": "Colonia",
@@ -523,21 +508,6 @@
       "marketUpdatedAt": "2026-10-26T19:34:00.000Z"
     },
     {
-      "id": "3810707968",
-      "station": "Loeffler Synthetics Silo",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 3736.59437,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 60682,
-      "demand": 777,
-      "marketUpdatedAt": "2026-11-28T14:06:54.000Z"
-    },
-    {
       "id": "3702707200",
       "station": "Fool's Hope",
       "callsign": "N5N-14F",
@@ -554,6 +524,36 @@
       "sellPrice": 154206,
       "demand": 1000,
       "marketUpdatedAt": "2026-11-16T01:18:52.000Z"
+    },
+    {
+      "id": "3810706944",
+      "station": "Diawara Biochemical Facility",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "S",
+      "distanceLy": 0,
+      "arrivalLs": 1495.651987,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53781,
+      "demand": 164,
+      "marketUpdatedAt": "2026-11-22T23:04:04.000Z"
+    },
+    {
+      "id": "3810707968",
+      "station": "Loeffler Synthetics Silo",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 3736.59437,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 60682,
+      "demand": 777,
+      "marketUpdatedAt": "2026-11-28T14:06:54.000Z"
     },
     {
       "id": "3707855360",
@@ -1019,12 +1019,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1553.952626,
+      "arrivalLs": 1553.660572,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 60310,
-      "demand": 6618,
-      "marketUpdatedAt": "2026-11-28T17:17:09.000Z"
+      "demand": 6619,
+      "marketUpdatedAt": "2026-11-28T17:56:28.000Z"
     },
     {
       "id": "3700353792",
