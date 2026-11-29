@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T23:31:00.000Z",
+  "generatedAt": "2026-11-29T00:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -5765,12 +5765,12 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3192.711322,
+      "arrivalLs": 3193.07309,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 80478,
       "demand": 6000,
-      "marketUpdatedAt": "2026-11-28T20:07:44.000Z"
+      "marketUpdatedAt": "2026-11-28T23:20:34.000Z"
     },
     {
       "id": "3707206144",
@@ -5809,21 +5809,6 @@
       "marketUpdatedAt": "2023-04-20T16:52:28.000Z"
     },
     {
-      "id": "128677255",
-      "station": "Sanctuary",
-      "system": "Asura",
-      "kind": "planetary",
-      "typeLabel": "Planetary Port",
-      "maxPad": "L",
-      "distanceLy": 22.2922045301155,
-      "arrivalLs": 3206.713044,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53357,
-      "demand": 45,
-      "marketUpdatedAt": "2026-11-28T20:32:49.000Z"
-    },
-    {
       "id": "3703725056",
       "station": "QBY-B5Q",
       "callsign": "QBY-B5Q",
@@ -5840,6 +5825,21 @@
       "sellPrice": 51572,
       "demand": 250,
       "marketUpdatedAt": "2026-10-19T00:41:00.000Z"
+    },
+    {
+      "id": "128677255",
+      "station": "Sanctuary",
+      "system": "Asura",
+      "kind": "planetary",
+      "typeLabel": "Planetary Port",
+      "maxPad": "L",
+      "distanceLy": 22.2922045301155,
+      "arrivalLs": 3206.713044,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53357,
+      "demand": 45,
+      "marketUpdatedAt": "2026-11-28T20:32:49.000Z"
     },
     {
       "id": "3704665856",
@@ -6037,7 +6037,7 @@
       "supply": 21188,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-11-28T21:29:47.000Z"
+      "marketUpdatedAt": "2026-11-28T23:29:52.000Z"
     },
     {
       "id": "3700076032",
