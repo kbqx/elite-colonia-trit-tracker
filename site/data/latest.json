@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T17:01:00.000Z",
+  "generatedAt": "2026-11-29T18:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1019,12 +1019,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1555.046656,
+      "arrivalLs": 1555.880631,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 60305,
-      "demand": 6585,
-      "marketUpdatedAt": "2026-11-29T16:19:25.000Z"
+      "demand": 6586,
+      "marketUpdatedAt": "2026-11-29T17:40:15.000Z"
     },
     {
       "id": "3700353792",
@@ -2270,7 +2270,7 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 26.064308,
+      "arrivalLs": 26.052794,
       "buyPrice": 53764,
       "supply": 13,
       "sellPrice": 53061,
@@ -2312,6 +2312,36 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-08-06T13:59:12.000Z"
+    },
+    {
+      "id": "3920540672",
+      "station": "Ozarkevich Defence Outpost",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1191.846566,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57464,
+      "demand": 90,
+      "marketUpdatedAt": "2026-11-19T14:53:19.000Z"
+    },
+    {
+      "id": "3921626880",
+      "station": "Campos Biochemical Laboratory",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1287.199236,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57439,
+      "demand": 259,
+      "marketUpdatedAt": "2026-11-10T18:41:16.000Z"
     },
     {
       "id": "3921627136",
@@ -2420,36 +2450,6 @@
       "sellPrice": 30079,
       "demand": 2001,
       "marketUpdatedAt": "2021-02-16T02:14:53.000Z"
-    },
-    {
-      "id": "3920540672",
-      "station": "Ozarkevich Defence Outpost",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1191.846566,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57464,
-      "demand": 90,
-      "marketUpdatedAt": "2026-11-19T14:53:19.000Z"
-    },
-    {
-      "id": "3921626880",
-      "station": "Campos Biochemical Laboratory",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1287.199236,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57439,
-      "demand": 259,
-      "marketUpdatedAt": "2026-11-10T18:41:16.000Z"
     },
     {
       "id": "3920540416",
@@ -5246,12 +5246,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1456.365135,
+      "arrivalLs": 1455.562692,
       "buyPrice": 52952,
-      "supply": 90,
+      "supply": 130,
       "sellPrice": 52222,
       "demand": 1,
-      "marketUpdatedAt": "2026-11-29T11:20:47.000Z"
+      "marketUpdatedAt": "2026-11-29T15:38:44.000Z"
     },
     {
       "id": "3714797824",
@@ -6037,7 +6037,7 @@
       "supply": 21188,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-11-29T13:30:08.000Z"
+      "marketUpdatedAt": "2026-11-29T15:30:13.000Z"
     },
     {
       "id": "3700076032",
