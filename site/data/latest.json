@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T18:31:00.000Z",
+  "generatedAt": "2026-11-30T19:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -599,7 +599,7 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1498.741091,
+      "arrivalLs": 1501.797547,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 60682,
@@ -1001,12 +1001,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1556.638717,
+      "arrivalLs": 1556.605967,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 60308,
       "demand": 6603,
-      "marketUpdatedAt": "2026-11-30T18:27:49.000Z"
+      "marketUpdatedAt": "2026-11-30T19:07:53.000Z"
     },
     {
       "id": "3700353792",
@@ -1189,6 +1189,51 @@
       "marketUpdatedAt": "2026-08-20T16:12:03.000Z"
     },
     {
+      "id": "3810704896",
+      "station": "Barthwal Synthetics Plant",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 2551.883489,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 60682,
+      "demand": 777,
+      "marketUpdatedAt": "2026-11-29T20:26:52.000Z"
+    },
+    {
+      "id": "3810705152",
+      "station": "Arias Industrial Installation",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 2532.425162,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53781,
+      "demand": 359,
+      "marketUpdatedAt": "2026-11-04T19:39:41.000Z"
+    },
+    {
+      "id": "3810706688",
+      "station": "Dragomanov Analysis Centre",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 2551.952307,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 61838,
+      "demand": 1136,
+      "marketUpdatedAt": "2026-11-24T22:50:43.000Z"
+    },
+    {
       "id": "3701642496",
       "station": "SPACE KORBO [PBSF]",
       "callsign": "K5H-78W",
@@ -1277,51 +1322,6 @@
       "sellPrice": 100357,
       "demand": 301,
       "marketUpdatedAt": "2025-03-22T19:35:15.000Z"
-    },
-    {
-      "id": "3810704896",
-      "station": "Barthwal Synthetics Plant",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 2551.883489,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 60682,
-      "demand": 777,
-      "marketUpdatedAt": "2026-11-29T20:26:52.000Z"
-    },
-    {
-      "id": "3810705152",
-      "station": "Arias Industrial Installation",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 2532.425162,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53781,
-      "demand": 359,
-      "marketUpdatedAt": "2026-11-04T19:39:41.000Z"
-    },
-    {
-      "id": "3810706688",
-      "station": "Dragomanov Analysis Centre",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 2551.952307,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 61838,
-      "demand": 1136,
-      "marketUpdatedAt": "2026-11-24T22:50:43.000Z"
     },
     {
       "id": "3707507712",
@@ -3812,12 +3812,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 11.5479215527081,
-      "arrivalLs": 1012.305446,
+      "arrivalLs": 1012.820482,
       "buyPrice": 53798,
-      "supply": 100,
+      "supply": 18,
       "sellPrice": 53217,
       "demand": 1,
-      "marketUpdatedAt": "2026-11-29T23:58:27.000Z"
+      "marketUpdatedAt": "2026-11-30T19:07:10.000Z"
     },
     {
       "id": "3701340416",
@@ -4547,7 +4547,7 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 16.1253936482958,
-      "arrivalLs": 353.550603,
+      "arrivalLs": 353.510179,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57700,
@@ -4670,12 +4670,12 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 16.298635151831,
-      "arrivalLs": 3664.635053,
+      "arrivalLs": 3664.635799,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53481,
       "demand": 5,
-      "marketUpdatedAt": "2026-11-30T17:34:35.000Z"
+      "marketUpdatedAt": "2026-11-30T19:06:38.000Z"
     },
     {
       "id": "3716477184",
@@ -4688,12 +4688,12 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 16.3047455227765,
-      "arrivalLs": 5259.180436,
+      "arrivalLs": 5258.68313,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 46174,
       "demand": 2161,
-      "marketUpdatedAt": "2026-11-30T07:31:24.000Z"
+      "marketUpdatedAt": "2026-11-30T19:20:52.000Z"
     },
     {
       "id": "3703158784",
@@ -5780,7 +5780,7 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3196.309305,
+      "arrivalLs": 3196.364331,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53361,
@@ -6001,7 +6001,7 @@
       "supply": 15251,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-11-30T15:42:34.000Z"
+      "marketUpdatedAt": "2026-11-30T17:42:37.000Z"
     },
     {
       "id": "3700076032",
@@ -6644,12 +6644,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 34.1480290884408,
-      "arrivalLs": 1220.743105,
+      "arrivalLs": 1220.554719,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 53357,
-      "demand": 49,
-      "marketUpdatedAt": "2026-11-30T16:15:30.000Z"
+      "sellPrice": 53362,
+      "demand": 50,
+      "marketUpdatedAt": "2026-11-30T19:24:18.000Z"
     },
     {
       "id": "3707985920",
