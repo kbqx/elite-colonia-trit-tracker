@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T16:01:00.000Z",
+  "generatedAt": "2026-11-30T17:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -722,12 +722,12 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 3756.386023,
+      "arrivalLs": 3753.013949,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 56712,
-      "demand": 537,
-      "marketUpdatedAt": "2026-11-21T22:59:54.000Z"
+      "sellPrice": 60682,
+      "demand": 1163,
+      "marketUpdatedAt": "2026-11-30T15:48:26.000Z"
     },
     {
       "id": "3703150080",
@@ -1019,12 +1019,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1557.282053,
+      "arrivalLs": 1557.492826,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 60307,
       "demand": 6600,
-      "marketUpdatedAt": "2026-11-30T15:22:09.000Z"
+      "marketUpdatedAt": "2026-11-30T15:45:07.000Z"
     },
     {
       "id": "3700353792",
@@ -3473,7 +3473,7 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 10.2365097964345,
-      "arrivalLs": 2422.612016,
+      "arrivalLs": 2422.56487,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53747,
@@ -3830,7 +3830,7 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 11.5479215527081,
-      "arrivalLs": 1012.632959,
+      "arrivalLs": 1012.305446,
       "buyPrice": 53798,
       "supply": 100,
       "sellPrice": 53217,
@@ -5044,24 +5044,6 @@
       "marketUpdatedAt": "2025-06-24T15:32:23.000Z"
     },
     {
-      "id": "3709647104",
-      "station": "JLL-0HX",
-      "callsign": "JLL-0HX",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Kojeara",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 18.5187299611771,
-      "arrivalLs": 1711.960591,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 51707,
-      "demand": 1400,
-      "marketUpdatedAt": "2024-11-05T21:37:32.000Z"
-    },
-    {
       "id": "3700094720",
       "station": "Y70-G5N",
       "callsign": "Y70-G5N",
@@ -5177,12 +5159,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1504.917434,
+      "arrivalLs": 1507.511915,
       "buyPrice": 53317,
-      "supply": 955,
+      "supply": 827,
       "sellPrice": 52222,
       "demand": 1,
-      "marketUpdatedAt": "2026-11-30T01:07:57.000Z"
+      "marketUpdatedAt": "2026-11-30T15:54:56.000Z"
     },
     {
       "id": "3700763648",
@@ -5369,12 +5351,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1452.393154,
+      "arrivalLs": 1452.060278,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53459,
       "demand": 87,
-      "marketUpdatedAt": "2026-11-30T03:01:51.000Z"
+      "marketUpdatedAt": "2026-11-30T13:12:59.000Z"
     },
     {
       "id": "3703992064",
@@ -5816,12 +5798,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3196.888136,
+      "arrivalLs": 3196.309305,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53361,
       "demand": 46,
-      "marketUpdatedAt": "2026-11-30T09:05:21.000Z"
+      "marketUpdatedAt": "2026-11-30T11:42:38.000Z"
     },
     {
       "id": "3703725056",
@@ -6037,7 +6019,7 @@
       "supply": 15251,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-11-30T09:42:25.000Z"
+      "marketUpdatedAt": "2026-11-30T15:42:34.000Z"
     },
     {
       "id": "3700076032",
@@ -6680,12 +6662,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 34.1480290884408,
-      "arrivalLs": 1219.222372,
+      "arrivalLs": 1220.743105,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53357,
       "demand": 49,
-      "marketUpdatedAt": "2026-11-29T21:57:03.000Z"
+      "marketUpdatedAt": "2026-11-30T16:15:30.000Z"
     },
     {
       "id": "3707985920",
