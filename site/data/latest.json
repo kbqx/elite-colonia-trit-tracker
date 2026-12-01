@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T03:01:00.000Z",
+  "generatedAt": "2026-12-01T03:30:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -4576,6 +4576,21 @@
       "marketUpdatedAt": "2026-11-02T18:47:57.000Z"
     },
     {
+      "id": "128778961",
+      "station": "Bolden's Enterprise",
+      "system": "Tir",
+      "kind": "orbital",
+      "typeLabel": "Coriolis Starport",
+      "maxPad": "L",
+      "distanceLy": 16.1253936482958,
+      "arrivalLs": 353.525957,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57700,
+      "demand": 5245,
+      "marketUpdatedAt": "2026-11-30T21:52:46.000Z"
+    },
+    {
       "id": "3700547328",
       "station": "GHQ-T4Z",
       "callsign": "GHQ-T4Z",
@@ -4592,21 +4607,6 @@
       "sellPrice": 66186,
       "demand": 5386,
       "marketUpdatedAt": "2022-10-03T09:35:49.000Z"
-    },
-    {
-      "id": "128778961",
-      "station": "Bolden's Enterprise",
-      "system": "Tir",
-      "kind": "orbital",
-      "typeLabel": "Coriolis Starport",
-      "maxPad": "L",
-      "distanceLy": 16.1253936482958,
-      "arrivalLs": 353.525957,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57700,
-      "demand": 5245,
-      "marketUpdatedAt": "2026-11-30T21:52:46.000Z"
     },
     {
       "id": "3707484672",
@@ -6673,21 +6673,6 @@
       "marketUpdatedAt": "2021-08-19T13:34:51.000Z"
     },
     {
-      "id": "128681351",
-      "station": "Kraken's Retreat",
-      "system": "Los",
-      "kind": "planetary",
-      "typeLabel": "Planetary Port",
-      "maxPad": "L",
-      "distanceLy": 34.1480290884408,
-      "arrivalLs": 1219.589956,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53362,
-      "demand": 50,
-      "marketUpdatedAt": "2026-12-01T02:14:31.000Z"
-    },
-    {
       "id": "3707985920",
       "station": "HFV-L9J",
       "callsign": "HFV-L9J",
@@ -6704,6 +6689,21 @@
       "sellPrice": 10266,
       "demand": 1300,
       "marketUpdatedAt": "2026-08-04T14:51:20.000Z"
+    },
+    {
+      "id": "128681351",
+      "station": "Kraken's Retreat",
+      "system": "Los",
+      "kind": "planetary",
+      "typeLabel": "Planetary Port",
+      "maxPad": "L",
+      "distanceLy": 34.1480290884408,
+      "arrivalLs": 1219.433778,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53362,
+      "demand": 50,
+      "marketUpdatedAt": "2026-12-01T03:08:33.000Z"
     },
     {
       "id": "3708186368",
@@ -6865,49 +6865,19 @@
       "marketUpdatedAt": "2026-10-23T17:42:24.000Z"
     },
     {
-      "id": "3920832256",
-      "station": "Mahto Biochemical Facility",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "S",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 1923.281021,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57450,
-      "demand": 121,
-      "marketUpdatedAt": "2024-10-24T19:21:02.000Z"
-    },
-    {
-      "id": "3920832512",
-      "station": "Holthausen Military Expedition",
+      "id": "3920832000",
+      "station": "Maiboroda Liberty",
       "system": "Carcosa",
       "kind": "planetary",
       "typeLabel": "Settlement",
       "maxPad": "M",
       "distanceLy": 36.3891322418177,
-      "arrivalLs": 1787.230032,
+      "arrivalLs": 1920.338598,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 57432,
-      "demand": 77,
-      "marketUpdatedAt": "2026-11-10T04:49:58.000Z"
-    },
-    {
-      "id": "3920832768",
-      "station": "Augar Fortification",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 1786.581167,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57664,
-      "demand": 517,
-      "marketUpdatedAt": "2026-09-18T14:29:53.000Z"
+      "sellPrice": 51008,
+      "demand": 15,
+      "marketUpdatedAt": "2025-03-09T09:29:09.000Z"
     },
     {
       "id": "3920835840",
@@ -7003,19 +6973,19 @@
       "marketUpdatedAt": "2026-10-23T17:48:29.000Z"
     },
     {
-      "id": "3920832000",
-      "station": "Maiboroda Liberty",
+      "id": "3920833024",
+      "station": "Cartier's Laboratory",
       "system": "Carcosa",
       "kind": "planetary",
       "typeLabel": "Settlement",
-      "maxPad": "M",
+      "maxPad": "L",
       "distanceLy": 36.3891322418177,
-      "arrivalLs": 1920.338598,
+      "arrivalLs": 1787.693664,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 51008,
-      "demand": 15,
-      "marketUpdatedAt": "2025-03-09T09:29:09.000Z"
+      "sellPrice": 53892,
+      "demand": 715,
+      "marketUpdatedAt": "2026-11-23T18:32:55.000Z"
     },
     {
       "id": "3920839168",
@@ -7063,6 +7033,21 @@
       "marketUpdatedAt": "2026-08-13T15:32:41.000Z"
     },
     {
+      "id": "3920831232",
+      "station": "Lamar Military Fortification",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "M",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 9945.294559,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53692,
+      "demand": 80,
+      "marketUpdatedAt": "2026-09-27T01:59:55.000Z"
+    },
+    {
       "id": "3920831744",
       "station": "Nechuy Research Expedition",
       "system": "Carcosa",
@@ -7076,6 +7061,21 @@
       "sellPrice": 53892,
       "demand": 715,
       "marketUpdatedAt": "2026-10-21T11:12:03.000Z"
+    },
+    {
+      "id": "128792546",
+      "station": "Aragon Silo",
+      "system": "Carcosa",
+      "kind": "orbital",
+      "typeLabel": "Outpost",
+      "maxPad": "M",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 1810.222838,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53892,
+      "demand": 9999,
+      "marketUpdatedAt": "2026-11-30T18:28:20.000Z"
     },
     {
       "id": "3702127872",
@@ -7130,51 +7130,6 @@
       "sellPrice": 2565,
       "demand": 507,
       "marketUpdatedAt": "2026-08-22T15:59:29.000Z"
-    },
-    {
-      "id": "3920833024",
-      "station": "Cartier's Laboratory",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 1787.693664,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53892,
-      "demand": 715,
-      "marketUpdatedAt": "2026-11-23T18:32:55.000Z"
-    },
-    {
-      "id": "3920831232",
-      "station": "Lamar Military Fortification",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "M",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 9945.294559,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53692,
-      "demand": 80,
-      "marketUpdatedAt": "2026-09-27T01:59:55.000Z"
-    },
-    {
-      "id": "128792546",
-      "station": "Aragon Silo",
-      "system": "Carcosa",
-      "kind": "orbital",
-      "typeLabel": "Outpost",
-      "maxPad": "M",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 1810.222838,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53892,
-      "demand": 9999,
-      "marketUpdatedAt": "2026-11-30T18:28:20.000Z"
     },
     {
       "id": "3920836864",
