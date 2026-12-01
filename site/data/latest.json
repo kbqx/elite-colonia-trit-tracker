@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T02:31:00.000Z",
+  "generatedAt": "2026-12-01T03:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -187,6 +187,24 @@
       "marketUpdatedAt": "2026-09-11T07:27:29.000Z"
     },
     {
+      "id": "3704669184",
+      "station": "VLJ-5VM",
+      "callsign": "VLJ-5VM",
+      "dockingAccess": null,
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1010.608417,
+      "buyPrice": 129972,
+      "supply": 3264,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2021-01-10T00:00:20.000Z"
+    },
+    {
       "id": "3700310528",
       "station": "SFASANA",
       "callsign": "J9T-LVZ",
@@ -221,24 +239,6 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2025-09-08T16:19:35.000Z"
-    },
-    {
-      "id": "3704669184",
-      "station": "VLJ-5VM",
-      "callsign": "VLJ-5VM",
-      "dockingAccess": null,
-      "carrierClass": "drake",
-      "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1010.608417,
-      "buyPrice": 129972,
-      "supply": 3264,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2021-01-10T00:00:20.000Z"
     },
     {
       "id": "3705167616",
@@ -2065,42 +2065,6 @@
       "marketUpdatedAt": "2026-11-06T06:46:47.000Z"
     },
     {
-      "id": "3702588672",
-      "station": "T9J-2VT",
-      "callsign": "T9J-2VT",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Ratraii",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 18.040054,
-      "buyPrice": 149931,
-      "supply": 3638,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2024-03-16T21:26:08.000Z"
-    },
-    {
-      "id": "3703487744",
-      "station": "DIXIEDO FOX OMNIBUS",
-      "callsign": "GZG-T4Z",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Ratraii",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 2285.470208,
-      "buyPrice": 256606,
-      "supply": 14195,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2025-08-20T23:15:49.000Z"
-    },
-    {
       "id": "3708167424",
       "station": "HLF-G8Z",
       "callsign": "HLF-G8Z",
@@ -2135,6 +2099,42 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-07-18T16:29:34.000Z"
+    },
+    {
+      "id": "3702588672",
+      "station": "T9J-2VT",
+      "callsign": "T9J-2VT",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Ratraii",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 18.040054,
+      "buyPrice": 149931,
+      "supply": 3638,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2024-03-16T21:26:08.000Z"
+    },
+    {
+      "id": "3703487744",
+      "station": "DIXIEDO FOX OMNIBUS",
+      "callsign": "GZG-T4Z",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Ratraii",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 2285.470208,
+      "buyPrice": 256606,
+      "supply": 14195,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2025-08-20T23:15:49.000Z"
     },
     {
       "id": "3700171776",
@@ -2435,6 +2435,21 @@
       "sellPrice": 30079,
       "demand": 2001,
       "marketUpdatedAt": "2021-02-16T02:14:53.000Z"
+    },
+    {
+      "id": "128867659",
+      "station": "Exodus Reach",
+      "system": "Ratraii",
+      "kind": "orbital",
+      "typeLabel": "Outpost",
+      "maxPad": "M",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 921.390606,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57636,
+      "demand": 5816,
+      "marketUpdatedAt": "2026-11-29T07:45:54.000Z"
     },
     {
       "id": "3920540416",
@@ -5239,24 +5254,6 @@
       "marketUpdatedAt": "2026-03-20T19:26:05.000Z"
     },
     {
-      "id": "3707364352",
-      "station": "H6J-T5V",
-      "callsign": "H6J-T5V",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Luchtaine",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 19.6307963175848,
-      "arrivalLs": 0,
-      "buyPrice": 159838,
-      "supply": 18625,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2026-11-22T13:58:47.000Z"
-    },
-    {
       "id": "3702252800",
       "station": "VFT-99H",
       "callsign": "VFT-99H",
@@ -5273,6 +5270,24 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-08-28T09:19:25.000Z"
+    },
+    {
+      "id": "3707364352",
+      "station": "H6J-T5V",
+      "callsign": "H6J-T5V",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Luchtaine",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 19.6307963175848,
+      "arrivalLs": 0,
+      "buyPrice": 159838,
+      "supply": 18625,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2026-11-22T13:58:47.000Z"
     },
     {
       "id": "3705837056",
@@ -6019,10 +6034,10 @@
       "distanceLy": 24.6587253193469,
       "arrivalLs": 0,
       "buyPrice": 130142,
-      "supply": 15251,
+      "supply": 14019,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-11-30T23:42:43.000Z"
+      "marketUpdatedAt": "2026-12-01T01:42:48.000Z"
     },
     {
       "id": "3700076032",
