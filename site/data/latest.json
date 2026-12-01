@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T18:01:00.000Z",
+  "generatedAt": "2026-12-01T18:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -6419,12 +6419,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 30.153011484137,
-      "arrivalLs": 3733.057281,
+      "arrivalLs": 3735.17322,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57700,
       "demand": 2494,
-      "marketUpdatedAt": "2026-11-20T16:46:43.000Z"
+      "marketUpdatedAt": "2026-12-01T18:12:40.000Z"
     },
     {
       "id": "3709621760",
@@ -6680,7 +6680,7 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 34.1480290884408,
-      "arrivalLs": 1218.015735,
+      "arrivalLs": 1218.073427,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53362,
