@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T19:01:00.000Z",
+  "generatedAt": "2026-12-01T19:15:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -985,21 +985,6 @@
       "marketUpdatedAt": "2025-04-27T00:54:07.000Z"
     },
     {
-      "id": "3810701056",
-      "station": "Otto's Foundry",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1010.088057,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53781,
-      "demand": 162,
-      "marketUpdatedAt": "2026-12-01T15:11:49.000Z"
-    },
-    {
       "id": "3810701312",
       "station": "Konig Synthetics Enterprise",
       "system": "Colonia",
@@ -1015,21 +1000,6 @@
       "marketUpdatedAt": "2026-11-27T17:49:18.000Z"
     },
     {
-      "id": "128959193",
-      "station": "Holloway Biology Centre",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Planetary Outpost",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 3734.813504,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 54011,
-      "demand": 6423,
-      "marketUpdatedAt": "2026-11-29T17:54:24.000Z"
-    },
-    {
       "id": "128667761",
       "station": "Jaques Station",
       "system": "Colonia",
@@ -1037,12 +1007,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1558.75542,
+      "arrivalLs": 1559.18697,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 56101,
-      "demand": 2414,
-      "marketUpdatedAt": "2026-12-01T18:19:40.000Z"
+      "sellPrice": 56102,
+      "demand": 2415,
+      "marketUpdatedAt": "2026-12-01T19:04:04.000Z"
     },
     {
       "id": "3700353792",
@@ -1097,6 +1067,36 @@
       "sellPrice": 62507,
       "demand": 1899,
       "marketUpdatedAt": "2026-10-25T22:57:14.000Z"
+    },
+    {
+      "id": "3810701056",
+      "station": "Otto's Foundry",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1011.320242,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53781,
+      "demand": 162,
+      "marketUpdatedAt": "2026-12-01T18:55:39.000Z"
+    },
+    {
+      "id": "128959193",
+      "station": "Holloway Biology Centre",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Planetary Outpost",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 3734.813504,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 54011,
+      "demand": 6423,
+      "marketUpdatedAt": "2026-11-29T17:54:24.000Z"
     },
     {
       "id": "3706128896",
