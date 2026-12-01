@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T00:01:00.000Z",
+  "generatedAt": "2026-12-01T00:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -2881,6 +2881,36 @@
       "marketUpdatedAt": "2026-05-03T23:57:56.000Z"
     },
     {
+      "id": "3920542464",
+      "station": "Neborak Astrophysics Institution",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "S",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1291.634356,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 54635,
+      "demand": 182,
+      "marketUpdatedAt": "2026-09-30T14:55:02.000Z"
+    },
+    {
+      "id": "3920539904",
+      "station": "Navarrete's Analytics",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1195.72155,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57468,
+      "demand": 272,
+      "marketUpdatedAt": "2026-11-18T14:46:18.000Z"
+    },
+    {
       "id": "3920541184",
       "station": "Howarth's Astrophysics",
       "system": "Ratraii",
@@ -2975,36 +3005,6 @@
       "sellPrice": 72407,
       "demand": 780,
       "marketUpdatedAt": "2023-03-11T16:02:44.000Z"
-    },
-    {
-      "id": "3920542464",
-      "station": "Neborak Astrophysics Institution",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "S",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1291.634356,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 54635,
-      "demand": 182,
-      "marketUpdatedAt": "2026-09-30T14:55:02.000Z"
-    },
-    {
-      "id": "3920539904",
-      "station": "Navarrete's Analytics",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1195.72155,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57468,
-      "demand": 272,
-      "marketUpdatedAt": "2026-11-18T14:46:18.000Z"
     },
     {
       "id": "3705304320",
@@ -4583,7 +4583,7 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 16.1253936482958,
-      "arrivalLs": 353.544021,
+      "arrivalLs": 353.525957,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57700,
@@ -5036,7 +5036,7 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 18.5187299611771,
-      "arrivalLs": 224.506017,
+      "arrivalLs": 224.527715,
       "buyPrice": 52919,
       "supply": 15,
       "sellPrice": 52222,
@@ -5816,12 +5816,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3196.694284,
+      "arrivalLs": 3197.221288,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53361,
       "demand": 46,
-      "marketUpdatedAt": "2026-11-30T21:17:40.000Z"
+      "marketUpdatedAt": "2026-11-30T23:41:26.000Z"
     },
     {
       "id": "3703725056",
@@ -6850,21 +6850,6 @@
       "marketUpdatedAt": "2026-11-10T04:49:58.000Z"
     },
     {
-      "id": "3920832768",
-      "station": "Augar Fortification",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 1786.581167,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57664,
-      "demand": 517,
-      "marketUpdatedAt": "2026-09-18T14:29:53.000Z"
-    },
-    {
       "id": "3920829696",
       "station": "McGuire Armoury",
       "system": "Carcosa",
@@ -6908,24 +6893,6 @@
       "sellPrice": 53692,
       "demand": 239,
       "marketUpdatedAt": "2026-10-21T23:51:47.000Z"
-    },
-    {
-      "id": "3705855488",
-      "station": "GEHRIGS HAVEN",
-      "callsign": "W7N-2KX",
-      "dockingAccess": null,
-      "carrierClass": "drake",
-      "system": "Carcosa",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 9943.465821,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 51806,
-      "demand": 1076,
-      "marketUpdatedAt": "2026-10-23T17:48:29.000Z"
     },
     {
       "id": "3920832000",
@@ -7016,6 +6983,24 @@
       "sellPrice": 53692,
       "demand": 239,
       "marketUpdatedAt": "2026-10-22T22:02:41.000Z"
+    },
+    {
+      "id": "3705855488",
+      "station": "GEHRIGS HAVEN",
+      "callsign": "W7N-2KX",
+      "dockingAccess": null,
+      "carrierClass": "drake",
+      "system": "Carcosa",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 9943.465821,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 51806,
+      "demand": 1076,
+      "marketUpdatedAt": "2026-10-23T17:48:29.000Z"
     },
     {
       "id": "3920833024",
@@ -7177,24 +7162,6 @@
       "marketUpdatedAt": "2026-08-22T15:59:29.000Z"
     },
     {
-      "id": "3705280256",
-      "station": "KOSST AMOJAN",
-      "callsign": "XNW-74Z",
-      "dockingAccess": null,
-      "carrierClass": "drake",
-      "system": "Carcosa",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 2667.616214,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 60496,
-      "demand": 3066,
-      "marketUpdatedAt": "2024-01-25T16:51:30.000Z"
-    },
-    {
       "id": "3920836864",
       "station": "Almeida-Vega Industrial Holdings",
       "system": "Carcosa",
@@ -7283,6 +7250,24 @@
       "sellPrice": 53692,
       "demand": 80,
       "marketUpdatedAt": "2026-08-28T20:13:51.000Z"
+    },
+    {
+      "id": "3705280256",
+      "station": "KOSST AMOJAN",
+      "callsign": "XNW-74Z",
+      "dockingAccess": null,
+      "carrierClass": "drake",
+      "system": "Carcosa",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 2667.616214,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 60496,
+      "demand": 3066,
+      "marketUpdatedAt": "2024-01-25T16:51:30.000Z"
     },
     {
       "id": "3703332352",
