@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T09:01:00.000Z",
+  "generatedAt": "2026-12-01T10:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1037,12 +1037,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1558.562739,
+      "arrivalLs": 1558.331995,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 60308,
-      "demand": 6604,
-      "marketUpdatedAt": "2026-12-01T04:38:00.000Z"
+      "sellPrice": 60309,
+      "demand": 6609,
+      "marketUpdatedAt": "2026-12-01T09:16:39.000Z"
     },
     {
       "id": "3700353792",
@@ -2930,7 +2930,7 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 1752.653484,
+      "arrivalLs": 1753.826178,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 51013,
@@ -3079,6 +3079,36 @@
       "marketUpdatedAt": "2026-08-08T17:54:21.000Z"
     },
     {
+      "id": "3920541696",
+      "station": "Yamazaki Research Institution",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "S",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 860.439414,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57438,
+      "demand": 97,
+      "marketUpdatedAt": "2026-11-06T15:45:14.000Z"
+    },
+    {
+      "id": "3922073088",
+      "station": "Lange Biological Site",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 10803.457615,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57439,
+      "demand": 259,
+      "marketUpdatedAt": "2026-11-11T09:27:06.000Z"
+    },
+    {
       "id": "3922588928",
       "station": "Nwachukwu Genetics Lab",
       "system": "Ratraii",
@@ -3128,36 +3158,6 @@
       "sellPrice": 2586,
       "demand": 1355,
       "marketUpdatedAt": "2026-08-15T22:23:08.000Z"
-    },
-    {
-      "id": "3920541696",
-      "station": "Yamazaki Research Institution",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "S",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 860.439414,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57438,
-      "demand": 97,
-      "marketUpdatedAt": "2026-11-06T15:45:14.000Z"
-    },
-    {
-      "id": "3922073088",
-      "station": "Lange Biological Site",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 10803.457615,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57439,
-      "demand": 259,
-      "marketUpdatedAt": "2026-11-11T09:27:06.000Z"
     },
     {
       "id": "3710044160",
