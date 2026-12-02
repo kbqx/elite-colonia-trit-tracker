@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T22:31:00.000Z",
+  "generatedAt": "2026-12-02T23:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1037,12 +1037,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1560.438128,
+      "arrivalLs": 1560.732409,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 56106,
-      "demand": 2431,
-      "marketUpdatedAt": "2026-12-02T21:19:56.000Z"
+      "sellPrice": 56107,
+      "demand": 2432,
+      "marketUpdatedAt": "2026-12-02T22:09:35.000Z"
     },
     {
       "id": "3700353792",
@@ -2348,7 +2348,7 @@
       "typeLabel": "Settlement",
       "maxPad": "M",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 1317.166672,
+      "arrivalLs": 1229.675179,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57430,
@@ -2393,12 +2393,12 @@
       "typeLabel": "Settlement",
       "maxPad": "M",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 1755.54449,
+      "arrivalLs": 1758.42581,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 51014,
       "demand": 27,
-      "marketUpdatedAt": "2026-12-02T01:11:15.000Z"
+      "marketUpdatedAt": "2026-12-02T22:04:53.000Z"
     },
     {
       "id": "128867659",
@@ -3455,12 +3455,12 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 10.2365097964345,
-      "arrivalLs": 2421.07653,
+      "arrivalLs": 2420.917257,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53747,
       "demand": 36,
-      "marketUpdatedAt": "2026-12-02T15:50:23.000Z"
+      "marketUpdatedAt": "2026-12-02T21:48:07.000Z"
     },
     {
       "id": "3709873152",
@@ -6691,21 +6691,6 @@
       "marketUpdatedAt": "2021-08-19T13:34:51.000Z"
     },
     {
-      "id": "128681351",
-      "station": "Kraken's Retreat",
-      "system": "Los",
-      "kind": "planetary",
-      "typeLabel": "Planetary Port",
-      "maxPad": "L",
-      "distanceLy": 34.1480290884408,
-      "arrivalLs": 1220.491982,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53362,
-      "demand": 51,
-      "marketUpdatedAt": "2026-12-02T21:28:46.000Z"
-    },
-    {
       "id": "3707985920",
       "station": "HFV-L9J",
       "callsign": "HFV-L9J",
@@ -6722,6 +6707,21 @@
       "sellPrice": 10266,
       "demand": 1300,
       "marketUpdatedAt": "2026-08-04T14:51:20.000Z"
+    },
+    {
+      "id": "128681351",
+      "station": "Kraken's Retreat",
+      "system": "Los",
+      "kind": "planetary",
+      "typeLabel": "Planetary Port",
+      "maxPad": "L",
+      "distanceLy": 34.1480290884408,
+      "arrivalLs": 1220.42424,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53362,
+      "demand": 51,
+      "marketUpdatedAt": "2026-12-02T22:05:52.000Z"
     },
     {
       "id": "3708186368",
