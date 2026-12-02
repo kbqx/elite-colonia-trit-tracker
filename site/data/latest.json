@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T23:01:00.000Z",
+  "generatedAt": "2026-12-02T23:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -4985,7 +4985,7 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 18.2348770817766,
-      "arrivalLs": 683.81909,
+      "arrivalLs": 683.864172,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53965,
@@ -5177,12 +5177,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1505.396425,
+      "arrivalLs": 1503.92516,
       "buyPrice": 57050,
-      "supply": 269,
+      "supply": 518,
       "sellPrice": 55878,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-01T19:54:18.000Z"
+      "marketUpdatedAt": "2026-12-02T22:50:00.000Z"
     },
     {
       "id": "3700763648",
@@ -5228,12 +5228,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1456.23321,
+      "arrivalLs": 1456.311383,
       "buyPrice": 56659,
-      "supply": 321,
+      "supply": 419,
       "sellPrice": 55878,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-02T16:22:20.000Z"
+      "marketUpdatedAt": "2026-12-02T22:52:27.000Z"
     },
     {
       "id": "3714797824",
@@ -5362,21 +5362,6 @@
       "marketUpdatedAt": "2023-08-10T20:41:23.000Z"
     },
     {
-      "id": "128681095",
-      "station": "The Brig",
-      "system": "Luchtaine",
-      "kind": "planetary",
-      "typeLabel": "Planetary Port",
-      "maxPad": "L",
-      "distanceLy": 19.6307963175848,
-      "arrivalLs": 1457.622231,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53471,
-      "demand": 92,
-      "marketUpdatedAt": "2026-12-02T20:11:47.000Z"
-    },
-    {
       "id": "3703992064",
       "station": "King charles III",
       "callsign": "T9X-N4Z",
@@ -5411,6 +5396,21 @@
       "sellPrice": 77406,
       "demand": 627,
       "marketUpdatedAt": "2026-11-16T23:10:38.000Z"
+    },
+    {
+      "id": "128681095",
+      "station": "The Brig",
+      "system": "Luchtaine",
+      "kind": "planetary",
+      "typeLabel": "Planetary Port",
+      "maxPad": "L",
+      "distanceLy": 19.6307963175848,
+      "arrivalLs": 1457.622231,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53471,
+      "demand": 92,
+      "marketUpdatedAt": "2026-12-02T20:11:47.000Z"
     },
     {
       "id": "3700598784",
@@ -7346,12 +7346,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 39.8966805284287,
-      "arrivalLs": 894.204095,
+      "arrivalLs": 894.260253,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 57700,
-      "demand": 4340,
-      "marketUpdatedAt": "2026-11-25T06:26:18.000Z"
+      "sellPrice": 61784,
+      "demand": 9503,
+      "marketUpdatedAt": "2026-12-02T20:44:45.000Z"
     },
     {
       "id": "3716274176",
