@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T13:01:00.000Z",
+  "generatedAt": "2026-12-04T13:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -2270,12 +2270,12 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 26.058543,
+      "arrivalLs": 26.061763,
       "buyPrice": 53764,
-      "supply": 11,
+      "supply": 15,
       "sellPrice": 53061,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-04T11:46:44.000Z"
+      "marketUpdatedAt": "2026-12-04T12:56:06.000Z"
     },
     {
       "id": "3707139328",
@@ -2420,36 +2420,6 @@
       "sellPrice": 57468,
       "demand": 272,
       "marketUpdatedAt": "2026-11-21T19:15:13.000Z"
-    },
-    {
-      "id": "3921625600",
-      "station": "Biggs's Resolve",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1677.754853,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57444,
-      "demand": 87,
-      "marketUpdatedAt": "2026-11-01T22:58:57.000Z"
-    },
-    {
-      "id": "3921626624",
-      "station": "Qian Dock",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "M",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1763.205801,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53699,
-      "demand": 34,
-      "marketUpdatedAt": "2026-12-03T22:49:03.000Z"
     },
     {
       "id": "3920540416",
@@ -4637,12 +4607,12 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 16.1253936482958,
-      "arrivalLs": 353.581628,
+      "arrivalLs": 353.59515,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57700,
       "demand": 5245,
-      "marketUpdatedAt": "2026-12-04T06:29:01.000Z"
+      "marketUpdatedAt": "2026-12-04T13:25:39.000Z"
     },
     {
       "id": "3700547328",
@@ -6734,12 +6704,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 34.1480290884408,
-      "arrivalLs": 1220.038193,
+      "arrivalLs": 1220.560147,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53362,
       "demand": 51,
-      "marketUpdatedAt": "2026-12-04T09:19:44.000Z"
+      "marketUpdatedAt": "2026-12-04T13:28:05.000Z"
     },
     {
       "id": "3707985920",
