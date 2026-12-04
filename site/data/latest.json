@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T18:01:00.000Z",
+  "generatedAt": "2026-12-04T19:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1019,7 +1019,7 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1563.067701,
+      "arrivalLs": 1562.667559,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 56221,
@@ -4630,6 +4630,21 @@
       "marketUpdatedAt": "2026-11-02T18:47:57.000Z"
     },
     {
+      "id": "128778961",
+      "station": "Bolden's Enterprise",
+      "system": "Tir",
+      "kind": "orbital",
+      "typeLabel": "Coriolis Starport",
+      "maxPad": "L",
+      "distanceLy": 16.1253936482958,
+      "arrivalLs": 353.533207,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57700,
+      "demand": 5245,
+      "marketUpdatedAt": "2026-12-04T13:25:39.000Z"
+    },
+    {
       "id": "3700547328",
       "station": "GHQ-T4Z",
       "callsign": "GHQ-T4Z",
@@ -4646,21 +4661,6 @@
       "sellPrice": 66186,
       "demand": 5386,
       "marketUpdatedAt": "2022-10-03T09:35:49.000Z"
-    },
-    {
-      "id": "128778961",
-      "station": "Bolden's Enterprise",
-      "system": "Tir",
-      "kind": "orbital",
-      "typeLabel": "Coriolis Starport",
-      "maxPad": "L",
-      "distanceLy": 16.1253936482958,
-      "arrivalLs": 353.552047,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57700,
-      "demand": 5245,
-      "marketUpdatedAt": "2026-12-04T13:25:39.000Z"
     },
     {
       "id": "3707484672",
@@ -5441,7 +5441,7 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1461.634072,
+      "arrivalLs": 1461.515456,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53478,
@@ -5611,6 +5611,24 @@
       "marketUpdatedAt": "2026-08-10T23:18:39.000Z"
     },
     {
+      "id": "3714821376",
+      "station": "BUC-EE'S INTERSTELLAR",
+      "callsign": "B8F-40H",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Luchtaine",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 19.6307963175848,
+      "arrivalLs": 1461.690255,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 60510,
+      "demand": 1275,
+      "marketUpdatedAt": "2026-12-04T14:05:14.000Z"
+    },
+    {
       "id": "3701148672",
       "station": "Caduceus",
       "callsign": "G8Y-7HK",
@@ -5681,24 +5699,6 @@
       "sellPrice": 51294,
       "demand": 2090,
       "marketUpdatedAt": "2026-11-20T21:49:55.000Z"
-    },
-    {
-      "id": "3714821376",
-      "station": "BUC-EE'S INTERSTELLAR",
-      "callsign": "B8F-40H",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Luchtaine",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 19.6307963175848,
-      "arrivalLs": 1461.690255,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 60510,
-      "demand": 1275,
-      "marketUpdatedAt": "2026-12-04T14:05:14.000Z"
     },
     {
       "id": "3700132864",
@@ -7105,6 +7105,21 @@
       "marketUpdatedAt": "2026-11-23T18:32:55.000Z"
     },
     {
+      "id": "3920839168",
+      "station": "Anotidaishe's Manufacturings",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 1795.170814,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57450,
+      "demand": 104,
+      "marketUpdatedAt": "2026-10-23T11:34:04.000Z"
+    },
+    {
       "id": "3920829952",
       "station": "Chakladar Research Enterprise",
       "system": "Carcosa",
@@ -7133,21 +7148,6 @@
       "sellPrice": 53692,
       "demand": 56,
       "marketUpdatedAt": "2026-08-13T15:32:41.000Z"
-    },
-    {
-      "id": "3920839168",
-      "station": "Anotidaishe's Manufacturings",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 1795.170814,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57450,
-      "demand": 104,
-      "marketUpdatedAt": "2026-10-23T11:34:04.000Z"
     },
     {
       "id": "3920831232",
@@ -7541,12 +7541,12 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 77.0231423218048,
-      "arrivalLs": 1145.50472,
+      "arrivalLs": 1145.509548,
       "buyPrice": 200197,
       "supply": 3091,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-04T13:27:13.000Z"
+      "marketUpdatedAt": "2026-12-04T18:25:36.000Z"
     },
     {
       "id": "3711469568",
