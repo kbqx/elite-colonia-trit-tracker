@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T21:31:00.000Z",
+  "generatedAt": "2026-12-05T22:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -635,7 +635,7 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1490.392094,
+      "arrivalLs": 1492.185064,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 56712,
@@ -1037,12 +1037,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1564.45991,
+      "arrivalLs": 1564.038553,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 56226,
       "demand": 3049,
-      "marketUpdatedAt": "2026-12-05T20:16:33.000Z"
+      "marketUpdatedAt": "2026-12-05T21:07:17.000Z"
     },
     {
       "id": "3700353792",
@@ -1358,6 +1358,24 @@
       "sellPrice": 100357,
       "demand": 301,
       "marketUpdatedAt": "2025-03-22T19:35:15.000Z"
+    },
+    {
+      "id": "3713463808",
+      "station": "INTENTIONALLY BLANK",
+      "callsign": "B4V-GTT",
+      "dockingAccess": "Squadron",
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 12.95967,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 2565,
+      "demand": 2476,
+      "marketUpdatedAt": "2025-09-07T21:04:24.000Z"
     },
     {
       "id": "3707507712",
@@ -1841,12 +1859,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 8.62460370466377,
-      "arrivalLs": 1731.453497,
+      "arrivalLs": 1730.965281,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53870,
       "demand": 2616,
-      "marketUpdatedAt": "2026-12-05T18:18:41.000Z"
+      "marketUpdatedAt": "2026-12-05T20:51:59.000Z"
     },
     {
       "id": "3921008128",
@@ -2930,7 +2948,7 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 1765.597327,
+      "arrivalLs": 1765.614859,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53699,
@@ -4100,12 +4118,12 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 13.9295450953181,
-      "arrivalLs": 2137.874691,
+      "arrivalLs": 2138.520836,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 51717,
       "demand": 1993,
-      "marketUpdatedAt": "2026-12-05T10:18:42.000Z"
+      "marketUpdatedAt": "2026-12-05T19:33:25.000Z"
     },
     {
       "id": "3715708416",
@@ -4334,12 +4352,12 @@
       "typeLabel": "Squadron Carrier",
       "maxPad": "L",
       "distanceLy": 16.1253936482958,
-      "arrivalLs": 147.508655,
+      "arrivalLs": 147.499676,
       "buyPrice": 124510,
-      "supply": 34082,
+      "supply": 30626,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-04T16:08:27.000Z"
+      "marketUpdatedAt": "2026-12-05T21:29:53.000Z"
     },
     {
       "id": "3705305856",
@@ -4673,12 +4691,12 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 16.1253936482958,
-      "arrivalLs": 353.595515,
+      "arrivalLs": 353.570565,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57700,
       "demand": 5245,
-      "marketUpdatedAt": "2026-12-05T19:12:44.000Z"
+      "marketUpdatedAt": "2026-12-05T21:23:09.000Z"
     },
     {
       "id": "3700547328",
@@ -5024,12 +5042,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 17.8389879810347,
-      "arrivalLs": 606.146665,
+      "arrivalLs": 611.313992,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57700,
       "demand": 1889,
-      "marketUpdatedAt": "2026-11-19T19:12:16.000Z"
+      "marketUpdatedAt": "2026-12-05T21:19:38.000Z"
     },
     {
       "id": "3705048832",
@@ -5144,12 +5162,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 18.5187299611771,
-      "arrivalLs": 224.47362,
+      "arrivalLs": 224.636559,
       "buyPrice": 57703,
-      "supply": 197,
+      "supply": 36,
       "sellPrice": 56943,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-05T18:07:17.000Z"
+      "marketUpdatedAt": "2026-12-05T21:46:28.000Z"
     },
     {
       "id": "3703429120",
@@ -5477,12 +5495,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1458.3832,
+      "arrivalLs": 1458.19596,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53478,
       "demand": 94,
-      "marketUpdatedAt": "2026-12-05T19:20:07.000Z"
+      "marketUpdatedAt": "2026-12-05T21:21:31.000Z"
     },
     {
       "id": "3703992064",
