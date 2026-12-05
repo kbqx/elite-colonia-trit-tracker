@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T16:01:00.000Z",
+  "generatedAt": "2026-12-05T17:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -287,7 +287,7 @@
       "typeLabel": "Squadron Carrier",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1492.677491,
+      "arrivalLs": 1497.751778,
       "buyPrice": 51717,
       "supply": 17782,
       "sellPrice": null,
@@ -428,7 +428,7 @@
       "typeLabel": "Settlement",
       "maxPad": "S",
       "distanceLy": 0,
-      "arrivalLs": 1493.800613,
+      "arrivalLs": 1491.02622,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53781,
@@ -548,12 +548,12 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 3726.051458,
+      "arrivalLs": 3725.679474,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 60682,
-      "demand": 764,
-      "marketUpdatedAt": "2026-11-29T20:11:21.000Z"
+      "sellPrice": 56754,
+      "demand": 405,
+      "marketUpdatedAt": "2026-12-05T15:45:28.000Z"
     },
     {
       "id": "3702707200",
@@ -992,7 +992,7 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1010.892688,
+      "arrivalLs": 1009.48892,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57578,
@@ -1037,12 +1037,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1564.04861,
+      "arrivalLs": 1563.480298,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 56226,
       "demand": 3046,
-      "marketUpdatedAt": "2026-12-05T15:28:26.000Z"
+      "marketUpdatedAt": "2026-12-05T16:27:52.000Z"
     },
     {
       "id": "3700353792",
@@ -3902,12 +3902,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 11.5479215527081,
-      "arrivalLs": 1011.46841,
+      "arrivalLs": 1011.507543,
       "buyPrice": 53798,
       "supply": 27,
       "sellPrice": 53217,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-05T15:23:41.000Z"
+      "marketUpdatedAt": "2026-12-05T16:19:06.000Z"
     },
     {
       "id": "3701340416",
@@ -7082,7 +7082,7 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 36.3891322418177,
-      "arrivalLs": 9976.877251,
+      "arrivalLs": 9982.386105,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53692,
