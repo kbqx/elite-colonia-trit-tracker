@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T14:01:00.000Z",
+  "generatedAt": "2026-12-05T15:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -740,7 +740,7 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 3745.088282,
+      "arrivalLs": 3744.800506,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 60682,
@@ -1037,12 +1037,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1563.344354,
+      "arrivalLs": 1564.044645,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 56225,
-      "demand": 3044,
-      "marketUpdatedAt": "2026-12-05T13:29:05.000Z"
+      "demand": 3045,
+      "marketUpdatedAt": "2026-12-05T13:41:02.000Z"
     },
     {
       "id": "3700353792",
@@ -2270,7 +2270,7 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 26.058479,
+      "arrivalLs": 25.98184,
       "buyPrice": 53764,
       "supply": 28,
       "sellPrice": 53061,
@@ -3527,7 +3527,7 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 10.2365097964345,
-      "arrivalLs": 2419.879751,
+      "arrivalLs": 2419.761391,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53747,
@@ -3902,12 +3902,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 11.5479215527081,
-      "arrivalLs": 1011.492273,
+      "arrivalLs": 1011.461209,
       "buyPrice": 53798,
-      "supply": 25,
+      "supply": 26,
       "sellPrice": 53217,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-05T13:24:13.000Z"
+      "marketUpdatedAt": "2026-12-05T14:27:04.000Z"
     },
     {
       "id": "3701340416",
@@ -4673,12 +4673,12 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 16.1253936482958,
-      "arrivalLs": 353.551168,
+      "arrivalLs": 353.546133,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57700,
       "demand": 5245,
-      "marketUpdatedAt": "2026-12-05T01:05:19.000Z"
+      "marketUpdatedAt": "2026-12-05T12:49:23.000Z"
     },
     {
       "id": "3700547328",
