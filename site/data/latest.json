@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T04:01:00.000Z",
+  "generatedAt": "2026-12-06T05:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -4100,12 +4100,12 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 13.9295450953181,
-      "arrivalLs": 2139.046817,
+      "arrivalLs": 2139.510973,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 51717,
       "demand": 1993,
-      "marketUpdatedAt": "2026-12-05T19:33:25.000Z"
+      "marketUpdatedAt": "2026-12-06T03:50:13.000Z"
     },
     {
       "id": "3715708416",
@@ -5906,12 +5906,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3199.425652,
+      "arrivalLs": 3198.538813,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53371,
       "demand": 48,
-      "marketUpdatedAt": "2026-12-06T00:46:32.000Z"
+      "marketUpdatedAt": "2026-12-06T03:32:01.000Z"
     },
     {
       "id": "3703725056",
@@ -6127,7 +6127,7 @@
       "supply": 11779,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-06T01:33:06.000Z"
+      "marketUpdatedAt": "2026-12-06T03:33:11.000Z"
     },
     {
       "id": "3700076032",
@@ -7108,6 +7108,21 @@
       "marketUpdatedAt": "2026-10-23T17:48:29.000Z"
     },
     {
+      "id": "3920833024",
+      "station": "Cartier's Laboratory",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 1787.693664,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53892,
+      "demand": 715,
+      "marketUpdatedAt": "2026-11-23T18:32:55.000Z"
+    },
+    {
       "id": "3920839168",
       "station": "Anotidaishe's Manufacturings",
       "system": "Carcosa",
@@ -7136,6 +7151,36 @@
       "sellPrice": 53892,
       "demand": 715,
       "marketUpdatedAt": "2026-10-16T05:53:03.000Z"
+    },
+    {
+      "id": "3920837632",
+      "station": "Kaplan Inventions",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "S",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 10130.908792,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53692,
+      "demand": 56,
+      "marketUpdatedAt": "2026-08-13T15:32:41.000Z"
+    },
+    {
+      "id": "3920831232",
+      "station": "Lamar Military Fortification",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "M",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 9945.294559,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53692,
+      "demand": 80,
+      "marketUpdatedAt": "2026-09-27T01:59:55.000Z"
     },
     {
       "id": "3920831744",
@@ -7220,51 +7265,6 @@
       "sellPrice": 2565,
       "demand": 507,
       "marketUpdatedAt": "2026-08-22T15:59:29.000Z"
-    },
-    {
-      "id": "3920833024",
-      "station": "Cartier's Laboratory",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 1787.693664,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53892,
-      "demand": 715,
-      "marketUpdatedAt": "2026-11-23T18:32:55.000Z"
-    },
-    {
-      "id": "3920837632",
-      "station": "Kaplan Inventions",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "S",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 10130.908792,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53692,
-      "demand": 56,
-      "marketUpdatedAt": "2026-08-13T15:32:41.000Z"
-    },
-    {
-      "id": "3920831232",
-      "station": "Lamar Military Fortification",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "M",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 9945.294559,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53692,
-      "demand": 80,
-      "marketUpdatedAt": "2026-09-27T01:59:55.000Z"
     },
     {
       "id": "3920836864",
