@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T15:31:00.000Z",
+  "generatedAt": "2026-12-06T16:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1960,6 +1960,36 @@
       "marketUpdatedAt": "2026-11-16T02:12:28.000Z"
     },
     {
+      "id": "3921007360",
+      "station": "Boulaid Command Facility",
+      "system": "Ogmar",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.62460370466377,
+      "arrivalLs": 85860.53637,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57433,
+      "demand": 268,
+      "marketUpdatedAt": "2026-11-08T21:40:13.000Z"
+    },
+    {
+      "id": "3921007616",
+      "station": "Poulin Military Garrison",
+      "system": "Ogmar",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.62460370466377,
+      "arrivalLs": 85860.55294,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57433,
+      "demand": 268,
+      "marketUpdatedAt": "2026-11-06T06:46:47.000Z"
+    },
+    {
       "id": "3921008640",
       "station": "Wilkinson Honour",
       "system": "Ogmar",
@@ -2033,36 +2063,6 @@
       "sellPrice": 57641,
       "demand": 803,
       "marketUpdatedAt": "2026-09-13T08:25:02.000Z"
-    },
-    {
-      "id": "3921007360",
-      "station": "Boulaid Command Facility",
-      "system": "Ogmar",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.62460370466377,
-      "arrivalLs": 85860.53637,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57433,
-      "demand": 268,
-      "marketUpdatedAt": "2026-11-08T21:40:13.000Z"
-    },
-    {
-      "id": "3921007616",
-      "station": "Poulin Military Garrison",
-      "system": "Ogmar",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.62460370466377,
-      "arrivalLs": 85860.55294,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57433,
-      "demand": 268,
-      "marketUpdatedAt": "2026-11-06T06:46:47.000Z"
     },
     {
       "id": "3702588672",
@@ -2677,36 +2677,6 @@
       "marketUpdatedAt": "2026-04-20T19:48:35.000Z"
     },
     {
-      "id": "3920541440",
-      "station": "Wallis Munitions Complex",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 930.163368,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57444,
-      "demand": 87,
-      "marketUpdatedAt": "2026-12-03T23:48:48.000Z"
-    },
-    {
-      "id": "3922073344",
-      "station": "Boumal Research Institution",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1744.824356,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57439,
-      "demand": 259,
-      "marketUpdatedAt": "2026-11-11T09:42:51.000Z"
-    },
-    {
       "id": "3920541952",
       "station": "Cukkemane Honour",
       "system": "Ratraii",
@@ -2897,6 +2867,36 @@
       "sellPrice": 86622,
       "demand": 1802,
       "marketUpdatedAt": "2026-03-24T09:57:33.000Z"
+    },
+    {
+      "id": "3920541440",
+      "station": "Wallis Munitions Complex",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 930.163368,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57444,
+      "demand": 87,
+      "marketUpdatedAt": "2026-12-03T23:48:48.000Z"
+    },
+    {
+      "id": "3922073344",
+      "station": "Boumal Research Institution",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1744.824356,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57439,
+      "demand": 259,
+      "marketUpdatedAt": "2026-11-11T09:42:51.000Z"
     },
     {
       "id": "3920542464",
@@ -3268,24 +3268,6 @@
       "marketUpdatedAt": "2026-10-26T23:11:29.000Z"
     },
     {
-      "id": "3714044672",
-      "station": "BIRD TURD",
-      "callsign": "B3V-5VH",
-      "dockingAccess": "Squadron Friends",
-      "carrierClass": "drake",
-      "system": "Eol Prou PC-K c9-221",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 8.94896554776025,
-      "arrivalLs": 2657.047622,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 124933,
-      "demand": 1526,
-      "marketUpdatedAt": "2026-11-15T13:42:29.000Z"
-    },
-    {
       "id": "3704540416",
       "station": "V5L-79J",
       "callsign": "V5L-79J",
@@ -3302,6 +3284,24 @@
       "sellPrice": 100007,
       "demand": 12100,
       "marketUpdatedAt": "2022-01-05T09:27:37.000Z"
+    },
+    {
+      "id": "3714044672",
+      "station": "BIRD TURD",
+      "callsign": "B3V-5VH",
+      "dockingAccess": "Squadron Friends",
+      "carrierClass": "drake",
+      "system": "Eol Prou PC-K c9-221",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 8.94896554776025,
+      "arrivalLs": 2657.047622,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 124933,
+      "demand": 1526,
+      "marketUpdatedAt": "2026-11-15T13:42:29.000Z"
     },
     {
       "id": "3712953600",
@@ -3527,12 +3527,12 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 10.2365097964345,
-      "arrivalLs": 2419.681993,
+      "arrivalLs": 2419.685329,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53747,
       "demand": 36,
-      "marketUpdatedAt": "2026-12-06T09:49:28.000Z"
+      "marketUpdatedAt": "2026-12-06T15:31:23.000Z"
     },
     {
       "id": "3702780928",
@@ -5459,12 +5459,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1455.55846,
+      "arrivalLs": 1455.348689,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53482,
       "demand": 95,
-      "marketUpdatedAt": "2026-12-06T12:17:34.000Z"
+      "marketUpdatedAt": "2026-12-06T15:41:02.000Z"
     },
     {
       "id": "3703992064",
