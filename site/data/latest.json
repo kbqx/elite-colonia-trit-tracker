@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T17:01:00.000Z",
+  "generatedAt": "2026-12-07T17:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1987,36 +1987,6 @@
       "marketUpdatedAt": "2026-10-26T19:53:47.000Z"
     },
     {
-      "id": "3921005056",
-      "station": "Uhm's Service",
-      "system": "Ogmar",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.62460370466377,
-      "arrivalLs": 1730.394296,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 50991,
-      "demand": 124,
-      "marketUpdatedAt": "2026-11-22T04:30:56.000Z"
-    },
-    {
-      "id": "3921005568",
-      "station": "Joshi's Astrophysics",
-      "system": "Ogmar",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.62460370466377,
-      "arrivalLs": 1731.371802,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57641,
-      "demand": 803,
-      "marketUpdatedAt": "2026-09-13T08:25:02.000Z"
-    },
-    {
       "id": "3921007360",
       "station": "Boulaid Command Facility",
       "system": "Ogmar",
@@ -2045,6 +2015,36 @@
       "sellPrice": 57433,
       "demand": 268,
       "marketUpdatedAt": "2026-11-06T06:46:47.000Z"
+    },
+    {
+      "id": "3921005056",
+      "station": "Uhm's Service",
+      "system": "Ogmar",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.62460370466377,
+      "arrivalLs": 1730.394296,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 50991,
+      "demand": 124,
+      "marketUpdatedAt": "2026-11-22T04:30:56.000Z"
+    },
+    {
+      "id": "3921005568",
+      "station": "Joshi's Astrophysics",
+      "system": "Ogmar",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.62460370466377,
+      "arrivalLs": 1731.371802,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57641,
+      "demand": 803,
+      "marketUpdatedAt": "2026-09-13T08:25:02.000Z"
     },
     {
       "id": "3702588672",
@@ -3545,7 +3545,7 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 10.2365097964345,
-      "arrivalLs": 2419.708985,
+      "arrivalLs": 2419.820861,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53747,
@@ -5129,12 +5129,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 18.2348770817766,
-      "arrivalLs": 685.511964,
+      "arrivalLs": 685.514862,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53965,
       "demand": 2778,
-      "marketUpdatedAt": "2026-12-07T16:20:04.000Z"
+      "marketUpdatedAt": "2026-12-07T17:01:04.000Z"
     },
     {
       "id": "3703151360",
@@ -5372,12 +5372,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1458.092783,
+      "arrivalLs": 1458.803376,
       "buyPrice": 52952,
-      "supply": 10,
+      "supply": 3,
       "sellPrice": 52222,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-07T06:53:27.000Z"
+      "marketUpdatedAt": "2026-12-07T16:56:26.000Z"
     },
     {
       "id": "3714797824",
@@ -5513,12 +5513,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1453.848777,
+      "arrivalLs": 1453.836383,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 53482,
-      "demand": 95,
-      "marketUpdatedAt": "2026-12-07T04:59:28.000Z"
+      "sellPrice": 53485,
+      "demand": 96,
+      "marketUpdatedAt": "2026-12-07T17:01:02.000Z"
     },
     {
       "id": "3703992064",
