@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T16:01:00.000Z",
+  "generatedAt": "2026-12-07T16:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -2306,12 +2306,12 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 26.003419,
+      "arrivalLs": 25.981023,
       "buyPrice": 53764,
-      "supply": 14,
+      "supply": 49,
       "sellPrice": 53061,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-07T02:33:36.000Z"
+      "marketUpdatedAt": "2026-12-07T13:30:57.000Z"
     },
     {
       "id": "3707139328",
@@ -2447,7 +2447,7 @@
       "typeLabel": "Settlement",
       "maxPad": "M",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 1765.447626,
+      "arrivalLs": 1765.436813,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53699,
@@ -2486,24 +2486,6 @@
       "sellPrice": 30079,
       "demand": 2001,
       "marketUpdatedAt": "2021-02-16T02:14:53.000Z"
-    },
-    {
-      "id": "3710576128",
-      "station": "CLASYLLEE",
-      "callsign": "B9V-78L",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Ratraii",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 25.968581,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 2565,
-      "demand": 1434,
-      "marketUpdatedAt": "2026-08-26T08:27:27.000Z"
     },
     {
       "id": "3920540416",
@@ -2675,6 +2657,24 @@
       "sellPrice": 51294,
       "demand": 1669,
       "marketUpdatedAt": "2026-04-20T19:48:35.000Z"
+    },
+    {
+      "id": "3715793408",
+      "station": "N6T-08N",
+      "callsign": "N6T-08N",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Ratraii",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 9963.234139,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 25694,
+      "demand": 1000,
+      "marketUpdatedAt": "2026-09-22T10:24:10.000Z"
     },
     {
       "id": "3920541440",
@@ -6127,7 +6127,7 @@
       "supply": 11779,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-07T09:33:47.000Z"
+      "marketUpdatedAt": "2026-12-07T15:33:56.000Z"
     },
     {
       "id": "3700076032",
