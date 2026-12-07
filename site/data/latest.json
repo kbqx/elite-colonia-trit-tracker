@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T13:31:00.000Z",
+  "generatedAt": "2026-12-07T15:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -259,24 +259,6 @@
       "marketUpdatedAt": "2026-11-23T21:17:28.000Z"
     },
     {
-      "id": "3711776768",
-      "station": "Into the void",
-      "callsign": "V7Q-5XX",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1007.699411,
-      "buyPrice": 350814,
-      "supply": 14184,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2026-06-19T11:09:56.000Z"
-    },
-    {
       "id": "3701485568",
       "station": "Gen x don't care",
       "callsign": "GXDC",
@@ -347,6 +329,24 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-07-28T07:22:44.000Z"
+    },
+    {
+      "id": "3711776768",
+      "station": "Into the void",
+      "callsign": "V7Q-5XX",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1007.699411,
+      "buyPrice": 350814,
+      "supply": 14184,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2026-06-19T11:09:56.000Z"
     },
     {
       "id": "3715287296",
@@ -985,22 +985,19 @@
       "marketUpdatedAt": "2025-04-27T00:54:07.000Z"
     },
     {
-      "id": "3710220288",
-      "station": "TANNHÄUSER GATE",
-      "callsign": "TZV-LVB",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
+      "id": "3810701056",
+      "station": "Otto's Foundry",
       "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 12.959657,
+      "arrivalLs": 1010.657334,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 70238,
-      "demand": 830,
-      "marketUpdatedAt": "2026-08-10T22:25:30.000Z"
+      "sellPrice": 57546,
+      "demand": 351,
+      "marketUpdatedAt": "2026-12-07T00:37:18.000Z"
     },
     {
       "id": "3810701312",
@@ -1033,39 +1030,6 @@
       "marketUpdatedAt": "2026-12-05T18:26:32.000Z"
     },
     {
-      "id": "3711329024",
-      "station": "USS Grievous Mistake",
-      "callsign": "G9V-5VB",
-      "dockingAccess": "Squadron Friends",
-      "carrierClass": "drake",
-      "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 12.95965,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 51294,
-      "demand": 2968,
-      "marketUpdatedAt": "2026-01-19T13:51:28.000Z"
-    },
-    {
-      "id": "3810701056",
-      "station": "Otto's Foundry",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1010.657334,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57546,
-      "demand": 351,
-      "marketUpdatedAt": "2026-12-07T00:37:18.000Z"
-    },
-    {
       "id": "128667761",
       "station": "Jaques Station",
       "system": "Colonia",
@@ -1073,7 +1037,7 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1565.323218,
+      "arrivalLs": 1565.881503,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 56111,
@@ -1169,6 +1133,42 @@
       "sellPrice": 53807,
       "demand": 539,
       "marketUpdatedAt": "2021-11-14T15:22:24.000Z"
+    },
+    {
+      "id": "3710220288",
+      "station": "TANNHÄUSER GATE",
+      "callsign": "TZV-LVB",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 12.959657,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 70238,
+      "demand": 830,
+      "marketUpdatedAt": "2026-08-10T22:25:30.000Z"
+    },
+    {
+      "id": "3711329024",
+      "station": "USS Grievous Mistake",
+      "callsign": "G9V-5VB",
+      "dockingAccess": "Squadron Friends",
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 12.95965,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 51294,
+      "demand": 2968,
+      "marketUpdatedAt": "2026-01-19T13:51:28.000Z"
     },
     {
       "id": "3711412224",
@@ -1894,7 +1894,7 @@
       "supply": 0,
       "sellPrice": 2565,
       "demand": 1000,
-      "marketUpdatedAt": "2026-12-06T19:52:41.000Z"
+      "marketUpdatedAt": "2026-12-07T14:20:37.000Z"
     },
     {
       "id": "3921005312",
@@ -3538,6 +3538,21 @@
       "marketUpdatedAt": "2026-02-22T00:35:54.000Z"
     },
     {
+      "id": "128986843",
+      "station": "The Divine Apparatus",
+      "system": "Deriso",
+      "kind": "planetary",
+      "typeLabel": "Planetary Outpost",
+      "maxPad": "L",
+      "distanceLy": 10.2365097964345,
+      "arrivalLs": 2419.708985,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53747,
+      "demand": 36,
+      "marketUpdatedAt": "2026-12-06T23:12:35.000Z"
+    },
+    {
       "id": "3702780928",
       "station": "RELENTLESS PURSUIT",
       "callsign": "B1F-T2Z",
@@ -3554,21 +3569,6 @@
       "sellPrice": 60510,
       "demand": 1788,
       "marketUpdatedAt": "2026-12-03T23:04:10.000Z"
-    },
-    {
-      "id": "128986843",
-      "station": "The Divine Apparatus",
-      "system": "Deriso",
-      "kind": "planetary",
-      "typeLabel": "Planetary Outpost",
-      "maxPad": "L",
-      "distanceLy": 10.2365097964345,
-      "arrivalLs": 2419.708985,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53747,
-      "demand": 36,
-      "marketUpdatedAt": "2026-12-06T23:12:35.000Z"
     },
     {
       "id": "3709873152",
@@ -3695,6 +3695,24 @@
       "sellPrice": 2565,
       "demand": 2026,
       "marketUpdatedAt": "2026-11-11T14:33:27.000Z"
+    },
+    {
+      "id": "3707617536",
+      "station": "T4X-WXZ",
+      "callsign": "T4X-WXZ",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Deriso",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 10.2365097964345,
+      "arrivalLs": 0,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 70238,
+      "demand": 2100,
+      "marketUpdatedAt": "2026-10-11T00:53:09.000Z"
     },
     {
       "id": "3708511744",
@@ -5144,12 +5162,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 18.5187299611771,
-      "arrivalLs": 224.367806,
+      "arrivalLs": 224.671842,
       "buyPrice": 53928,
-      "supply": 6,
+      "supply": 75,
       "sellPrice": 53217,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-07T04:05:31.000Z"
+      "marketUpdatedAt": "2026-12-07T13:38:22.000Z"
     },
     {
       "id": "3703429120",
