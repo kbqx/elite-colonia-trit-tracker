@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T04:31:00.000Z",
+  "generatedAt": "2026-12-07T05:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -3115,6 +3115,39 @@
       "marketUpdatedAt": "2026-08-08T17:54:21.000Z"
     },
     {
+      "id": "3922073088",
+      "station": "Lange Biological Site",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 10930.823795,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57439,
+      "demand": 259,
+      "marketUpdatedAt": "2026-11-11T09:27:06.000Z"
+    },
+    {
+      "id": "3707717632",
+      "station": "V4B-G7K",
+      "callsign": "V4B-G7K",
+      "dockingAccess": null,
+      "carrierClass": "drake",
+      "system": "Ratraii",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 18.029713,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 2586,
+      "demand": 1355,
+      "marketUpdatedAt": "2026-08-15T22:23:08.000Z"
+    },
+    {
       "id": "3920541696",
       "station": "Yamazaki Research Institution",
       "system": "Ratraii",
@@ -3215,39 +3248,6 @@
       "sellPrice": 51294,
       "demand": 666,
       "marketUpdatedAt": "2025-03-28T02:44:52.000Z"
-    },
-    {
-      "id": "3922073088",
-      "station": "Lange Biological Site",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 10930.823795,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57439,
-      "demand": 259,
-      "marketUpdatedAt": "2026-11-11T09:27:06.000Z"
-    },
-    {
-      "id": "3707717632",
-      "station": "V4B-G7K",
-      "callsign": "V4B-G7K",
-      "dockingAccess": null,
-      "carrierClass": "drake",
-      "system": "Ratraii",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 18.029713,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 2586,
-      "demand": 1355,
-      "marketUpdatedAt": "2026-08-15T22:23:08.000Z"
     },
     {
       "id": "3708883968",
@@ -6091,7 +6091,7 @@
       "supply": 11779,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-07T01:33:37.000Z"
+      "marketUpdatedAt": "2026-12-07T03:33:41.000Z"
     },
     {
       "id": "3700076032",
