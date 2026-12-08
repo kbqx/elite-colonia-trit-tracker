@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T13:31:00.000Z",
+  "generatedAt": "2026-12-08T14:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1019,12 +1019,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1567.442165,
+      "arrivalLs": 1567.470023,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 56116,
-      "demand": 2463,
-      "marketUpdatedAt": "2026-12-08T11:56:36.000Z"
+      "demand": 2464,
+      "marketUpdatedAt": "2026-12-08T13:41:37.000Z"
     },
     {
       "id": "3700353792",
@@ -2332,6 +2332,39 @@
       "marketUpdatedAt": "2026-08-06T13:59:12.000Z"
     },
     {
+      "id": "128867659",
+      "station": "Exodus Reach",
+      "system": "Ratraii",
+      "kind": "orbital",
+      "typeLabel": "Outpost",
+      "maxPad": "M",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 943.704086,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57636,
+      "demand": 5816,
+      "marketUpdatedAt": "2026-12-08T05:40:33.000Z"
+    },
+    {
+      "id": "3701958400",
+      "station": "K6J-4KN",
+      "callsign": "K6J-4KN",
+      "dockingAccess": null,
+      "carrierClass": "drake",
+      "system": "Ratraii",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 25.98407,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 30079,
+      "demand": 2001,
+      "marketUpdatedAt": "2021-02-16T02:14:53.000Z"
+    },
+    {
       "id": "3920540672",
       "station": "Ozarkevich Defence Outpost",
       "system": "Ratraii",
@@ -2435,39 +2468,6 @@
       "sellPrice": 53699,
       "demand": 34,
       "marketUpdatedAt": "2026-12-05T01:11:56.000Z"
-    },
-    {
-      "id": "128867659",
-      "station": "Exodus Reach",
-      "system": "Ratraii",
-      "kind": "orbital",
-      "typeLabel": "Outpost",
-      "maxPad": "M",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 943.704086,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57636,
-      "demand": 5816,
-      "marketUpdatedAt": "2026-12-08T05:40:33.000Z"
-    },
-    {
-      "id": "3701958400",
-      "station": "K6J-4KN",
-      "callsign": "K6J-4KN",
-      "dockingAccess": null,
-      "carrierClass": "drake",
-      "system": "Ratraii",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 25.98407,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 30079,
-      "demand": 2001,
-      "marketUpdatedAt": "2021-02-16T02:14:53.000Z"
     },
     {
       "id": "3921625088",
