@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T15:31:00.000Z",
+  "generatedAt": "2026-12-08T16:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -403,6 +403,21 @@
       "marketUpdatedAt": "2026-10-26T00:37:19.000Z"
     },
     {
+      "id": "3810706944",
+      "station": "Diawara Biochemical Facility",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "S",
+      "distanceLy": 0,
+      "arrivalLs": 1488.663618,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53781,
+      "demand": 164,
+      "marketUpdatedAt": "2026-11-22T23:04:04.000Z"
+    },
+    {
       "id": "3810709760",
       "station": "Bak Industrial Facility",
       "system": "Colonia",
@@ -611,21 +626,6 @@
       "sellPrice": 2565,
       "demand": 270,
       "marketUpdatedAt": "2026-03-14T02:29:50.000Z"
-    },
-    {
-      "id": "3810706944",
-      "station": "Diawara Biochemical Facility",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "S",
-      "distanceLy": 0,
-      "arrivalLs": 1488.663618,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53781,
-      "demand": 164,
-      "marketUpdatedAt": "2026-11-22T23:04:04.000Z"
     },
     {
       "id": "3810701568",
@@ -4136,12 +4136,12 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 13.9295450953181,
-      "arrivalLs": 2139.673152,
+      "arrivalLs": 2139.411352,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 51717,
       "demand": 1993,
-      "marketUpdatedAt": "2026-12-08T07:02:13.000Z"
+      "marketUpdatedAt": "2026-12-08T13:18:11.000Z"
     },
     {
       "id": "3715708416",
@@ -4658,7 +4658,7 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 16.1253936482958,
-      "arrivalLs": 147.528894,
+      "arrivalLs": 147.381901,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 51294,
@@ -5144,12 +5144,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 18.5187299611771,
-      "arrivalLs": 224.371781,
+      "arrivalLs": 224.64503,
       "buyPrice": 53928,
-      "supply": 73,
+      "supply": 158,
       "sellPrice": 53217,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-08T01:04:45.000Z"
+      "marketUpdatedAt": "2026-12-08T11:36:37.000Z"
     },
     {
       "id": "3703429120",
@@ -7034,7 +7034,7 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 36.3891322418177,
-      "arrivalLs": 1832.443597,
+      "arrivalLs": 1832.499856,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53692,
