@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T14:01:00.000Z",
+  "generatedAt": "2026-12-11T15:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -403,21 +403,6 @@
       "marketUpdatedAt": "2026-10-26T00:37:19.000Z"
     },
     {
-      "id": "3810707456",
-      "station": "Schneider Industrial Depot",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 3719.239558,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 56470,
-      "demand": 359,
-      "marketUpdatedAt": "2026-12-07T23:09:03.000Z"
-    },
-    {
       "id": "3810706944",
       "station": "Diawara Biochemical Facility",
       "system": "Colonia",
@@ -521,6 +506,21 @@
       "sellPrice": 53781,
       "demand": 110,
       "marketUpdatedAt": "2026-10-31T09:53:26.000Z"
+    },
+    {
+      "id": "3810707456",
+      "station": "Schneider Industrial Depot",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 3719.239558,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 56470,
+      "demand": 359,
+      "marketUpdatedAt": "2026-12-07T23:09:03.000Z"
     },
     {
       "id": "3810707968",
@@ -1019,7 +1019,7 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1569.405091,
+      "arrivalLs": 1570.196037,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 56026,
@@ -1586,12 +1586,12 @@
       "typeLabel": "Squadron Carrier",
       "maxPad": "L",
       "distanceLy": 4.4983721013829,
-      "arrivalLs": 17.090918,
+      "arrivalLs": 17.091067,
       "buyPrice": 124510,
-      "supply": 45676,
+      "supply": 43340,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-06T22:41:12.000Z"
+      "marketUpdatedAt": "2026-12-11T14:51:46.000Z"
     },
     {
       "id": "3704938240",
@@ -1610,6 +1610,24 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-01-24T21:22:48.000Z"
+    },
+    {
+      "id": "3716254720",
+      "station": "PGFS",
+      "callsign": "PGFS",
+      "dockingAccess": "All",
+      "carrierClass": "squadron",
+      "system": "Eol Prou LW-L c8-75",
+      "kind": "carrier",
+      "typeLabel": "Squadron Carrier",
+      "maxPad": "L",
+      "distanceLy": 4.4983721013829,
+      "arrivalLs": 17.091059,
+      "buyPrice": 124510,
+      "supply": 53603,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2026-12-11T14:47:41.000Z"
     },
     {
       "id": "3708048896",
@@ -2324,7 +2342,7 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 26.039968,
+      "arrivalLs": 25.99451,
       "buyPrice": 53764,
       "supply": 18,
       "sellPrice": 53061,
@@ -2984,7 +3002,7 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 1770.779122,
+      "arrivalLs": 1773.247956,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53699,
@@ -3956,12 +3974,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 11.5479215527081,
-      "arrivalLs": 1011.447794,
+      "arrivalLs": 1013.393505,
       "buyPrice": 57565,
-      "supply": 204,
+      "supply": 227,
       "sellPrice": 56943,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-10T19:55:39.000Z"
+      "marketUpdatedAt": "2026-12-11T12:33:07.000Z"
     },
     {
       "id": "3712907776",
@@ -4691,7 +4709,7 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 16.1253936482958,
-      "arrivalLs": 353.616619,
+      "arrivalLs": 353.617481,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57700,
@@ -5144,12 +5162,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 18.5187299611771,
-      "arrivalLs": 224.533789,
+      "arrivalLs": 224.684841,
       "buyPrice": 53928,
-      "supply": 230,
+      "supply": 268,
       "sellPrice": 53217,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-11T10:05:50.000Z"
+      "marketUpdatedAt": "2026-12-11T15:11:54.000Z"
     },
     {
       "id": "3703429120",
@@ -5354,7 +5372,7 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1459.569284,
+      "arrivalLs": 1460.004013,
       "buyPrice": 52952,
       "supply": 244,
       "sellPrice": 52222,
@@ -5513,7 +5531,7 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1464.012956,
+      "arrivalLs": 1463.684162,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53492,
