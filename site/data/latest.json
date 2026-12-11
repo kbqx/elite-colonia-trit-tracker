@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T15:31:00.000Z",
+  "generatedAt": "2026-12-11T16:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -628,51 +628,6 @@
       "marketUpdatedAt": "2026-03-14T02:29:50.000Z"
     },
     {
-      "id": "3810703360",
-      "station": "Lavoie Genetics Institution",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1493.8442,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 56712,
-      "demand": 537,
-      "marketUpdatedAt": "2026-12-07T22:36:59.000Z"
-    },
-    {
-      "id": "3810704128",
-      "station": "Qian Synthetics Exchange",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1488.658735,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53781,
-      "demand": 162,
-      "marketUpdatedAt": "2026-12-06T20:31:25.000Z"
-    },
-    {
-      "id": "3810701568",
-      "station": "Taylor Engineering Foundry",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 2550.282405,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57835,
-      "demand": 777,
-      "marketUpdatedAt": "2026-12-04T23:08:06.000Z"
-    },
-    {
       "id": "3811459584",
       "station": "Faconti Industrial Productions",
       "system": "Colonia",
@@ -800,6 +755,51 @@
       "sellPrice": 59998,
       "demand": 4000,
       "marketUpdatedAt": "2026-10-22T23:06:53.000Z"
+    },
+    {
+      "id": "3810703360",
+      "station": "Lavoie Genetics Institution",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1493.8442,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 56712,
+      "demand": 537,
+      "marketUpdatedAt": "2026-12-07T22:36:59.000Z"
+    },
+    {
+      "id": "3810704128",
+      "station": "Qian Synthetics Exchange",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1488.658735,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53781,
+      "demand": 162,
+      "marketUpdatedAt": "2026-12-06T20:31:25.000Z"
+    },
+    {
+      "id": "3810701568",
+      "station": "Taylor Engineering Foundry",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 2550.282405,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57835,
+      "demand": 777,
+      "marketUpdatedAt": "2026-12-04T23:08:06.000Z"
     },
     {
       "id": "3811459328",
@@ -1019,7 +1019,7 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1570.196037,
+      "arrivalLs": 1570.264483,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 56026,
@@ -5942,12 +5942,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3197.650674,
+      "arrivalLs": 3200.634435,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53395,
       "demand": 54,
-      "marketUpdatedAt": "2026-12-10T21:02:12.000Z"
+      "marketUpdatedAt": "2026-12-11T12:00:27.000Z"
     },
     {
       "id": "3703725056",
@@ -6163,7 +6163,7 @@
       "supply": 5830,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-11T09:38:45.000Z"
+      "marketUpdatedAt": "2026-12-11T13:38:51.000Z"
     },
     {
       "id": "3716253184",
