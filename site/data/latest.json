@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T14:01:00.000Z",
+  "generatedAt": "2026-12-12T15:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -41,24 +41,6 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-09-04T07:59:56.000Z"
-    },
-    {
-      "id": "3711031808",
-      "station": "K2X-B9Q",
-      "callsign": "K2X-B9Q",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 12.959674,
-      "buyPrice": 5129400,
-      "supply": 7679,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2025-09-08T16:15:01.000Z"
     },
     {
       "id": "3700010240",
@@ -149,6 +131,24 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-08-23T14:52:44.000Z"
+    },
+    {
+      "id": "3711031808",
+      "station": "K2X-B9Q",
+      "callsign": "K2X-B9Q",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 12.959674,
+      "buyPrice": 5129400,
+      "supply": 7679,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2025-09-08T16:15:01.000Z"
     },
     {
       "id": "3712532736",
@@ -809,7 +809,7 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 3717.622504,
+      "arrivalLs": 3704.378781,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57792,
@@ -869,7 +869,7 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 3716.519973,
+      "arrivalLs": 3714.871109,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53781,
@@ -1019,12 +1019,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1571.51553,
+      "arrivalLs": 1571.432031,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 56028,
-      "demand": 2166,
-      "marketUpdatedAt": "2026-12-12T12:58:00.000Z"
+      "sellPrice": 56029,
+      "demand": 2167,
+      "marketUpdatedAt": "2026-12-12T14:29:45.000Z"
     },
     {
       "id": "3700353792",
@@ -4028,12 +4028,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 11.5479215527081,
-      "arrivalLs": 1012.505738,
+      "arrivalLs": 1012.795516,
       "buyPrice": 57565,
-      "supply": 239,
+      "supply": 260,
       "sellPrice": 56943,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-11T22:42:22.000Z"
+      "marketUpdatedAt": "2026-12-12T13:43:40.000Z"
     },
     {
       "id": "3700486656",
@@ -6199,7 +6199,7 @@
       "supply": 23537,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-12T09:40:23.000Z"
+      "marketUpdatedAt": "2026-12-12T13:40:27.000Z"
     },
     {
       "id": "3716253184",
@@ -7306,6 +7306,21 @@
       "marketUpdatedAt": "2026-08-22T15:59:29.000Z"
     },
     {
+      "id": "3920836864",
+      "station": "Almeida-Vega Industrial Holdings",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "S",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 1753.405126,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53692,
+      "demand": 14,
+      "marketUpdatedAt": "2026-10-21T02:40:08.000Z"
+    },
+    {
       "id": "3920839424",
       "station": "Babu Chemical Works",
       "system": "Carcosa",
@@ -7397,21 +7412,6 @@
       "sellPrice": 60496,
       "demand": 3066,
       "marketUpdatedAt": "2024-01-25T16:51:30.000Z"
-    },
-    {
-      "id": "3920836864",
-      "station": "Almeida-Vega Industrial Holdings",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "S",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 1753.405126,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53692,
-      "demand": 14,
-      "marketUpdatedAt": "2026-10-21T02:40:08.000Z"
     },
     {
       "id": "3703332352",
