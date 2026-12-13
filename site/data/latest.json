@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T15:31:00.000Z",
+  "generatedAt": "2026-12-13T16:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -2360,12 +2360,12 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 26.013005,
+      "arrivalLs": 25.970539,
       "buyPrice": 53764,
-      "supply": 5,
+      "supply": 2,
       "sellPrice": 53061,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-13T14:05:08.000Z"
+      "marketUpdatedAt": "2026-12-13T15:27:56.000Z"
     },
     {
       "id": "3707139328",
@@ -5462,7 +5462,7 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1460.543724,
+      "arrivalLs": 1460.318875,
       "buyPrice": 52952,
       "supply": 32,
       "sellPrice": 52222,
@@ -5621,12 +5621,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1457.366228,
+      "arrivalLs": 1457.213011,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 53496,
-      "demand": 99,
-      "marketUpdatedAt": "2026-12-13T05:00:58.000Z"
+      "sellPrice": 53499,
+      "demand": 100,
+      "marketUpdatedAt": "2026-12-13T15:14:16.000Z"
     },
     {
       "id": "3703992064",
@@ -6032,7 +6032,7 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3190.66529,
+      "arrivalLs": 3190.768649,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53389,
