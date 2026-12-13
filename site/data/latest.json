@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T15:01:00.000Z",
+  "generatedAt": "2026-12-13T15:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -4100,12 +4100,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 11.5479215527081,
-      "arrivalLs": 1011.475285,
+      "arrivalLs": 1011.726476,
       "buyPrice": 57565,
       "supply": 17,
       "sellPrice": 56943,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-13T12:54:17.000Z"
+      "marketUpdatedAt": "2026-12-13T13:31:54.000Z"
     },
     {
       "id": "3700486656",
@@ -4118,12 +4118,12 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 11.5479215527081,
-      "arrivalLs": 1426.979599,
+      "arrivalLs": 1428.882992,
       "buyPrice": 2565,
       "supply": 1789,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-12T22:23:40.000Z"
+      "marketUpdatedAt": "2026-12-13T14:37:37.000Z"
     },
     {
       "id": "3712907776",
