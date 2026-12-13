@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T11:01:00.000Z",
+  "generatedAt": "2026-12-13T12:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1004,7 +1004,7 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 3715.027377,
+      "arrivalLs": 3713.524531,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 54011,
@@ -1019,7 +1019,7 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1571.792029,
+      "arrivalLs": 1572.22788,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 56008,
@@ -3653,12 +3653,12 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 10.2365097964345,
-      "arrivalLs": 2422.925635,
+      "arrivalLs": 2423.283346,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53747,
       "demand": 36,
-      "marketUpdatedAt": "2026-12-11T05:05:24.000Z"
+      "marketUpdatedAt": "2026-12-13T11:23:04.000Z"
     },
     {
       "id": "3702780928",
@@ -5462,12 +5462,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1460.555952,
+      "arrivalLs": 1460.991234,
       "buyPrice": 52952,
-      "supply": 20,
+      "supply": 14,
       "sellPrice": 52222,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-13T05:12:53.000Z"
+      "marketUpdatedAt": "2026-12-13T11:22:58.000Z"
     },
     {
       "id": "3714797824",
@@ -5621,7 +5621,7 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1458.126937,
+      "arrivalLs": 1457.599954,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53496,
@@ -5989,24 +5989,6 @@
       "marketUpdatedAt": "2026-12-03T19:50:38.000Z"
     },
     {
-      "id": "3707879424",
-      "station": "W0X-70K",
-      "callsign": "W0X-70K",
-      "dockingAccess": null,
-      "carrierClass": "drake",
-      "system": "Asura",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 22.2922045301155,
-      "arrivalLs": 3387.230044,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 52407,
-      "demand": 7832,
-      "marketUpdatedAt": "2023-04-20T16:52:28.000Z"
-    },
-    {
       "id": "3707206144",
       "station": "USS CYGNUS II",
       "callsign": "KLZ-32Z",
@@ -6023,6 +6005,24 @@
       "sellPrice": 90206,
       "demand": 160,
       "marketUpdatedAt": "2026-08-09T01:59:25.000Z"
+    },
+    {
+      "id": "3707879424",
+      "station": "W0X-70K",
+      "callsign": "W0X-70K",
+      "dockingAccess": null,
+      "carrierClass": "drake",
+      "system": "Asura",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 22.2922045301155,
+      "arrivalLs": 3387.230044,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 52407,
+      "demand": 7832,
+      "marketUpdatedAt": "2023-04-20T16:52:28.000Z"
     },
     {
       "id": "128677255",
