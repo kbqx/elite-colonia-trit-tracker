@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T16:31:00.000Z",
+  "generatedAt": "2026-12-13T17:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -2227,6 +2227,24 @@
       "marketUpdatedAt": "2026-12-11T20:12:52.000Z"
     },
     {
+      "id": "3709840128",
+      "station": "Q6H-L5Z",
+      "callsign": "Q6H-L5Z",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Ratraii",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 18.050674,
+      "buyPrice": 120414,
+      "supply": 19921,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2026-12-04T19:56:18.000Z"
+    },
+    {
       "id": "3702018560",
       "station": "G6B-43Z",
       "callsign": "G6B-43Z",
@@ -2279,24 +2297,6 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-08-11T19:30:51.000Z"
-    },
-    {
-      "id": "3709840128",
-      "station": "Q6H-L5Z",
-      "callsign": "Q6H-L5Z",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Ratraii",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 18.050674,
-      "buyPrice": 120414,
-      "supply": 19921,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2026-12-04T19:56:18.000Z"
     },
     {
       "id": "3713596928",
@@ -2845,6 +2845,24 @@
       "marketUpdatedAt": "2026-11-11T09:42:51.000Z"
     },
     {
+      "id": "3709730304",
+      "station": "K9G-83Z",
+      "callsign": "K9G-83Z",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Ratraii",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 26.032517,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 56837,
+      "demand": 1759,
+      "marketUpdatedAt": "2025-07-12T19:42:36.000Z"
+    },
+    {
       "id": "3702714880",
       "station": "Spirit of Freedom",
       "callsign": "B2L-01B",
@@ -2915,24 +2933,6 @@
       "sellPrice": 51294,
       "demand": 1872,
       "marketUpdatedAt": "2026-03-09T14:27:22.000Z"
-    },
-    {
-      "id": "3709730304",
-      "station": "K9G-83Z",
-      "callsign": "K9G-83Z",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Ratraii",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 26.032517,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 56837,
-      "demand": 1759,
-      "marketUpdatedAt": "2025-07-12T19:42:36.000Z"
     },
     {
       "id": "3712719616",
@@ -3664,6 +3664,21 @@
       "marketUpdatedAt": "2026-12-13T05:58:56.000Z"
     },
     {
+      "id": "128986843",
+      "station": "The Divine Apparatus",
+      "system": "Deriso",
+      "kind": "planetary",
+      "typeLabel": "Planetary Outpost",
+      "maxPad": "L",
+      "distanceLy": 10.2365097964345,
+      "arrivalLs": 2423.408148,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53747,
+      "demand": 36,
+      "marketUpdatedAt": "2026-12-13T16:19:18.000Z"
+    },
+    {
       "id": "3702780928",
       "station": "RELENTLESS PURSUIT",
       "callsign": "B1F-T2Z",
@@ -3680,21 +3695,6 @@
       "sellPrice": 60510,
       "demand": 1788,
       "marketUpdatedAt": "2026-12-03T23:04:10.000Z"
-    },
-    {
-      "id": "128986843",
-      "station": "The Divine Apparatus",
-      "system": "Deriso",
-      "kind": "planetary",
-      "typeLabel": "Planetary Outpost",
-      "maxPad": "L",
-      "distanceLy": 10.2365097964345,
-      "arrivalLs": 2423.297622,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53747,
-      "demand": 36,
-      "marketUpdatedAt": "2026-12-13T11:23:04.000Z"
     },
     {
       "id": "3709873152",
