@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T14:01:00.000Z",
+  "generatedAt": "2026-12-14T14:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -5171,12 +5171,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 17.8389879810347,
-      "arrivalLs": 1426.032771,
+      "arrivalLs": 1425.427868,
       "buyPrice": 54242,
-      "supply": 40,
+      "supply": 117,
       "sellPrice": 53217,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-14T04:04:40.000Z"
+      "marketUpdatedAt": "2026-12-14T12:16:12.000Z"
     },
     {
       "id": "128781009",
@@ -7352,7 +7352,7 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 36.3891322418177,
-      "arrivalLs": 1843.758086,
+      "arrivalLs": 1834.405756,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 61701,
@@ -7412,6 +7412,24 @@
       "sellPrice": 2565,
       "demand": 507,
       "marketUpdatedAt": "2026-08-22T15:59:29.000Z"
+    },
+    {
+      "id": "3705280256",
+      "station": "KOSST AMOJAN",
+      "callsign": "XNW-74Z",
+      "dockingAccess": null,
+      "carrierClass": "drake",
+      "system": "Carcosa",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 2667.616214,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 60496,
+      "demand": 3066,
+      "marketUpdatedAt": "2024-01-25T16:51:30.000Z"
     },
     {
       "id": "3920836864",
@@ -7502,24 +7520,6 @@
       "sellPrice": 53692,
       "demand": 80,
       "marketUpdatedAt": "2026-08-28T20:13:51.000Z"
-    },
-    {
-      "id": "3705280256",
-      "station": "KOSST AMOJAN",
-      "callsign": "XNW-74Z",
-      "dockingAccess": null,
-      "carrierClass": "drake",
-      "system": "Carcosa",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 2667.616214,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 60496,
-      "demand": 3066,
-      "marketUpdatedAt": "2024-01-25T16:51:30.000Z"
     },
     {
       "id": "3703332352",
