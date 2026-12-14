@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T12:31:00.000Z",
+  "generatedAt": "2026-12-14T13:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -2353,21 +2353,6 @@
       "marketUpdatedAt": "2023-04-05T21:01:37.000Z"
     },
     {
-      "id": "128732581",
-      "station": "Colonia Dream",
-      "system": "Ratraii",
-      "kind": "orbital",
-      "typeLabel": "Coriolis Starport",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 26.009154,
-      "buyPrice": 53764,
-      "supply": 15,
-      "sellPrice": 53061,
-      "demand": 1,
-      "marketUpdatedAt": "2026-12-13T20:43:28.000Z"
-    },
-    {
       "id": "3707139328",
       "station": "W2F-29V",
       "callsign": "W2F-29V",
@@ -3266,6 +3251,21 @@
       "sellPrice": 57468,
       "demand": 272,
       "marketUpdatedAt": "2026-11-22T22:39:52.000Z"
+    },
+    {
+      "id": "128732581",
+      "station": "Colonia Dream",
+      "system": "Ratraii",
+      "kind": "orbital",
+      "typeLabel": "Coriolis Starport",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 25.995201,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53061,
+      "demand": 1,
+      "marketUpdatedAt": "2026-12-14T12:10:46.000Z"
     },
     {
       "id": "3700101376",
@@ -4853,12 +4853,12 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 16.1253936482958,
-      "arrivalLs": 353.700545,
+      "arrivalLs": 353.651914,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57700,
       "demand": 5245,
-      "marketUpdatedAt": "2026-12-14T01:38:58.000Z"
+      "marketUpdatedAt": "2026-12-14T12:08:27.000Z"
     },
     {
       "id": "3700547328",
