@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T01:01:00.000Z",
+  "generatedAt": "2026-12-14T02:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -776,7 +776,7 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1011.963263,
+      "arrivalLs": 1014.595765,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 77406,
@@ -1004,7 +1004,7 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 3713.524531,
+      "arrivalLs": 3712.636734,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 54011,
@@ -1019,7 +1019,7 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1571.735793,
+      "arrivalLs": 1571.533422,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 56000,
@@ -2273,7 +2273,7 @@
       "typeLabel": "Squadron Carrier",
       "maxPad": "L",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 26.045974,
+      "arrivalLs": 25.989991,
       "buyPrice": 124510,
       "supply": 6924,
       "sellPrice": null,
@@ -3484,24 +3484,6 @@
       "marketUpdatedAt": "2026-08-15T05:45:17.000Z"
     },
     {
-      "id": "3708245248",
-      "station": "gr8 mistakes",
-      "callsign": "TFX-T2J",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Eol Prou LW-L c8-16",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 9.45027074678287,
-      "arrivalLs": 0,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 10341,
-      "demand": 1000,
-      "marketUpdatedAt": "2024-12-10T16:54:58.000Z"
-    },
-    {
       "id": "3711727872",
       "station": "G7L-N2Z",
       "callsign": "G7L-N2Z",
@@ -3682,6 +3664,21 @@
       "marketUpdatedAt": "2026-12-13T23:04:31.000Z"
     },
     {
+      "id": "128986843",
+      "station": "The Divine Apparatus",
+      "system": "Deriso",
+      "kind": "planetary",
+      "typeLabel": "Planetary Outpost",
+      "maxPad": "L",
+      "distanceLy": 10.2365097964345,
+      "arrivalLs": 2423.564376,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53747,
+      "demand": 36,
+      "marketUpdatedAt": "2026-12-13T20:37:36.000Z"
+    },
+    {
       "id": "3702780928",
       "station": "RELENTLESS PURSUIT",
       "callsign": "B1F-T2Z",
@@ -3698,21 +3695,6 @@
       "sellPrice": 60510,
       "demand": 1788,
       "marketUpdatedAt": "2026-12-03T23:04:10.000Z"
-    },
-    {
-      "id": "128986843",
-      "station": "The Divine Apparatus",
-      "system": "Deriso",
-      "kind": "planetary",
-      "typeLabel": "Planetary Outpost",
-      "maxPad": "L",
-      "distanceLy": 10.2365097964345,
-      "arrivalLs": 2423.564376,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53747,
-      "demand": 36,
-      "marketUpdatedAt": "2026-12-13T20:37:36.000Z"
     },
     {
       "id": "3709873152",
@@ -4522,6 +4504,24 @@
       "marketUpdatedAt": "2026-12-11T03:13:12.000Z"
     },
     {
+      "id": "3708756224",
+      "station": "MRIB",
+      "callsign": "MRIB",
+      "dockingAccess": "All",
+      "carrierClass": "squadron",
+      "system": "Tir",
+      "kind": "carrier",
+      "typeLabel": "Squadron Carrier",
+      "maxPad": "L",
+      "distanceLy": 16.1253936482958,
+      "arrivalLs": 147.397872,
+      "buyPrice": 124510,
+      "supply": 48102,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2026-12-14T00:51:28.000Z"
+    },
+    {
       "id": "3701816320",
       "station": "THE RYDIA",
       "callsign": "VHG-5TL",
@@ -5146,6 +5146,21 @@
       "marketUpdatedAt": "2026-08-01T00:05:29.000Z"
     },
     {
+      "id": "128867915",
+      "station": "Berman Market",
+      "system": "Alberta",
+      "kind": "orbital",
+      "typeLabel": "Outpost",
+      "maxPad": "M",
+      "distanceLy": 17.8389879810347,
+      "arrivalLs": 1425.880457,
+      "buyPrice": 54242,
+      "supply": 52,
+      "sellPrice": 53217,
+      "demand": 1,
+      "marketUpdatedAt": "2026-12-14T01:12:07.000Z"
+    },
+    {
       "id": "128781009",
       "station": "Kraft Works",
       "system": "Alberta",
@@ -5177,21 +5192,6 @@
       "sellPrice": 70007,
       "demand": 998,
       "marketUpdatedAt": "2025-06-13T20:50:23.000Z"
-    },
-    {
-      "id": "128867915",
-      "station": "Berman Market",
-      "system": "Alberta",
-      "kind": "orbital",
-      "typeLabel": "Outpost",
-      "maxPad": "M",
-      "distanceLy": 17.8389879810347,
-      "arrivalLs": 1425.378827,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53217,
-      "demand": 1,
-      "marketUpdatedAt": "2026-12-13T21:39:48.000Z"
     },
     {
       "id": "3704345088",
@@ -5429,12 +5429,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1497.492194,
-      "buyPrice": 53317,
-      "supply": 149,
-      "sellPrice": 52222,
+      "arrivalLs": 1498.9167,
+      "buyPrice": 57050,
+      "supply": 362,
+      "sellPrice": 55878,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-13T13:12:49.000Z"
+      "marketUpdatedAt": "2026-12-14T00:55:58.000Z"
     },
     {
       "id": "3700763648",
@@ -5480,12 +5480,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1461.288211,
+      "arrivalLs": 1460.672941,
       "buyPrice": 56659,
-      "supply": 5,
+      "supply": 95,
       "sellPrice": 55878,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-13T18:14:22.000Z"
+      "marketUpdatedAt": "2026-12-14T01:19:44.000Z"
     },
     {
       "id": "3714797824",
@@ -5650,6 +5650,21 @@
       "marketUpdatedAt": "2023-08-10T20:41:23.000Z"
     },
     {
+      "id": "128681095",
+      "station": "The Brig",
+      "system": "Luchtaine",
+      "kind": "planetary",
+      "typeLabel": "Planetary Port",
+      "maxPad": "L",
+      "distanceLy": 19.6307963175848,
+      "arrivalLs": 1456.628577,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53499,
+      "demand": 100,
+      "marketUpdatedAt": "2026-12-13T22:10:29.000Z"
+    },
+    {
       "id": "3703992064",
       "station": "King charles III",
       "callsign": "T9X-N4Z",
@@ -5684,21 +5699,6 @@
       "sellPrice": 77406,
       "demand": 627,
       "marketUpdatedAt": "2026-11-16T23:10:38.000Z"
-    },
-    {
-      "id": "128681095",
-      "station": "The Brig",
-      "system": "Luchtaine",
-      "kind": "planetary",
-      "typeLabel": "Planetary Port",
-      "maxPad": "L",
-      "distanceLy": 19.6307963175848,
-      "arrivalLs": 1456.655287,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53499,
-      "demand": 100,
-      "marketUpdatedAt": "2026-12-13T22:10:29.000Z"
     },
     {
       "id": "3700598784",
@@ -6068,7 +6068,7 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3193.302604,
+      "arrivalLs": 3194.559188,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53389,
@@ -6371,12 +6371,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 25.8159047391332,
-      "arrivalLs": 1045.706746,
-      "buyPrice": 50354,
-      "supply": 69,
-      "sellPrice": 49735,
+      "arrivalLs": 1045.631081,
+      "buyPrice": 53880,
+      "supply": 1953,
+      "sellPrice": 53217,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-04T09:20:27.000Z"
+      "marketUpdatedAt": "2026-12-14T01:27:17.000Z"
     },
     {
       "id": "3715395328",
