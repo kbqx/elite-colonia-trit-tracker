@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T07:01:00.000Z",
+  "generatedAt": "2026-12-15T07:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -661,6 +661,21 @@
       "marketUpdatedAt": "2026-12-12T21:34:55.000Z"
     },
     {
+      "id": "3810704128",
+      "station": "Qian Synthetics Exchange",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1494.831193,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53781,
+      "demand": 162,
+      "marketUpdatedAt": "2026-12-06T20:31:25.000Z"
+    },
+    {
       "id": "3810701568",
       "station": "Taylor Engineering Foundry",
       "system": "Colonia",
@@ -736,6 +751,21 @@
       "marketUpdatedAt": "2026-12-04T19:30:25.000Z"
     },
     {
+      "id": "3810711040",
+      "station": "Knapper Astrophysics Complex",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 3734.854835,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 56712,
+      "demand": 537,
+      "marketUpdatedAt": "2026-12-07T01:29:31.000Z"
+    },
+    {
       "id": "3703150080",
       "station": "VENTURE INDUSTRIES",
       "callsign": "V7N-69Z",
@@ -752,36 +782,6 @@
       "sellPrice": 77317,
       "demand": 2488,
       "marketUpdatedAt": "2025-07-26T03:30:30.000Z"
-    },
-    {
-      "id": "3810704128",
-      "station": "Qian Synthetics Exchange",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1494.831193,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53781,
-      "demand": 162,
-      "marketUpdatedAt": "2026-12-06T20:31:25.000Z"
-    },
-    {
-      "id": "3810711040",
-      "station": "Knapper Astrophysics Complex",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 3734.854835,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 56712,
-      "demand": 537,
-      "marketUpdatedAt": "2026-12-07T01:29:31.000Z"
     },
     {
       "id": "3707594496",
@@ -1037,7 +1037,7 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1573.464741,
+      "arrivalLs": 1573.512626,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
@@ -5324,7 +5324,7 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 18.5187299611771,
-      "arrivalLs": 224.364614,
+      "arrivalLs": 224.389722,
       "buyPrice": 53928,
       "supply": 6,
       "sellPrice": 53217,
@@ -5516,12 +5516,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1461.982506,
+      "arrivalLs": 1461.402619,
       "buyPrice": 56659,
-      "supply": 33,
+      "supply": 65,
       "sellPrice": 55878,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-15T03:02:13.000Z"
+      "marketUpdatedAt": "2026-12-15T07:10:19.000Z"
     },
     {
       "id": "3714797824",
