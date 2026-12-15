@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T12:31:00.000Z",
+  "generatedAt": "2026-12-15T13:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -665,12 +665,12 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 2548.43539,
+      "arrivalLs": 2549.883421,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 57835,
-      "demand": 777,
-      "marketUpdatedAt": "2026-12-04T23:08:06.000Z"
+      "sellPrice": 51092,
+      "demand": 382,
+      "marketUpdatedAt": "2026-12-15T12:46:30.000Z"
     },
     {
       "id": "3811459584",
@@ -1019,12 +1019,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1573.817614,
+      "arrivalLs": 1573.331429,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
-      "demand": 524,
-      "marketUpdatedAt": "2026-12-15T12:27:32.000Z"
+      "demand": 525,
+      "marketUpdatedAt": "2026-12-15T13:21:51.000Z"
     },
     {
       "id": "3700353792",
@@ -1207,24 +1207,6 @@
       "marketUpdatedAt": "2026-08-20T16:12:03.000Z"
     },
     {
-      "id": "3705070336",
-      "station": "Drache Von Drachen",
-      "callsign": "CVVC",
-      "dockingAccess": "All",
-      "carrierClass": "squadron",
-      "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Squadron Carrier",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1512.707214,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 51294,
-      "demand": 10000,
-      "marketUpdatedAt": "2026-08-09T06:03:52.000Z"
-    },
-    {
       "id": "3810704896",
       "station": "Barthwal Synthetics Plant",
       "system": "Colonia",
@@ -1304,6 +1286,24 @@
       "sellPrice": 2586,
       "demand": 430,
       "marketUpdatedAt": "2024-03-08T08:34:01.000Z"
+    },
+    {
+      "id": "3705070336",
+      "station": "Drache Von Drachen",
+      "callsign": "CVVC",
+      "dockingAccess": "All",
+      "carrierClass": "squadron",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Squadron Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1512.707214,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 51294,
+      "demand": 10000,
+      "marketUpdatedAt": "2026-08-09T06:03:52.000Z"
     },
     {
       "id": "3710511360",
@@ -5935,24 +5935,6 @@
       "marketUpdatedAt": "2021-01-07T10:16:03.000Z"
     },
     {
-      "id": "3709534976",
-      "station": "XBB-8TX",
-      "callsign": "XBB-8TX",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Asura",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 22.2922045301155,
-      "arrivalLs": 3250.103607,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 100357,
-      "demand": 2242,
-      "marketUpdatedAt": "2026-08-05T01:53:55.000Z"
-    },
-    {
       "id": "3702280448",
       "station": "[ISDR] The Outlook",
       "callsign": "T6X-04Q",
@@ -6005,6 +5987,24 @@
       "sellPrice": 60496,
       "demand": 5000,
       "marketUpdatedAt": "2025-09-01T07:42:42.000Z"
+    },
+    {
+      "id": "3709534976",
+      "station": "XBB-8TX",
+      "callsign": "XBB-8TX",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Asura",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 22.2922045301155,
+      "arrivalLs": 3250.103607,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 100357,
+      "demand": 2242,
+      "marketUpdatedAt": "2026-08-05T01:53:55.000Z"
     },
     {
       "id": "3715256320",
@@ -6773,7 +6773,7 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 31.9439970152844,
-      "arrivalLs": 367.294995,
+      "arrivalLs": 366.420152,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53965,
