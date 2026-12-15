@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T08:31:00.000Z",
+  "generatedAt": "2026-12-15T12:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1019,12 +1019,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1573.512626,
+      "arrivalLs": 1573.817614,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
-      "demand": 521,
-      "marketUpdatedAt": "2026-12-15T05:02:29.000Z"
+      "demand": 524,
+      "marketUpdatedAt": "2026-12-15T12:27:32.000Z"
     },
     {
       "id": "3700353792",
@@ -1207,6 +1207,24 @@
       "marketUpdatedAt": "2026-08-20T16:12:03.000Z"
     },
     {
+      "id": "3705070336",
+      "station": "Drache Von Drachen",
+      "callsign": "CVVC",
+      "dockingAccess": "All",
+      "carrierClass": "squadron",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Squadron Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1512.707214,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 51294,
+      "demand": 10000,
+      "marketUpdatedAt": "2026-08-09T06:03:52.000Z"
+    },
+    {
       "id": "3810704896",
       "station": "Barthwal Synthetics Plant",
       "system": "Colonia",
@@ -1286,24 +1304,6 @@
       "sellPrice": 2586,
       "demand": 430,
       "marketUpdatedAt": "2024-03-08T08:34:01.000Z"
-    },
-    {
-      "id": "3705070336",
-      "station": "Drache Von Drachen",
-      "callsign": "CVVC",
-      "dockingAccess": "All",
-      "carrierClass": "squadron",
-      "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Squadron Carrier",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1512.707214,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 51294,
-      "demand": 10000,
-      "marketUpdatedAt": "2026-08-09T06:03:52.000Z"
     },
     {
       "id": "3710511360",
@@ -6307,7 +6307,7 @@
       "supply": 21410,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-15T06:15:55.000Z"
+      "marketUpdatedAt": "2026-12-15T12:16:01.000Z"
     },
     {
       "id": "3700076032",
