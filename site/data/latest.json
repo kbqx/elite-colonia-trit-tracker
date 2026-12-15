@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T15:01:00.000Z",
+  "generatedAt": "2026-12-15T15:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1552,10 +1552,10 @@
       "distanceLy": 4.4983721013829,
       "arrivalLs": 17.090923,
       "buyPrice": 124510,
-      "supply": 26777,
+      "supply": 24466,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-12T09:09:16.000Z"
+      "marketUpdatedAt": "2026-12-15T14:13:02.000Z"
     },
     {
       "id": "3704938240",
@@ -1574,24 +1574,6 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-01-24T21:22:48.000Z"
-    },
-    {
-      "id": "3716254720",
-      "station": "PGFS",
-      "callsign": "PGFS",
-      "dockingAccess": "All",
-      "carrierClass": "squadron",
-      "system": "Eol Prou LW-L c8-75",
-      "kind": "carrier",
-      "typeLabel": "Squadron Carrier",
-      "maxPad": "L",
-      "distanceLy": 4.4983721013829,
-      "arrivalLs": 17.090922,
-      "buyPrice": 124510,
-      "supply": 53603,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2026-12-11T14:47:41.000Z"
     },
     {
       "id": "3708048896",
@@ -2342,12 +2324,12 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 26.013963,
+      "arrivalLs": 26.02452,
       "buyPrice": 53764,
-      "supply": 36,
+      "supply": 16,
       "sellPrice": 53061,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-14T21:37:37.000Z"
+      "marketUpdatedAt": "2026-12-15T14:47:06.000Z"
     },
     {
       "id": "3707139328",
@@ -6307,7 +6289,7 @@
       "supply": 21410,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-15T12:16:01.000Z"
+      "marketUpdatedAt": "2026-12-15T14:16:02.000Z"
     },
     {
       "id": "3700076032",
