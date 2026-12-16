@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T18:31:00.000Z",
+  "generatedAt": "2026-12-16T18:56:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -5603,12 +5603,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1465.261786,
+      "arrivalLs": 1465.454022,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 53503,
-      "demand": 101,
-      "marketUpdatedAt": "2026-12-16T07:52:51.000Z"
+      "sellPrice": 53495,
+      "demand": 97,
+      "marketUpdatedAt": "2026-12-16T18:29:07.000Z"
     },
     {
       "id": "3703992064",
@@ -5783,7 +5783,7 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1495.34421,
+      "arrivalLs": 1495.248462,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 2565,
@@ -6318,11 +6318,11 @@
       "maxPad": "M",
       "distanceLy": 25.8159047391332,
       "arrivalLs": 1045.631081,
-      "buyPrice": 53880,
-      "supply": 1953,
-      "sellPrice": 53217,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 49735,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-14T01:27:17.000Z"
+      "marketUpdatedAt": "2026-12-16T18:27:32.000Z"
     },
     {
       "id": "3715395328",
