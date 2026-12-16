@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T05:01:00.000Z",
+  "generatedAt": "2026-12-16T07:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1019,12 +1019,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1574.347391,
+      "arrivalLs": 1573.286693,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
-      "demand": 498,
-      "marketUpdatedAt": "2026-12-16T04:10:44.000Z"
+      "demand": 500,
+      "marketUpdatedAt": "2026-12-16T06:26:53.000Z"
     },
     {
       "id": "3700353792",
@@ -4522,6 +4522,24 @@
       "marketUpdatedAt": "2026-11-28T02:51:36.000Z"
     },
     {
+      "id": "3710823936",
+      "station": "VBK-B6L",
+      "callsign": "VBK-B6L",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Tir",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 16.1253936482958,
+      "arrivalLs": 0,
+      "buyPrice": 154117,
+      "supply": 3807,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2025-10-27T07:58:47.000Z"
+    },
+    {
       "id": "3700596736",
       "station": "T0T-60H",
       "callsign": "T0T-60H",
@@ -4556,24 +4574,6 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-12-13T05:01:37.000Z"
-    },
-    {
-      "id": "3710823936",
-      "station": "VBK-B6L",
-      "callsign": "VBK-B6L",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Tir",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 16.1253936482958,
-      "arrivalLs": 0,
-      "buyPrice": 154117,
-      "supply": 3807,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2025-10-27T07:58:47.000Z"
     },
     {
       "id": "3701221632",
@@ -4843,24 +4843,6 @@
       "marketUpdatedAt": "2022-10-03T09:35:49.000Z"
     },
     {
-      "id": "3707484672",
-      "station": "LUDS",
-      "callsign": "LUDS",
-      "dockingAccess": "All",
-      "carrierClass": "squadron",
-      "system": "Tir",
-      "kind": "carrier",
-      "typeLabel": "Squadron Carrier",
-      "maxPad": "L",
-      "distanceLy": 16.1253936482958,
-      "arrivalLs": 147.282368,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 100446,
-      "demand": 5980,
-      "marketUpdatedAt": "2026-10-28T23:17:45.000Z"
-    },
-    {
       "id": "3708720128",
       "station": "THE DEGENERATE",
       "callsign": "T5X-21Z",
@@ -4877,6 +4859,24 @@
       "sellPrice": 35875,
       "demand": 619,
       "marketUpdatedAt": "2026-05-11T20:06:25.000Z"
+    },
+    {
+      "id": "3707484672",
+      "station": "LUDS",
+      "callsign": "LUDS",
+      "dockingAccess": "All",
+      "carrierClass": "squadron",
+      "system": "Tir",
+      "kind": "carrier",
+      "typeLabel": "Squadron Carrier",
+      "maxPad": "L",
+      "distanceLy": 16.1253936482958,
+      "arrivalLs": 147.282368,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 100446,
+      "demand": 5980,
+      "marketUpdatedAt": "2026-10-28T23:17:45.000Z"
     },
     {
       "id": "3714339072",
@@ -5981,12 +5981,12 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3187.500084,
+      "arrivalLs": 3202.882421,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 80478,
-      "demand": 6000,
-      "marketUpdatedAt": "2026-12-03T19:50:38.000Z"
+      "demand": 5272,
+      "marketUpdatedAt": "2026-12-16T06:20:46.000Z"
     },
     {
       "id": "3707206144",
@@ -6253,7 +6253,7 @@
       "supply": 21410,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-16T04:16:16.000Z"
+      "marketUpdatedAt": "2026-12-16T06:16:16.000Z"
     },
     {
       "id": "3700076032",
@@ -6719,7 +6719,7 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 31.9439970152844,
-      "arrivalLs": 367.296783,
+      "arrivalLs": 367.188116,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53965,
