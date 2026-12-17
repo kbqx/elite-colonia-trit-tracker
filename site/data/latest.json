@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T03:01:00.000Z",
+  "generatedAt": "2026-12-17T03:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -4745,7 +4745,7 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 16.1253936482958,
-      "arrivalLs": 353.686783,
+      "arrivalLs": 353.748626,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57700,
@@ -6556,21 +6556,6 @@
       "marketUpdatedAt": "2026-11-27T19:21:45.000Z"
     },
     {
-      "id": "128792290",
-      "station": "Colonia Barracks",
-      "system": "Randgnid",
-      "kind": "orbital",
-      "typeLabel": "Outpost",
-      "maxPad": "M",
-      "distanceLy": 30.153011484137,
-      "arrivalLs": 3739.844105,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57700,
-      "demand": 2494,
-      "marketUpdatedAt": "2026-12-15T19:58:35.000Z"
-    },
-    {
       "id": "3709621760",
       "station": "PGC COMMAND CENTER",
       "callsign": "T5N-WTN",
@@ -6587,6 +6572,21 @@
       "sellPrice": 51717,
       "demand": 1200,
       "marketUpdatedAt": "2026-09-25T03:06:14.000Z"
+    },
+    {
+      "id": "128792290",
+      "station": "Colonia Barracks",
+      "system": "Randgnid",
+      "kind": "orbital",
+      "typeLabel": "Outpost",
+      "maxPad": "M",
+      "distanceLy": 30.153011484137,
+      "arrivalLs": 3738.872327,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53965,
+      "demand": 2581,
+      "marketUpdatedAt": "2026-12-17T02:38:14.000Z"
     },
     {
       "id": "3706110720",
