@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T02:31:00.000Z",
+  "generatedAt": "2026-12-17T03:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1019,7 +1019,7 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1574.813316,
+      "arrivalLs": 1574.799961,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
@@ -1207,24 +1207,6 @@
       "marketUpdatedAt": "2026-08-20T16:12:03.000Z"
     },
     {
-      "id": "3701642496",
-      "station": "SPACE KORBO [PBSF]",
-      "callsign": "K5H-78W",
-      "dockingAccess": null,
-      "carrierClass": "drake",
-      "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 0,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 2586,
-      "demand": 1869,
-      "marketUpdatedAt": "2023-02-26T21:51:53.000Z"
-    },
-    {
       "id": "3810704896",
       "station": "Barthwal Synthetics Plant",
       "system": "Colonia",
@@ -1268,6 +1250,24 @@
       "sellPrice": 57792,
       "demand": 1163,
       "marketUpdatedAt": "2026-12-07T05:13:40.000Z"
+    },
+    {
+      "id": "3701642496",
+      "station": "SPACE KORBO [PBSF]",
+      "callsign": "K5H-78W",
+      "dockingAccess": null,
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 0,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 2586,
+      "demand": 1869,
+      "marketUpdatedAt": "2023-02-26T21:51:53.000Z"
     },
     {
       "id": "3704322560",
@@ -3835,10 +3835,10 @@
       "distanceLy": 10.9712870997436,
       "arrivalLs": 18.884556,
       "buyPrice": 120414,
-      "supply": 17816,
+      "supply": 17543,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-16T23:40:52.000Z"
+      "marketUpdatedAt": "2026-12-17T01:30:20.000Z"
     },
     {
       "id": "3704276480",
@@ -3859,24 +3859,6 @@
       "marketUpdatedAt": "2026-10-06T14:49:59.000Z"
     },
     {
-      "id": "3704307968",
-      "station": "JHJ-20T",
-      "callsign": "JHJ-20T",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Sovereign's Reach",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 10.9712870997436,
-      "arrivalLs": 0,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 2586,
-      "demand": 466,
-      "marketUpdatedAt": "2026-07-22T07:45:58.000Z"
-    },
-    {
       "id": "3715490048",
       "station": "Q9Z-G8J",
       "callsign": "Q9Z-G8J",
@@ -3893,6 +3875,24 @@
       "sellPrice": 51294,
       "demand": 615,
       "marketUpdatedAt": "2026-07-17T05:35:57.000Z"
+    },
+    {
+      "id": "3704307968",
+      "station": "JHJ-20T",
+      "callsign": "JHJ-20T",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Sovereign's Reach",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 10.9712870997436,
+      "arrivalLs": 0,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 2586,
+      "demand": 466,
+      "marketUpdatedAt": "2026-07-22T07:45:58.000Z"
     },
     {
       "id": "3701497088",
@@ -5536,7 +5536,7 @@
       "supply": 0,
       "sellPrice": 53498,
       "demand": 98,
-      "marketUpdatedAt": "2026-12-16T22:42:50.000Z"
+      "marketUpdatedAt": "2026-12-17T01:30:46.000Z"
     },
     {
       "id": "3703992064",
@@ -5960,12 +5960,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3191.395647,
+      "arrivalLs": 3191.702196,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53394,
       "demand": 53,
-      "marketUpdatedAt": "2026-12-16T23:50:52.000Z"
+      "marketUpdatedAt": "2026-12-17T01:37:36.000Z"
     },
     {
       "id": "3703725056",
