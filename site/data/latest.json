@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T14:37:00.000Z",
+  "generatedAt": "2026-12-17T15:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -5020,24 +5020,6 @@
       "marketUpdatedAt": "2026-11-26T16:37:41.000Z"
     },
     {
-      "id": "3700531712",
-      "station": "HEPHAESTUS",
-      "callsign": "T8F-W3V",
-      "dockingAccess": "Squadron",
-      "carrierClass": "drake",
-      "system": "Eol Prou LW-L c8-323",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 17.3064350838785,
-      "arrivalLs": 3301.687928,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 2565,
-      "demand": 13512,
-      "marketUpdatedAt": "2026-11-11T19:32:11.000Z"
-    },
-    {
       "id": "3703342848",
       "station": "FORGE 308 COLONIA",
       "callsign": "M1V-B8Z",
@@ -5390,12 +5372,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1462.674035,
+      "arrivalLs": 1462.876491,
       "buyPrice": 56659,
-      "supply": 8,
+      "supply": 141,
       "sellPrice": 55878,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-16T15:56:34.000Z"
+      "marketUpdatedAt": "2026-12-17T15:26:35.000Z"
     },
     {
       "id": "3714797824",
@@ -5549,7 +5531,7 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1467.242285,
+      "arrivalLs": 1467.264815,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53498,
