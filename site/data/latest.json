@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T14:01:00.000Z",
+  "generatedAt": "2026-12-17T14:37:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1037,12 +1037,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1575.16279,
+      "arrivalLs": 1574.708113,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
-      "demand": 497,
-      "marketUpdatedAt": "2026-12-17T13:01:57.000Z"
+      "demand": 498,
+      "marketUpdatedAt": "2026-12-17T14:03:34.000Z"
     },
     {
       "id": "3700353792",
@@ -1255,21 +1255,6 @@
       "marketUpdatedAt": "2026-11-04T19:39:41.000Z"
     },
     {
-      "id": "3810706688",
-      "station": "Dragomanov Analysis Centre",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 2549.686394,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57792,
-      "demand": 1163,
-      "marketUpdatedAt": "2026-12-07T05:13:40.000Z"
-    },
-    {
       "id": "3701642496",
       "station": "SPACE KORBO [PBSF]",
       "callsign": "K5H-78W",
@@ -1340,6 +1325,21 @@
       "sellPrice": 100357,
       "demand": 301,
       "marketUpdatedAt": "2025-03-22T19:35:15.000Z"
+    },
+    {
+      "id": "3810706688",
+      "station": "Dragomanov Analysis Centre",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 2549.686394,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57792,
+      "demand": 1163,
+      "marketUpdatedAt": "2026-12-07T05:13:40.000Z"
     },
     {
       "id": "3708340992",
