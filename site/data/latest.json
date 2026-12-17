@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T16:01:00.000Z",
+  "generatedAt": "2026-12-17T16:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -199,10 +199,28 @@
       "distanceLy": 0,
       "arrivalLs": 0,
       "buyPrice": 349790,
-      "supply": 21316,
+      "supply": 21367,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-12T19:44:57.000Z"
+      "marketUpdatedAt": "2026-12-17T14:58:09.000Z"
+    },
+    {
+      "id": "3701242368",
+      "station": "V9Y-LKJ",
+      "callsign": "V9Y-LKJ",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 2069.015983,
+      "buyPrice": 99934,
+      "supply": 6198,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2026-12-15T13:32:29.000Z"
     },
     {
       "id": "3702851584",
@@ -1037,12 +1055,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1574.708113,
+      "arrivalLs": 1574.424323,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
-      "demand": 498,
-      "marketUpdatedAt": "2026-12-17T14:03:34.000Z"
+      "demand": 496,
+      "marketUpdatedAt": "2026-12-17T16:10:58.000Z"
     },
     {
       "id": "3700353792",
@@ -1255,6 +1273,21 @@
       "marketUpdatedAt": "2026-11-04T19:39:41.000Z"
     },
     {
+      "id": "3810706688",
+      "station": "Dragomanov Analysis Centre",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 2549.686394,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57792,
+      "demand": 1163,
+      "marketUpdatedAt": "2026-12-07T05:13:40.000Z"
+    },
+    {
       "id": "3701642496",
       "station": "SPACE KORBO [PBSF]",
       "callsign": "K5H-78W",
@@ -1325,21 +1358,6 @@
       "sellPrice": 100357,
       "demand": 301,
       "marketUpdatedAt": "2025-03-22T19:35:15.000Z"
-    },
-    {
-      "id": "3810706688",
-      "station": "Dragomanov Analysis Centre",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 2549.686394,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57792,
-      "demand": 1163,
-      "marketUpdatedAt": "2026-12-07T05:13:40.000Z"
     },
     {
       "id": "3708340992",
@@ -3332,7 +3350,7 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 8.94896554776025,
-      "arrivalLs": 2656.532015,
+      "arrivalLs": 2657.022853,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 124933,
@@ -5180,12 +5198,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 18.5187299611771,
-      "arrivalLs": 224.440307,
+      "arrivalLs": 224.370133,
       "buyPrice": 53928,
-      "supply": 18,
+      "supply": 33,
       "sellPrice": 53217,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-16T15:39:09.000Z"
+      "marketUpdatedAt": "2026-12-17T16:23:42.000Z"
     },
     {
       "id": "3703429120",
@@ -6110,24 +6128,6 @@
       "sellPrice": 2565,
       "demand": 13438,
       "marketUpdatedAt": "2026-03-16T18:11:00.000Z"
-    },
-    {
-      "id": "3701242368",
-      "station": "V9Y-LKJ",
-      "callsign": "V9Y-LKJ",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Eol Prou RS-T d3-287",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 24.2662035104896,
-      "arrivalLs": 2069.015983,
-      "buyPrice": 99934,
-      "supply": 6198,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2026-12-15T13:32:29.000Z"
     },
     {
       "id": "3702457600",
