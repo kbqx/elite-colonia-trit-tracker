@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T15:45:00.000Z",
+  "generatedAt": "2026-12-18T16:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -4540,6 +4540,24 @@
       "marketUpdatedAt": "2025-10-27T07:58:47.000Z"
     },
     {
+      "id": "3701221632",
+      "station": "H1B-9KT",
+      "callsign": "H1B-9KT",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Tir",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 16.1253936482958,
+      "arrivalLs": 109.023676,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 54207,
+      "demand": 2000,
+      "marketUpdatedAt": "2025-04-19T04:41:14.000Z"
+    },
+    {
       "id": "3702519808",
       "station": "H0T-4KK",
       "callsign": "H0T-4KK",
@@ -4556,6 +4574,24 @@
       "sellPrice": 20062,
       "demand": 506,
       "marketUpdatedAt": "2025-11-16T21:22:37.000Z"
+    },
+    {
+      "id": "3702932736",
+      "station": "K3L-L9Z",
+      "callsign": "K3L-L9Z",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Tir",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 16.1253936482958,
+      "arrivalLs": 0,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 20062,
+      "demand": 1751,
+      "marketUpdatedAt": "2026-10-28T13:43:14.000Z"
     },
     {
       "id": "3710334208",
@@ -4610,42 +4646,6 @@
       "sellPrice": 38917,
       "demand": 1000,
       "marketUpdatedAt": "2026-10-02T14:58:18.000Z"
-    },
-    {
-      "id": "3701221632",
-      "station": "H1B-9KT",
-      "callsign": "H1B-9KT",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Tir",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 16.1253936482958,
-      "arrivalLs": 109.023676,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 54207,
-      "demand": 2000,
-      "marketUpdatedAt": "2025-04-19T04:41:14.000Z"
-    },
-    {
-      "id": "3702932736",
-      "station": "K3L-L9Z",
-      "callsign": "K3L-L9Z",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Tir",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 16.1253936482958,
-      "arrivalLs": 0,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 20062,
-      "demand": 1751,
-      "marketUpdatedAt": "2026-10-28T13:43:14.000Z"
     },
     {
       "id": "3714496000",
@@ -4763,12 +4763,12 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 16.1253936482958,
-      "arrivalLs": 353.701588,
+      "arrivalLs": 353.737993,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57700,
       "demand": 5245,
-      "marketUpdatedAt": "2026-12-17T22:51:30.000Z"
+      "marketUpdatedAt": "2026-12-18T15:11:38.000Z"
     },
     {
       "id": "3700547328",
