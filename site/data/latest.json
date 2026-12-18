@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T20:11:00.000Z",
+  "generatedAt": "2026-12-18T20:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -5354,12 +5354,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1463.308897,
+      "arrivalLs": 1463.597375,
       "buyPrice": 56659,
-      "supply": 200,
+      "supply": 282,
       "sellPrice": 55878,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-18T13:39:38.000Z"
+      "marketUpdatedAt": "2026-12-18T19:30:41.000Z"
     },
     {
       "id": "3714797824",
@@ -6247,7 +6247,7 @@
       "supply": 0,
       "sellPrice": 54041,
       "demand": 1415,
-      "marketUpdatedAt": "2026-12-18T19:14:01.000Z"
+      "marketUpdatedAt": "2026-12-18T19:57:05.000Z"
     },
     {
       "id": "3712050432",
