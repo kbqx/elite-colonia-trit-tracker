@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T10:01:00.000Z",
+  "generatedAt": "2026-12-19T10:47:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -115,6 +115,24 @@
       "marketUpdatedAt": "2024-05-31T21:24:40.000Z"
     },
     {
+      "id": "3711031808",
+      "station": "K2X-B9Q",
+      "callsign": "K2X-B9Q",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 12.959674,
+      "buyPrice": 5129400,
+      "supply": 7679,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2025-09-08T16:15:01.000Z"
+    },
+    {
       "id": "3703251968",
       "station": "WONDERFULLY WICKED",
       "callsign": "G6H-G7Z",
@@ -167,24 +185,6 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-08-23T14:52:44.000Z"
-    },
-    {
-      "id": "3711031808",
-      "station": "K2X-B9Q",
-      "callsign": "K2X-B9Q",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 12.959674,
-      "buyPrice": 5129400,
-      "supply": 7679,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2025-09-08T16:15:01.000Z"
     },
     {
       "id": "3712532736",
@@ -509,7 +509,7 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 3709.635006,
+      "arrivalLs": 3702.237086,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 54011,
@@ -1091,12 +1091,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1575.577527,
+      "arrivalLs": 1575.092317,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 59858,
-      "demand": 3736,
-      "marketUpdatedAt": "2026-12-19T09:13:45.000Z"
+      "demand": 3738,
+      "marketUpdatedAt": "2026-12-19T10:18:56.000Z"
     },
     {
       "id": "3700353792",
@@ -1279,6 +1279,21 @@
       "marketUpdatedAt": "2026-08-20T16:12:03.000Z"
     },
     {
+      "id": "3810704896",
+      "station": "Barthwal Synthetics Plant",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 2529.93217,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 56754,
+      "demand": 407,
+      "marketUpdatedAt": "2026-12-05T14:32:22.000Z"
+    },
+    {
       "id": "3810705152",
       "station": "Arias Industrial Installation",
       "system": "Colonia",
@@ -1325,21 +1340,6 @@
       "sellPrice": 2586,
       "demand": 1869,
       "marketUpdatedAt": "2023-02-26T21:51:53.000Z"
-    },
-    {
-      "id": "3810704896",
-      "station": "Barthwal Synthetics Plant",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 2529.93217,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 56754,
-      "demand": 407,
-      "marketUpdatedAt": "2026-12-05T14:32:22.000Z"
     },
     {
       "id": "3704322560",
@@ -2362,10 +2362,10 @@
       "distanceLy": 8.88143472714291,
       "arrivalLs": 25.98341,
       "buyPrice": 53802,
-      "supply": 26,
+      "supply": 33,
       "sellPrice": 53098,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-19T07:52:44.000Z"
+      "marketUpdatedAt": "2026-12-19T10:12:53.000Z"
     },
     {
       "id": "3707139328",
@@ -4886,12 +4886,12 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 16.298635151831,
-      "arrivalLs": 3664.490806,
+      "arrivalLs": 3664.480877,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53560,
       "demand": 6,
-      "marketUpdatedAt": "2026-12-19T07:45:24.000Z"
+      "marketUpdatedAt": "2026-12-19T09:49:47.000Z"
     },
     {
       "id": "3716477184",
@@ -5773,24 +5773,6 @@
       "marketUpdatedAt": "2021-01-07T10:16:03.000Z"
     },
     {
-      "id": "3709534976",
-      "station": "XBB-8TX",
-      "callsign": "XBB-8TX",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Asura",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 22.2922045301155,
-      "arrivalLs": 3250.103607,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 100357,
-      "demand": 2242,
-      "marketUpdatedAt": "2026-08-05T01:53:55.000Z"
-    },
-    {
       "id": "3702280448",
       "station": "[ISDR] The Outlook",
       "callsign": "T6X-04Q",
@@ -5843,6 +5825,24 @@
       "sellPrice": 60496,
       "demand": 5000,
       "marketUpdatedAt": "2025-09-01T07:42:42.000Z"
+    },
+    {
+      "id": "3709534976",
+      "station": "XBB-8TX",
+      "callsign": "XBB-8TX",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Asura",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 22.2922045301155,
+      "arrivalLs": 3250.103607,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 100357,
+      "demand": 2242,
+      "marketUpdatedAt": "2026-08-05T01:53:55.000Z"
     },
     {
       "id": "3715256320",
@@ -7249,6 +7249,36 @@
       "marketUpdatedAt": "2026-10-21T02:40:08.000Z"
     },
     {
+      "id": "3920839424",
+      "station": "Babu Chemical Works",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "S",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 1896.474837,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53767,
+      "demand": 4,
+      "marketUpdatedAt": "2024-09-01T15:03:22.000Z"
+    },
+    {
+      "id": "3920834048",
+      "station": "Nxasana Biological Forum",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "S",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 1746.6006,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53692,
+      "demand": 239,
+      "marketUpdatedAt": "2026-10-21T02:31:20.000Z"
+    },
+    {
       "id": "3920830464",
       "station": "Bloom Honour",
       "system": "Carcosa",
@@ -7292,36 +7322,6 @@
       "sellPrice": 53692,
       "demand": 80,
       "marketUpdatedAt": "2026-08-28T20:13:51.000Z"
-    },
-    {
-      "id": "3920839424",
-      "station": "Babu Chemical Works",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "S",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 1896.474837,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53767,
-      "demand": 4,
-      "marketUpdatedAt": "2024-09-01T15:03:22.000Z"
-    },
-    {
-      "id": "3920834048",
-      "station": "Nxasana Biological Forum",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "S",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 1746.6006,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53692,
-      "demand": 239,
-      "marketUpdatedAt": "2026-10-21T02:31:20.000Z"
     },
     {
       "id": "3703332352",
@@ -7400,12 +7400,12 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 41.1664044041072,
-      "arrivalLs": 163.465402,
+      "arrivalLs": 163.46541,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53747,
       "demand": 42,
-      "marketUpdatedAt": "2026-12-18T23:33:17.000Z"
+      "marketUpdatedAt": "2026-12-19T10:10:12.000Z"
     },
     {
       "id": "3703829248",
