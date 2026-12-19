@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T02:01:00.000Z",
+  "generatedAt": "2026-12-19T02:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1073,7 +1073,7 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1575.847673,
+      "arrivalLs": 1576.078567,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 59856,
@@ -3020,12 +3020,12 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 1774.931998,
+      "arrivalLs": 1779.676138,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53727,
       "demand": 282,
-      "marketUpdatedAt": "2026-12-16T23:25:28.000Z"
+      "marketUpdatedAt": "2026-12-19T01:37:28.000Z"
     },
     {
       "id": "3921626368",
@@ -4720,24 +4720,6 @@
       "marketUpdatedAt": "2025-12-07T23:31:35.000Z"
     },
     {
-      "id": "3714294016",
-      "station": "Heart of Gold",
-      "callsign": "T1Z-L5M",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Tir",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 16.1253936482958,
-      "arrivalLs": 147.395591,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 2565,
-      "demand": 439,
-      "marketUpdatedAt": "2026-12-19T01:28:30.000Z"
-    },
-    {
       "id": "3715157504",
       "station": "T6Y-0HK",
       "callsign": "T6Y-0HK",
@@ -5180,12 +5162,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 18.5187299611771,
-      "arrivalLs": 224.574349,
+      "arrivalLs": 224.48113,
       "buyPrice": 57703,
-      "supply": 161,
+      "supply": 189,
       "sellPrice": 56943,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-18T22:50:58.000Z"
+      "marketUpdatedAt": "2026-12-19T01:35:40.000Z"
     },
     {
       "id": "3703429120",
@@ -5513,12 +5495,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1464.826065,
+      "arrivalLs": 1464.694621,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53502,
       "demand": 99,
-      "marketUpdatedAt": "2026-12-19T00:37:34.000Z"
+      "marketUpdatedAt": "2026-12-19T01:30:28.000Z"
     },
     {
       "id": "3711318784",
@@ -5917,6 +5899,21 @@
       "marketUpdatedAt": "2023-04-20T16:52:28.000Z"
     },
     {
+      "id": "128677255",
+      "station": "Sanctuary",
+      "system": "Asura",
+      "kind": "planetary",
+      "typeLabel": "Planetary Port",
+      "maxPad": "L",
+      "distanceLy": 22.2922045301155,
+      "arrivalLs": 3189.721153,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53399,
+      "demand": 54,
+      "marketUpdatedAt": "2026-12-19T00:50:12.000Z"
+    },
+    {
       "id": "3703725056",
       "station": "QBY-B5Q",
       "callsign": "QBY-B5Q",
@@ -5933,21 +5930,6 @@
       "sellPrice": 51572,
       "demand": 250,
       "marketUpdatedAt": "2026-10-19T00:41:00.000Z"
-    },
-    {
-      "id": "128677255",
-      "station": "Sanctuary",
-      "system": "Asura",
-      "kind": "planetary",
-      "typeLabel": "Planetary Port",
-      "maxPad": "L",
-      "distanceLy": 22.2922045301155,
-      "arrivalLs": 3189.721153,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53399,
-      "demand": 54,
-      "marketUpdatedAt": "2026-12-19T00:50:12.000Z"
     },
     {
       "id": "3704665856",
@@ -6074,6 +6056,24 @@
       "sellPrice": 2565,
       "demand": 13438,
       "marketUpdatedAt": "2026-03-16T18:11:00.000Z"
+    },
+    {
+      "id": "3714294016",
+      "station": "Heart of Gold",
+      "callsign": "T1Z-L5M",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Eol Prou RS-T d3-287",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 24.2662035104896,
+      "arrivalLs": 147.395591,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 2565,
+      "demand": 439,
+      "marketUpdatedAt": "2026-12-19T01:44:31.000Z"
     },
     {
       "id": "3702457600",
