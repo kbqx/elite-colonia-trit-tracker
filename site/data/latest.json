@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T16:01:00.000Z",
+  "generatedAt": "2026-12-19T16:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -2542,21 +2542,6 @@
       "marketUpdatedAt": "2026-11-01T22:58:57.000Z"
     },
     {
-      "id": "3920540416",
-      "station": "Engel Fort",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1210.340494,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57444,
-      "demand": 87,
-      "marketUpdatedAt": "2026-11-10T17:25:34.000Z"
-    },
-    {
       "id": "3921624832",
       "station": "Soh Biochemical Enterprise",
       "system": "Ratraii",
@@ -2747,6 +2732,21 @@
       "sellPrice": 25694,
       "demand": 1000,
       "marketUpdatedAt": "2026-09-22T10:24:10.000Z"
+    },
+    {
+      "id": "3920540416",
+      "station": "Engel Fort",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1210.340494,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57444,
+      "demand": 87,
+      "marketUpdatedAt": "2026-11-10T17:25:34.000Z"
     },
     {
       "id": "3920541440",
@@ -4763,12 +4763,12 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 16.1253936482958,
-      "arrivalLs": 353.758884,
+      "arrivalLs": 353.750132,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57700,
       "demand": 5245,
-      "marketUpdatedAt": "2026-12-19T15:11:33.000Z"
+      "marketUpdatedAt": "2026-12-19T15:36:44.000Z"
     },
     {
       "id": "3700547328",
@@ -4886,7 +4886,7 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 16.298635151831,
-      "arrivalLs": 3664.480877,
+      "arrivalLs": 3664.473677,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53560,
@@ -5180,7 +5180,7 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 18.5187299611771,
-      "arrivalLs": 224.404244,
+      "arrivalLs": 224.675349,
       "buyPrice": 57703,
       "supply": 74,
       "sellPrice": 56943,
