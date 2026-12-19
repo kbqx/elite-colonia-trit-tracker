@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T11:31:00.000Z",
+  "generatedAt": "2026-12-19T12:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -457,6 +457,21 @@
       "marketUpdatedAt": "2026-10-26T00:37:19.000Z"
     },
     {
+      "id": "3810706944",
+      "station": "Diawara Biochemical Facility",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "S",
+      "distanceLy": 0,
+      "arrivalLs": 1494.59492,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53781,
+      "demand": 164,
+      "marketUpdatedAt": "2026-12-12T21:07:08.000Z"
+    },
+    {
       "id": "3810709760",
       "station": "Bak Industrial Facility",
       "system": "Colonia",
@@ -683,21 +698,6 @@
       "sellPrice": 2565,
       "demand": 270,
       "marketUpdatedAt": "2026-03-14T02:29:50.000Z"
-    },
-    {
-      "id": "3810706944",
-      "station": "Diawara Biochemical Facility",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "S",
-      "distanceLy": 0,
-      "arrivalLs": 1494.59492,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53781,
-      "demand": 164,
-      "marketUpdatedAt": "2026-12-12T21:07:08.000Z"
     },
     {
       "id": "3810703360",
@@ -1091,12 +1091,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1575.337631,
+      "arrivalLs": 1576.208381,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 59858,
-      "demand": 3739,
-      "marketUpdatedAt": "2026-12-19T11:19:14.000Z"
+      "demand": 3741,
+      "marketUpdatedAt": "2026-12-19T12:29:10.000Z"
     },
     {
       "id": "3700353792",
@@ -5354,7 +5354,7 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1463.585273,
+      "arrivalLs": 1464.109045,
       "buyPrice": 56659,
       "supply": 50,
       "sellPrice": 55878,
@@ -5513,7 +5513,7 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1463.825523,
+      "arrivalLs": 1463.205086,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53502,
