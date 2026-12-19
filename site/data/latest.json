@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T10:47:00.000Z",
+  "generatedAt": "2026-12-19T11:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -115,24 +115,6 @@
       "marketUpdatedAt": "2024-05-31T21:24:40.000Z"
     },
     {
-      "id": "3711031808",
-      "station": "K2X-B9Q",
-      "callsign": "K2X-B9Q",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 12.959674,
-      "buyPrice": 5129400,
-      "supply": 7679,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2025-09-08T16:15:01.000Z"
-    },
-    {
       "id": "3703251968",
       "station": "WONDERFULLY WICKED",
       "callsign": "G6H-G7Z",
@@ -185,6 +167,24 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-08-23T14:52:44.000Z"
+    },
+    {
+      "id": "3711031808",
+      "station": "K2X-B9Q",
+      "callsign": "K2X-B9Q",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 12.959674,
+      "buyPrice": 5129400,
+      "supply": 7679,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2025-09-08T16:15:01.000Z"
     },
     {
       "id": "3712532736",
@@ -457,21 +457,6 @@
       "marketUpdatedAt": "2026-10-26T00:37:19.000Z"
     },
     {
-      "id": "3810706944",
-      "station": "Diawara Biochemical Facility",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "S",
-      "distanceLy": 0,
-      "arrivalLs": 1494.59492,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53781,
-      "demand": 164,
-      "marketUpdatedAt": "2026-12-12T21:07:08.000Z"
-    },
-    {
       "id": "3810709760",
       "station": "Bak Industrial Facility",
       "system": "Colonia",
@@ -698,6 +683,21 @@
       "sellPrice": 2565,
       "demand": 270,
       "marketUpdatedAt": "2026-03-14T02:29:50.000Z"
+    },
+    {
+      "id": "3810706944",
+      "station": "Diawara Biochemical Facility",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "S",
+      "distanceLy": 0,
+      "arrivalLs": 1494.59492,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53781,
+      "demand": 164,
+      "marketUpdatedAt": "2026-12-12T21:07:08.000Z"
     },
     {
       "id": "3810703360",
@@ -941,7 +941,7 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 3711.381186,
+      "arrivalLs": 3704.14688,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53781,
@@ -1091,12 +1091,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1575.092317,
+      "arrivalLs": 1575.337631,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 59858,
-      "demand": 3738,
-      "marketUpdatedAt": "2026-12-19T10:18:56.000Z"
+      "demand": 3739,
+      "marketUpdatedAt": "2026-12-19T11:19:14.000Z"
     },
     {
       "id": "3700353792",
@@ -1294,21 +1294,6 @@
       "marketUpdatedAt": "2026-12-05T14:32:22.000Z"
     },
     {
-      "id": "3810705152",
-      "station": "Arias Industrial Installation",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 2533.098594,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53781,
-      "demand": 359,
-      "marketUpdatedAt": "2026-11-04T19:39:41.000Z"
-    },
-    {
       "id": "3810706688",
       "station": "Dragomanov Analysis Centre",
       "system": "Colonia",
@@ -1340,6 +1325,21 @@
       "sellPrice": 2586,
       "demand": 1869,
       "marketUpdatedAt": "2023-02-26T21:51:53.000Z"
+    },
+    {
+      "id": "3810705152",
+      "station": "Arias Industrial Installation",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 2533.098594,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53781,
+      "demand": 359,
+      "marketUpdatedAt": "2026-11-04T19:39:41.000Z"
     },
     {
       "id": "3704322560",
