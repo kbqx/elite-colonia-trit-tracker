@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T04:01:00.000Z",
+  "generatedAt": "2026-12-20T04:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -2306,12 +2306,12 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 26.020507,
+      "arrivalLs": 25.974215,
       "buyPrice": 53802,
-      "supply": 29,
+      "supply": 36,
       "sellPrice": 53098,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-20T02:24:30.000Z"
+      "marketUpdatedAt": "2026-12-20T04:25:09.000Z"
     },
     {
       "id": "3707139328",
@@ -2633,12 +2633,12 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 18.065774,
+      "arrivalLs": 18.050218,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 51294,
       "demand": 62,
-      "marketUpdatedAt": "2026-12-12T19:40:52.000Z"
+      "marketUpdatedAt": "2026-12-20T04:15:46.000Z"
     },
     {
       "id": "3714639616",
@@ -3545,12 +3545,12 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 10.2365097964345,
-      "arrivalLs": 2423.577548,
+      "arrivalLs": 2423.442626,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53747,
       "demand": 36,
-      "marketUpdatedAt": "2026-12-19T20:26:30.000Z"
+      "marketUpdatedAt": "2026-12-20T03:57:27.000Z"
     },
     {
       "id": "3702780928",
@@ -4814,7 +4814,7 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 16.298635151831,
-      "arrivalLs": 3664.467629,
+      "arrivalLs": 3664.458782,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53560,
@@ -5809,21 +5809,6 @@
       "marketUpdatedAt": "2023-04-20T16:52:28.000Z"
     },
     {
-      "id": "128677255",
-      "station": "Sanctuary",
-      "system": "Asura",
-      "kind": "planetary",
-      "typeLabel": "Planetary Port",
-      "maxPad": "L",
-      "distanceLy": 22.2922045301155,
-      "arrivalLs": 3188.744154,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53403,
-      "demand": 55,
-      "marketUpdatedAt": "2026-12-20T01:29:28.000Z"
-    },
-    {
       "id": "3703725056",
       "station": "QBY-B5Q",
       "callsign": "QBY-B5Q",
@@ -5840,6 +5825,21 @@
       "sellPrice": 51572,
       "demand": 250,
       "marketUpdatedAt": "2026-10-19T00:41:00.000Z"
+    },
+    {
+      "id": "128677255",
+      "station": "Sanctuary",
+      "system": "Asura",
+      "kind": "planetary",
+      "typeLabel": "Planetary Port",
+      "maxPad": "L",
+      "distanceLy": 22.2922045301155,
+      "arrivalLs": 3188.744154,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53403,
+      "demand": 55,
+      "marketUpdatedAt": "2026-12-20T01:29:28.000Z"
     },
     {
       "id": "3704665856",
@@ -7310,12 +7310,12 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 41.1664044041072,
-      "arrivalLs": 163.465421,
+      "arrivalLs": 163.465428,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53747,
       "demand": 42,
-      "marketUpdatedAt": "2026-12-19T10:10:12.000Z"
+      "marketUpdatedAt": "2026-12-20T03:37:07.000Z"
     },
     {
       "id": "3703829248",
@@ -7721,12 +7721,12 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 499.150655567159,
-      "arrivalLs": 1018.651916,
+      "arrivalLs": 0,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 77406,
       "demand": 358,
-      "marketUpdatedAt": "2026-12-20T02:21:32.000Z"
+      "marketUpdatedAt": "2026-12-20T04:11:45.000Z"
     }
   ]
 }
