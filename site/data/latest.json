@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T07:31:00.000Z",
+  "generatedAt": "2026-12-21T08:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -79,6 +79,24 @@
       "marketUpdatedAt": "2026-12-02T07:45:56.000Z"
     },
     {
+      "id": "3700010240",
+      "station": "QBB-L9H",
+      "callsign": "QBB-L9H",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1013.388736,
+      "buyPrice": 75870,
+      "supply": 360,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2025-11-12T01:22:58.000Z"
+    },
+    {
       "id": "3700869120",
       "station": "TFZ-51Q",
       "callsign": "TFZ-51Q",
@@ -151,24 +169,6 @@
       "marketUpdatedAt": "2026-08-23T14:52:44.000Z"
     },
     {
-      "id": "3700010240",
-      "station": "QBB-L9H",
-      "callsign": "QBB-L9H",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1013.388736,
-      "buyPrice": 75870,
-      "supply": 360,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2025-11-12T01:22:58.000Z"
-    },
-    {
       "id": "3711031808",
       "station": "K2X-B9Q",
       "callsign": "K2X-B9Q",
@@ -223,6 +223,24 @@
       "marketUpdatedAt": "2026-12-18T04:46:23.000Z"
     },
     {
+      "id": "3705167616",
+      "station": "V9X-7KH",
+      "callsign": "V9X-7KH",
+      "dockingAccess": null,
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 2599.59925,
+      "buyPrice": 100072,
+      "supply": 1672,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2021-03-14T22:14:17.000Z"
+    },
+    {
       "id": "3702851584",
       "station": "N6M-3HZ",
       "callsign": "N6M-3HZ",
@@ -257,24 +275,6 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2021-01-10T00:00:20.000Z"
-    },
-    {
-      "id": "3705167616",
-      "station": "V9X-7KH",
-      "callsign": "V9X-7KH",
-      "dockingAccess": null,
-      "carrierClass": "drake",
-      "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 2599.59925,
-      "buyPrice": 100072,
-      "supply": 1672,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2021-03-14T22:14:17.000Z"
     },
     {
       "id": "3716126464",
@@ -518,12 +518,12 @@
       "typeLabel": "Settlement",
       "maxPad": "S",
       "distanceLy": 0,
-      "arrivalLs": 3711.601689,
+      "arrivalLs": 3748.102572,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53781,
       "demand": 110,
-      "marketUpdatedAt": "2026-10-31T09:53:26.000Z"
+      "marketUpdatedAt": "2026-12-21T07:31:44.000Z"
     },
     {
       "id": "3810707456",
@@ -664,51 +664,6 @@
       "marketUpdatedAt": "2026-03-14T02:29:50.000Z"
     },
     {
-      "id": "3810704128",
-      "station": "Qian Synthetics Exchange",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1495.600244,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53781,
-      "demand": 162,
-      "marketUpdatedAt": "2026-12-17T04:09:02.000Z"
-    },
-    {
-      "id": "3810711040",
-      "station": "Knapper Astrophysics Complex",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 3734.854835,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 56712,
-      "demand": 537,
-      "marketUpdatedAt": "2026-12-07T01:29:31.000Z"
-    },
-    {
-      "id": "3810703360",
-      "station": "Lavoie Genetics Institution",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1487.923643,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 56712,
-      "demand": 537,
-      "marketUpdatedAt": "2026-12-16T17:48:50.000Z"
-    },
-    {
       "id": "3810701568",
       "station": "Taylor Engineering Foundry",
       "system": "Colonia",
@@ -754,6 +709,54 @@
       "marketUpdatedAt": "2026-11-23T21:40:33.000Z"
     },
     {
+      "id": "3703150080",
+      "station": "VENTURE INDUSTRIES",
+      "callsign": "V7N-69Z",
+      "dockingAccess": "Squadron Friends",
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 950.773101,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 77317,
+      "demand": 2488,
+      "marketUpdatedAt": "2025-07-26T03:30:30.000Z"
+    },
+    {
+      "id": "3810703360",
+      "station": "Lavoie Genetics Institution",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1487.923643,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 56712,
+      "demand": 537,
+      "marketUpdatedAt": "2026-12-16T17:48:50.000Z"
+    },
+    {
+      "id": "3810704128",
+      "station": "Qian Synthetics Exchange",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1495.600244,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53781,
+      "demand": 162,
+      "marketUpdatedAt": "2026-12-17T04:09:02.000Z"
+    },
+    {
       "id": "3811458048",
       "station": "Nnadi Engineering Forge",
       "system": "Colonia",
@@ -784,22 +787,19 @@
       "marketUpdatedAt": "2026-12-20T12:11:58.000Z"
     },
     {
-      "id": "3703150080",
-      "station": "VENTURE INDUSTRIES",
-      "callsign": "V7N-69Z",
-      "dockingAccess": "Squadron Friends",
-      "carrierClass": "drake",
+      "id": "3810711040",
+      "station": "Knapper Astrophysics Complex",
       "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 950.773101,
+      "arrivalLs": 3734.854835,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 77317,
-      "demand": 2488,
-      "marketUpdatedAt": "2025-07-26T03:30:30.000Z"
+      "sellPrice": 56712,
+      "demand": 537,
+      "marketUpdatedAt": "2026-12-07T01:29:31.000Z"
     },
     {
       "id": "3711839488",
@@ -850,21 +850,6 @@
       "marketUpdatedAt": "2026-11-12T20:21:42.000Z"
     },
     {
-      "id": "3811460864",
-      "station": "Hashimoto Genetics Assembly",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "S",
-      "distanceLy": 0,
-      "arrivalLs": 3708.536377,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 56470,
-      "demand": 164,
-      "marketUpdatedAt": "2026-09-20T16:55:59.000Z"
-    },
-    {
       "id": "3810711296",
       "station": "Etienam Analysis Institution",
       "system": "Colonia",
@@ -872,12 +857,12 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 3632.5727,
+      "arrivalLs": 3632.155927,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 60682,
       "demand": 1163,
-      "marketUpdatedAt": "2026-12-20T21:02:54.000Z"
+      "marketUpdatedAt": "2026-12-21T07:46:02.000Z"
     },
     {
       "id": "3810707712",
@@ -893,24 +878,6 @@
       "sellPrice": 53781,
       "demand": 359,
       "marketUpdatedAt": "2026-11-23T18:56:57.000Z"
-    },
-    {
-      "id": "3701480960",
-      "station": "V0L-BTK",
-      "callsign": "V0L-BTK",
-      "dockingAccess": null,
-      "carrierClass": "drake",
-      "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 0,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 10634,
-      "demand": 1,
-      "marketUpdatedAt": "2020-06-14T00:31:15.000Z"
     },
     {
       "id": "3705076480",
@@ -931,22 +898,19 @@
       "marketUpdatedAt": "2021-02-14T22:07:19.000Z"
     },
     {
-      "id": "3707854080",
-      "station": "H6W-48H",
-      "callsign": "H6W-48H",
-      "dockingAccess": null,
-      "carrierClass": "drake",
+      "id": "3811460864",
+      "station": "Hashimoto Genetics Assembly",
       "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "S",
       "distanceLy": 0,
-      "arrivalLs": 0,
+      "arrivalLs": 3708.536377,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 56986,
-      "demand": 200,
-      "marketUpdatedAt": "2022-03-18T16:18:11.000Z"
+      "sellPrice": 56470,
+      "demand": 164,
+      "marketUpdatedAt": "2026-09-20T16:55:59.000Z"
     },
     {
       "id": "3708097024",
@@ -983,6 +947,42 @@
       "sellPrice": 174509,
       "demand": 1000,
       "marketUpdatedAt": "2025-04-27T00:54:07.000Z"
+    },
+    {
+      "id": "3701480960",
+      "station": "V0L-BTK",
+      "callsign": "V0L-BTK",
+      "dockingAccess": null,
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 0,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 10634,
+      "demand": 1,
+      "marketUpdatedAt": "2020-06-14T00:31:15.000Z"
+    },
+    {
+      "id": "3707854080",
+      "station": "H6W-48H",
+      "callsign": "H6W-48H",
+      "dockingAccess": null,
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 0,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 56986,
+      "demand": 200,
+      "marketUpdatedAt": "2022-03-18T16:18:11.000Z"
     },
     {
       "id": "3810701056",
@@ -1037,12 +1037,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1576.95351,
+      "arrivalLs": 1577.210371,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 59781,
       "demand": 3246,
-      "marketUpdatedAt": "2026-12-21T07:27:25.000Z"
+      "marketUpdatedAt": "2026-12-21T08:16:01.000Z"
     },
     {
       "id": "3700353792",
@@ -1225,6 +1225,24 @@
       "marketUpdatedAt": "2026-08-20T16:12:03.000Z"
     },
     {
+      "id": "3701642496",
+      "station": "SPACE KORBO [PBSF]",
+      "callsign": "K5H-78W",
+      "dockingAccess": null,
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 0,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 2586,
+      "demand": 1869,
+      "marketUpdatedAt": "2023-02-26T21:51:53.000Z"
+    },
+    {
       "id": "3810704896",
       "station": "Barthwal Synthetics Plant",
       "system": "Colonia",
@@ -1268,24 +1286,6 @@
       "sellPrice": 54903,
       "demand": 1216,
       "marketUpdatedAt": "2026-12-20T21:01:55.000Z"
-    },
-    {
-      "id": "3701642496",
-      "station": "SPACE KORBO [PBSF]",
-      "callsign": "K5H-78W",
-      "dockingAccess": null,
-      "carrierClass": "drake",
-      "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 0,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 2586,
-      "demand": 1869,
-      "marketUpdatedAt": "2023-02-26T21:51:53.000Z"
     },
     {
       "id": "3704322560",
@@ -1772,12 +1772,12 @@
       "typeLabel": "Settlement",
       "maxPad": "S",
       "distanceLy": 8.62460370466377,
-      "arrivalLs": 86424.292736,
+      "arrivalLs": 86496.570616,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 53759,
-      "demand": 296,
-      "marketUpdatedAt": "2026-11-01T06:26:37.000Z"
+      "sellPrice": 57414,
+      "demand": 252,
+      "marketUpdatedAt": "2026-12-21T08:30:00.000Z"
     },
     {
       "id": "128733861",
@@ -2270,12 +2270,12 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 26.049583,
+      "arrivalLs": 25.997546,
       "buyPrice": 53802,
-      "supply": 18,
+      "supply": 28,
       "sellPrice": 53098,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-21T05:47:46.000Z"
+      "marketUpdatedAt": "2026-12-21T08:25:49.000Z"
     },
     {
       "id": "3707139328",
@@ -2312,36 +2312,6 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-08-06T13:59:12.000Z"
-    },
-    {
-      "id": "3921625600",
-      "station": "Biggs's Resolve",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1767.267909,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57444,
-      "demand": 87,
-      "marketUpdatedAt": "2026-11-01T22:58:57.000Z"
-    },
-    {
-      "id": "128867659",
-      "station": "Exodus Reach",
-      "system": "Ratraii",
-      "kind": "orbital",
-      "typeLabel": "Outpost",
-      "maxPad": "M",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 973.166745,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57674,
-      "demand": 6107,
-      "marketUpdatedAt": "2026-12-20T23:14:13.000Z"
     },
     {
       "id": "3920540672",
@@ -2419,6 +2389,21 @@
       "marketUpdatedAt": "2026-11-21T19:15:13.000Z"
     },
     {
+      "id": "3921625600",
+      "station": "Biggs's Resolve",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1767.267909,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57444,
+      "demand": 87,
+      "marketUpdatedAt": "2026-11-01T22:58:57.000Z"
+    },
+    {
       "id": "3921626624",
       "station": "Qian Dock",
       "system": "Ratraii",
@@ -2432,6 +2417,21 @@
       "sellPrice": 53727,
       "demand": 36,
       "marketUpdatedAt": "2026-12-20T17:09:37.000Z"
+    },
+    {
+      "id": "128867659",
+      "station": "Exodus Reach",
+      "system": "Ratraii",
+      "kind": "orbital",
+      "typeLabel": "Outpost",
+      "maxPad": "M",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 973.166745,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57674,
+      "demand": 6107,
+      "marketUpdatedAt": "2026-12-20T23:14:13.000Z"
     },
     {
       "id": "3701958400",
@@ -3902,12 +3902,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 11.5479215527081,
-      "arrivalLs": 1013.41289,
+      "arrivalLs": 1011.389646,
       "buyPrice": 53798,
-      "supply": 71,
+      "supply": 116,
       "sellPrice": 53217,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-20T17:03:40.000Z"
+      "marketUpdatedAt": "2026-12-21T08:06:07.000Z"
     },
     {
       "id": "3712907776",
@@ -5036,12 +5036,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 18.5187299611771,
-      "arrivalLs": 224.662935,
+      "arrivalLs": 224.643362,
       "buyPrice": 53928,
-      "supply": 50,
+      "supply": 56,
       "sellPrice": 53217,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-21T07:04:35.000Z"
+      "marketUpdatedAt": "2026-12-21T07:48:43.000Z"
     },
     {
       "id": "3703429120",
