@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T13:31:00.000Z",
+  "generatedAt": "2026-12-21T14:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -59,6 +59,24 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-09-04T07:59:56.000Z"
+    },
+    {
+      "id": "3700869120",
+      "station": "TFZ-51Q",
+      "callsign": "TFZ-51Q",
+      "dockingAccess": null,
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1012.417762,
+      "buyPrice": 802902,
+      "supply": 9354,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2024-05-31T21:24:40.000Z"
     },
     {
       "id": "3700010240",
@@ -185,24 +203,6 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-09-11T07:27:29.000Z"
-    },
-    {
-      "id": "3700869120",
-      "station": "TFZ-51Q",
-      "callsign": "TFZ-51Q",
-      "dockingAccess": null,
-      "carrierClass": "drake",
-      "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1012.417762,
-      "buyPrice": 802902,
-      "supply": 9354,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2024-05-31T21:24:40.000Z"
     },
     {
       "id": "3700310528",
@@ -4901,12 +4901,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 17.8389879810347,
-      "arrivalLs": 1425.427868,
+      "arrivalLs": 1426.028293,
       "buyPrice": 54242,
-      "supply": 117,
+      "supply": 1487,
       "sellPrice": 53217,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-14T12:16:12.000Z"
+      "marketUpdatedAt": "2026-12-21T12:10:27.000Z"
     },
     {
       "id": "128781009",
@@ -6365,12 +6365,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 30.153011484137,
-      "arrivalLs": 3738.451436,
+      "arrivalLs": 3739.981855,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 53965,
-      "demand": 2581,
-      "marketUpdatedAt": "2026-12-18T07:14:36.000Z"
+      "sellPrice": 53990,
+      "demand": 2710,
+      "marketUpdatedAt": "2026-12-21T13:01:14.000Z"
     },
     {
       "id": "3709621760",
