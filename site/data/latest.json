@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T07:01:00.000Z",
+  "generatedAt": "2026-12-21T07:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -59,24 +59,6 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-09-04T07:59:56.000Z"
-    },
-    {
-      "id": "3700010240",
-      "station": "QBB-L9H",
-      "callsign": "QBB-L9H",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1013.388736,
-      "buyPrice": 75870,
-      "supply": 360,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2025-11-12T01:22:58.000Z"
     },
     {
       "id": "3700078848",
@@ -167,6 +149,24 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-08-23T14:52:44.000Z"
+    },
+    {
+      "id": "3700010240",
+      "station": "QBB-L9H",
+      "callsign": "QBB-L9H",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1013.388736,
+      "buyPrice": 75870,
+      "supply": 360,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2025-11-12T01:22:58.000Z"
     },
     {
       "id": "3711031808",
@@ -664,21 +664,6 @@
       "marketUpdatedAt": "2026-03-14T02:29:50.000Z"
     },
     {
-      "id": "3810703360",
-      "station": "Lavoie Genetics Institution",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1487.923643,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 56712,
-      "demand": 537,
-      "marketUpdatedAt": "2026-12-16T17:48:50.000Z"
-    },
-    {
       "id": "3810704128",
       "station": "Qian Synthetics Exchange",
       "system": "Colonia",
@@ -692,6 +677,36 @@
       "sellPrice": 53781,
       "demand": 162,
       "marketUpdatedAt": "2026-12-17T04:09:02.000Z"
+    },
+    {
+      "id": "3810711040",
+      "station": "Knapper Astrophysics Complex",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 3734.854835,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 56712,
+      "demand": 537,
+      "marketUpdatedAt": "2026-12-07T01:29:31.000Z"
+    },
+    {
+      "id": "3810703360",
+      "station": "Lavoie Genetics Institution",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1487.923643,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 56712,
+      "demand": 537,
+      "marketUpdatedAt": "2026-12-16T17:48:50.000Z"
     },
     {
       "id": "3810701568",
@@ -767,21 +782,6 @@
       "sellPrice": 54903,
       "demand": 812,
       "marketUpdatedAt": "2026-12-20T12:11:58.000Z"
-    },
-    {
-      "id": "3810711040",
-      "station": "Knapper Astrophysics Complex",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 3734.854835,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 56712,
-      "demand": 537,
-      "marketUpdatedAt": "2026-12-07T01:29:31.000Z"
     },
     {
       "id": "3703150080",
@@ -1037,12 +1037,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1576.24027,
+      "arrivalLs": 1576.95351,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 59780,
-      "demand": 3244,
-      "marketUpdatedAt": "2026-12-21T06:26:43.000Z"
+      "sellPrice": 59781,
+      "demand": 3246,
+      "marketUpdatedAt": "2026-12-21T07:27:25.000Z"
     },
     {
       "id": "3700353792",
@@ -3802,7 +3802,7 @@
       "supply": 5756,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-21T02:08:52.000Z"
+      "marketUpdatedAt": "2026-12-21T07:10:17.000Z"
     },
     {
       "id": "3704307968",
@@ -5036,12 +5036,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 18.5187299611771,
-      "arrivalLs": 224.53562,
+      "arrivalLs": 224.662935,
       "buyPrice": 53928,
-      "supply": 5,
+      "supply": 50,
       "sellPrice": 53217,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-21T01:19:54.000Z"
+      "marketUpdatedAt": "2026-12-21T07:04:35.000Z"
     },
     {
       "id": "3703429120",
@@ -6001,7 +6001,7 @@
       "supply": 21410,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-21T04:59:39.000Z"
+      "marketUpdatedAt": "2026-12-21T06:59:41.000Z"
     },
     {
       "id": "3700076032",
@@ -7238,12 +7238,12 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 41.1664044041072,
-      "arrivalLs": 163.465455,
+      "arrivalLs": 163.465464,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53747,
       "demand": 42,
-      "marketUpdatedAt": "2026-12-20T23:48:23.000Z"
+      "marketUpdatedAt": "2026-12-21T06:47:21.000Z"
     },
     {
       "id": "3703829248",
