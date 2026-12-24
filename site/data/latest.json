@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T04:01:00.000Z",
+  "generatedAt": "2026-12-24T04:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -7015,6 +7015,21 @@
       "marketUpdatedAt": "2026-10-23T11:34:04.000Z"
     },
     {
+      "id": "3920829952",
+      "station": "Chakladar Research Enterprise",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 9967.171696,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57626,
+      "demand": 691,
+      "marketUpdatedAt": "2026-12-17T16:04:19.000Z"
+    },
+    {
       "id": "3920837632",
       "station": "Kaplan Inventions",
       "system": "Carcosa",
@@ -7043,21 +7058,6 @@
       "sellPrice": 53692,
       "demand": 80,
       "marketUpdatedAt": "2026-09-27T01:59:55.000Z"
-    },
-    {
-      "id": "3920829952",
-      "station": "Chakladar Research Enterprise",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 9967.171696,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57626,
-      "demand": 691,
-      "marketUpdatedAt": "2026-12-17T16:04:19.000Z"
     },
     {
       "id": "3920831744",
