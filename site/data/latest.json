@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T13:01:00.000Z",
+  "generatedAt": "2026-12-24T13:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1010,12 +1010,12 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1011.456531,
+      "arrivalLs": 1011.27802,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53781,
       "demand": 162,
-      "marketUpdatedAt": "2026-12-24T03:31:06.000Z"
+      "marketUpdatedAt": "2026-12-24T13:23:45.000Z"
     },
     {
       "id": "3810701312",
@@ -1055,12 +1055,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1577.756672,
+      "arrivalLs": 1577.354252,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
-      "demand": 108,
-      "marketUpdatedAt": "2026-12-24T10:45:14.000Z"
+      "demand": 110,
+      "marketUpdatedAt": "2026-12-24T13:25:13.000Z"
     },
     {
       "id": "3700353792",
@@ -5231,12 +5231,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1496.411,
-      "buyPrice": 53317,
-      "supply": 336,
+      "arrivalLs": 1496.429759,
+      "buyPrice": null,
+      "supply": 0,
       "sellPrice": 52222,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-24T11:23:57.000Z"
+      "marketUpdatedAt": "2026-12-24T11:47:58.000Z"
     },
     {
       "id": "3712336896",
@@ -5264,12 +5264,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1467.096505,
+      "arrivalLs": 1466.201395,
       "buyPrice": 52952,
-      "supply": 108,
+      "supply": 31,
       "sellPrice": 52222,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-24T06:35:39.000Z"
+      "marketUpdatedAt": "2026-12-24T11:53:54.000Z"
     },
     {
       "id": "3714797824",
@@ -5423,12 +5423,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1471.190392,
+      "arrivalLs": 1471.177997,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53513,
       "demand": 102,
-      "marketUpdatedAt": "2026-12-24T10:58:03.000Z"
+      "marketUpdatedAt": "2026-12-24T13:14:58.000Z"
     },
     {
       "id": "3711318784",
@@ -5765,12 +5765,12 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3190.640034,
+      "arrivalLs": 3194.076728,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 103006,
-      "demand": 6915,
-      "marketUpdatedAt": "2026-12-23T18:24:49.000Z"
+      "demand": 6713,
+      "marketUpdatedAt": "2026-12-24T11:41:10.000Z"
     },
     {
       "id": "3707206144",
@@ -5816,12 +5816,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3193.463651,
+      "arrivalLs": 3193.811962,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 53408,
-      "demand": 56,
-      "marketUpdatedAt": "2026-12-23T22:56:08.000Z"
+      "sellPrice": 53412,
+      "demand": 57,
+      "marketUpdatedAt": "2026-12-24T13:19:41.000Z"
     },
     {
       "id": "3703725056",
@@ -6967,54 +6967,6 @@
       "marketUpdatedAt": "2026-10-23T17:48:29.000Z"
     },
     {
-      "id": "3920831232",
-      "station": "Lamar Military Fortification",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "M",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 9945.294559,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53692,
-      "demand": 80,
-      "marketUpdatedAt": "2026-09-27T01:59:55.000Z"
-    },
-    {
-      "id": "3920831744",
-      "station": "Nechuy Research Expedition",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 9973.685499,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53892,
-      "demand": 715,
-      "marketUpdatedAt": "2026-10-21T11:12:03.000Z"
-    },
-    {
-      "id": "3712445440",
-      "station": "T9K-50X",
-      "callsign": "T9K-50X",
-      "dockingAccess": null,
-      "carrierClass": "drake",
-      "system": "Carcosa",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 8.567704,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 2565,
-      "demand": 507,
-      "marketUpdatedAt": "2026-08-22T15:59:29.000Z"
-    },
-    {
       "id": "3920833024",
       "station": "Cartier's Laboratory",
       "system": "Carcosa",
@@ -7075,6 +7027,36 @@
       "marketUpdatedAt": "2026-08-13T15:32:41.000Z"
     },
     {
+      "id": "3920831232",
+      "station": "Lamar Military Fortification",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "M",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 9945.294559,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53692,
+      "demand": 80,
+      "marketUpdatedAt": "2026-09-27T01:59:55.000Z"
+    },
+    {
+      "id": "3920831744",
+      "station": "Nechuy Research Expedition",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 9973.685499,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53892,
+      "demand": 715,
+      "marketUpdatedAt": "2026-10-21T11:12:03.000Z"
+    },
+    {
       "id": "128792546",
       "station": "Aragon Silo",
       "system": "Carcosa",
@@ -7124,6 +7106,24 @@
       "sellPrice": 2579,
       "demand": 1,
       "marketUpdatedAt": "2024-04-25T16:52:55.000Z"
+    },
+    {
+      "id": "3712445440",
+      "station": "T9K-50X",
+      "callsign": "T9K-50X",
+      "dockingAccess": null,
+      "carrierClass": "drake",
+      "system": "Carcosa",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 8.567704,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 2565,
+      "demand": 507,
+      "marketUpdatedAt": "2026-08-22T15:59:29.000Z"
     },
     {
       "id": "3920836864",
