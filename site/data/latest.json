@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T13:31:00.000Z",
+  "generatedAt": "2026-12-24T14:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -4140,8 +4140,8 @@
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 100446,
-      "demand": 148,
-      "marketUpdatedAt": "2026-08-23T19:05:55.000Z"
+      "demand": 33,
+      "marketUpdatedAt": "2026-12-24T11:34:21.000Z"
     },
     {
       "id": "3704023296",
@@ -5224,21 +5224,6 @@
       "marketUpdatedAt": "2026-01-06T06:00:57.000Z"
     },
     {
-      "id": "128791778",
-      "station": "Neugebauer Mines",
-      "system": "Luchtaine",
-      "kind": "orbital",
-      "typeLabel": "Outpost",
-      "maxPad": "M",
-      "distanceLy": 19.6307963175848,
-      "arrivalLs": 1496.429759,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 52222,
-      "demand": 1,
-      "marketUpdatedAt": "2026-12-24T11:47:58.000Z"
-    },
-    {
       "id": "3712336896",
       "station": "PAN I PANI",
       "callsign": "W5W-05G",
@@ -5447,6 +5432,21 @@
       "sellPrice": 77406,
       "demand": 627,
       "marketUpdatedAt": "2026-11-16T23:10:38.000Z"
+    },
+    {
+      "id": "128791778",
+      "station": "Neugebauer Mines",
+      "system": "Luchtaine",
+      "kind": "orbital",
+      "typeLabel": "Outpost",
+      "maxPad": "M",
+      "distanceLy": 19.6307963175848,
+      "arrivalLs": 1496.429759,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 52222,
+      "demand": 1,
+      "marketUpdatedAt": "2026-12-24T11:47:58.000Z"
     },
     {
       "id": "3700598784",
