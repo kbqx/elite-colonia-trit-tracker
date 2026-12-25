@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T11:31:00.000Z",
+  "generatedAt": "2026-12-25T12:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -2299,24 +2299,6 @@
       "marketUpdatedAt": "2023-04-05T21:01:37.000Z"
     },
     {
-      "id": "3708485120",
-      "station": "THX-84G",
-      "callsign": "THX-84G",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Ratraii",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 980.756336,
-      "buyPrice": 134750,
-      "supply": 315,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2026-08-06T13:59:12.000Z"
-    },
-    {
       "id": "128732581",
       "station": "Colonia Dream",
       "system": "Ratraii",
@@ -2348,6 +2330,24 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-07-09T19:15:12.000Z"
+    },
+    {
+      "id": "3708485120",
+      "station": "THX-84G",
+      "callsign": "THX-84G",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Ratraii",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 980.756336,
+      "buyPrice": 134750,
+      "supply": 315,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2026-08-06T13:59:12.000Z"
     },
     {
       "id": "3920540672",
