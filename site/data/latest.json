@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T13:01:00.000Z",
+  "generatedAt": "2026-12-25T13:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -4612,6 +4612,24 @@
       "marketUpdatedAt": "2023-07-03T20:34:43.000Z"
     },
     {
+      "id": "3710821120",
+      "station": "K5L-B5T",
+      "callsign": "K5L-B5T",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Tir",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 16.1253936482958,
+      "arrivalLs": 232.755107,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 55843,
+      "demand": 552,
+      "marketUpdatedAt": "2025-01-08T15:59:36.000Z"
+    },
+    {
       "id": "3711966720",
       "station": "H9K-7VX",
       "callsign": "H9K-7VX",
@@ -4664,24 +4682,6 @@
       "sellPrice": 32261,
       "demand": 3000,
       "marketUpdatedAt": "2026-11-02T18:47:57.000Z"
-    },
-    {
-      "id": "3710821120",
-      "station": "K5L-B5T",
-      "callsign": "K5L-B5T",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Tir",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 16.1253936482958,
-      "arrivalLs": 232.755107,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 55843,
-      "demand": 552,
-      "marketUpdatedAt": "2025-01-08T15:59:36.000Z"
     },
     {
       "id": "128778961",
@@ -4970,12 +4970,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 17.8389879810347,
-      "arrivalLs": 604.300722,
+      "arrivalLs": 607.931243,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57700,
       "demand": 1889,
-      "marketUpdatedAt": "2026-12-22T23:39:19.000Z"
+      "marketUpdatedAt": "2026-12-25T13:20:10.000Z"
     },
     {
       "id": "3705048832",
