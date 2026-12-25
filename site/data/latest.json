@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T15:01:00.000Z",
+  "generatedAt": "2026-12-25T15:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -5231,12 +5231,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1467.372518,
+      "arrivalLs": 1467.626915,
       "buyPrice": 52952,
-      "supply": 120,
+      "supply": 10,
       "sellPrice": 52222,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-25T09:02:38.000Z"
+      "marketUpdatedAt": "2026-12-25T15:27:32.000Z"
     },
     {
       "id": "3714797824",
@@ -5665,42 +5665,6 @@
       "marketUpdatedAt": "2021-01-07T10:16:03.000Z"
     },
     {
-      "id": "3708542208",
-      "station": "VZZ-64W",
-      "callsign": "VZZ-64W",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Asura",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 22.2922045301155,
-      "arrivalLs": 59.719205,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 51294,
-      "demand": 5,
-      "marketUpdatedAt": "2025-03-27T22:07:18.000Z"
-    },
-    {
-      "id": "3709534976",
-      "station": "XBB-8TX",
-      "callsign": "XBB-8TX",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Asura",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 22.2922045301155,
-      "arrivalLs": 3250.103607,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 100357,
-      "demand": 2242,
-      "marketUpdatedAt": "2026-08-05T01:53:55.000Z"
-    },
-    {
       "id": "3702280448",
       "station": "[ISDR] The Outlook",
       "callsign": "T6X-04Q",
@@ -5719,6 +5683,24 @@
       "marketUpdatedAt": "2026-08-24T03:39:57.000Z"
     },
     {
+      "id": "3708542208",
+      "station": "VZZ-64W",
+      "callsign": "VZZ-64W",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Asura",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 22.2922045301155,
+      "arrivalLs": 59.719205,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 51294,
+      "demand": 5,
+      "marketUpdatedAt": "2025-03-27T22:07:18.000Z"
+    },
+    {
       "id": "3708808960",
       "station": "DSS Nightingale",
       "callsign": "V8X-L9T",
@@ -5735,6 +5717,24 @@
       "sellPrice": 60496,
       "demand": 5000,
       "marketUpdatedAt": "2025-09-01T07:42:42.000Z"
+    },
+    {
+      "id": "3709534976",
+      "station": "XBB-8TX",
+      "callsign": "XBB-8TX",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Asura",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 22.2922045301155,
+      "arrivalLs": 3250.103607,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 100357,
+      "demand": 2242,
+      "marketUpdatedAt": "2026-08-05T01:53:55.000Z"
     },
     {
       "id": "3715256320",
