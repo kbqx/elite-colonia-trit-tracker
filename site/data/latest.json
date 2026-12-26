@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T02:31:00.000Z",
+  "generatedAt": "2026-12-26T03:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -151,24 +151,6 @@
       "marketUpdatedAt": "2026-12-05T02:48:49.000Z"
     },
     {
-      "id": "3712532736",
-      "station": "CZY-45M",
-      "callsign": "CZY-45M",
-      "dockingAccess": "Squadron Friends",
-      "carrierClass": "drake",
-      "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1455.333561,
-      "buyPrice": 51806,
-      "supply": 6433,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2026-09-11T07:27:29.000Z"
-    },
-    {
       "id": "3709281792",
       "station": "TZH-B8Z",
       "callsign": "TZH-B8Z",
@@ -203,6 +185,24 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2025-09-08T16:15:01.000Z"
+    },
+    {
+      "id": "3712532736",
+      "station": "CZY-45M",
+      "callsign": "CZY-45M",
+      "dockingAccess": "Squadron Friends",
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1455.333561,
+      "buyPrice": 51806,
+      "supply": 6433,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2026-09-11T07:27:29.000Z"
     },
     {
       "id": "3700310528",
@@ -421,19 +421,94 @@
       "marketUpdatedAt": "2026-10-26T00:37:19.000Z"
     },
     {
-      "id": "3810706944",
-      "station": "Diawara Biochemical Facility",
+      "id": "3811459072",
+      "station": "Degefa Industrial Enterprise",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 3702.705329,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 56470,
+      "demand": 359,
+      "marketUpdatedAt": "2026-12-24T05:04:51.000Z"
+    },
+    {
+      "id": "3811460352",
+      "station": "Vinet Synthetics Hub",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 3709.970156,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53781,
+      "demand": 359,
+      "marketUpdatedAt": "2026-12-21T04:05:46.000Z"
+    },
+    {
+      "id": "3811458560",
+      "station": "Flanagan Chemical Installation",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 3706.528817,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 54903,
+      "demand": 812,
+      "marketUpdatedAt": "2026-12-21T14:58:08.000Z"
+    },
+    {
+      "id": "3810711552",
+      "station": "Hahm's Biochemicals",
       "system": "Colonia",
       "kind": "planetary",
       "typeLabel": "Settlement",
       "maxPad": "S",
       "distanceLy": 0,
-      "arrivalLs": 1491.668184,
+      "arrivalLs": 3718.904818,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 60682,
+      "demand": 526,
+      "marketUpdatedAt": "2026-11-10T05:56:02.000Z"
+    },
+    {
+      "id": "3810711808",
+      "station": "Sato Industrial Site",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "S",
+      "distanceLy": 0,
+      "arrivalLs": 3748.102572,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53781,
-      "demand": 164,
-      "marketUpdatedAt": "2026-12-21T17:06:57.000Z"
+      "demand": 110,
+      "marketUpdatedAt": "2026-12-21T07:31:44.000Z"
+    },
+    {
+      "id": "3810707456",
+      "station": "Schneider Industrial Depot",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 3700.805698,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 56470,
+      "demand": 359,
+      "marketUpdatedAt": "2026-12-22T21:59:02.000Z"
     },
     {
       "id": "3810707968",
@@ -559,6 +634,21 @@
       "marketUpdatedAt": "2026-03-14T02:29:50.000Z"
     },
     {
+      "id": "3810706944",
+      "station": "Diawara Biochemical Facility",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "S",
+      "distanceLy": 0,
+      "arrivalLs": 1491.668184,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53781,
+      "demand": 164,
+      "marketUpdatedAt": "2026-12-21T17:06:57.000Z"
+    },
+    {
       "id": "3810709760",
       "station": "Bak Industrial Facility",
       "system": "Colonia",
@@ -572,96 +662,6 @@
       "sellPrice": 56470,
       "demand": 162,
       "marketUpdatedAt": "2026-12-24T15:41:30.000Z"
-    },
-    {
-      "id": "3811459072",
-      "station": "Degefa Industrial Enterprise",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 3702.705329,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 56470,
-      "demand": 359,
-      "marketUpdatedAt": "2026-12-24T05:04:51.000Z"
-    },
-    {
-      "id": "3811460352",
-      "station": "Vinet Synthetics Hub",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 3709.970156,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53781,
-      "demand": 359,
-      "marketUpdatedAt": "2026-12-21T04:05:46.000Z"
-    },
-    {
-      "id": "3811458560",
-      "station": "Flanagan Chemical Installation",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 3706.528817,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 54903,
-      "demand": 812,
-      "marketUpdatedAt": "2026-12-21T14:58:08.000Z"
-    },
-    {
-      "id": "3810711552",
-      "station": "Hahm's Biochemicals",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "S",
-      "distanceLy": 0,
-      "arrivalLs": 3718.904818,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 60682,
-      "demand": 526,
-      "marketUpdatedAt": "2026-11-10T05:56:02.000Z"
-    },
-    {
-      "id": "3810711808",
-      "station": "Sato Industrial Site",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "S",
-      "distanceLy": 0,
-      "arrivalLs": 3748.102572,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53781,
-      "demand": 110,
-      "marketUpdatedAt": "2026-12-21T07:31:44.000Z"
-    },
-    {
-      "id": "3810707456",
-      "station": "Schneider Industrial Depot",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 3700.805698,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 56470,
-      "demand": 359,
-      "marketUpdatedAt": "2026-12-22T21:59:02.000Z"
     },
     {
       "id": "3810703360",
@@ -827,7 +827,7 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 3713.374379,
+      "arrivalLs": 3701.817031,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53781,
@@ -1037,12 +1037,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1578.538491,
+      "arrivalLs": 1578.388597,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
-      "demand": 41,
-      "marketUpdatedAt": "2026-12-26T01:17:44.000Z"
+      "demand": 42,
+      "marketUpdatedAt": "2026-12-26T02:05:54.000Z"
     },
     {
       "id": "3700353792",
@@ -4684,21 +4684,6 @@
       "marketUpdatedAt": "2026-11-02T18:47:57.000Z"
     },
     {
-      "id": "128778961",
-      "station": "Bolden's Enterprise",
-      "system": "Tir",
-      "kind": "orbital",
-      "typeLabel": "Coriolis Starport",
-      "maxPad": "L",
-      "distanceLy": 16.1253936482958,
-      "arrivalLs": 353.875232,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57700,
-      "demand": 5245,
-      "marketUpdatedAt": "2026-12-26T00:45:30.000Z"
-    },
-    {
       "id": "3700547328",
       "station": "GHQ-T4Z",
       "callsign": "GHQ-T4Z",
@@ -4715,6 +4700,21 @@
       "sellPrice": 66186,
       "demand": 5386,
       "marketUpdatedAt": "2022-10-03T09:35:49.000Z"
+    },
+    {
+      "id": "128778961",
+      "station": "Bolden's Enterprise",
+      "system": "Tir",
+      "kind": "orbital",
+      "typeLabel": "Coriolis Starport",
+      "maxPad": "L",
+      "distanceLy": 16.1253936482958,
+      "arrivalLs": 353.875232,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57700,
+      "demand": 5245,
+      "marketUpdatedAt": "2026-12-26T00:45:30.000Z"
     },
     {
       "id": "3707484672",
@@ -5246,12 +5246,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1467.73165,
+      "arrivalLs": 1468.154176,
       "buyPrice": 52952,
-      "supply": 80,
+      "supply": 94,
       "sellPrice": 52222,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-26T00:17:20.000Z"
+      "marketUpdatedAt": "2026-12-26T01:35:15.000Z"
     },
     {
       "id": "3714797824",
@@ -5410,7 +5410,7 @@
       "supply": 0,
       "sellPrice": 53527,
       "demand": 108,
-      "marketUpdatedAt": "2026-12-25T23:29:39.000Z"
+      "marketUpdatedAt": "2026-12-26T01:35:39.000Z"
     },
     {
       "id": "3703700736",
@@ -5839,7 +5839,7 @@
       "supply": 0,
       "sellPrice": 53412,
       "demand": 57,
-      "marketUpdatedAt": "2026-12-26T01:27:01.000Z"
+      "marketUpdatedAt": "2026-12-26T01:36:02.000Z"
     },
     {
       "id": "3703725056",
@@ -6073,7 +6073,7 @@
       "supply": 17764,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-25T23:38:16.000Z"
+      "marketUpdatedAt": "2026-12-26T01:38:18.000Z"
     },
     {
       "id": "3700076032",
@@ -6173,9 +6173,9 @@
       "arrivalLs": 215.705785,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 57679,
-      "demand": 1218,
-      "marketUpdatedAt": "2026-12-25T13:57:58.000Z"
+      "sellPrice": 57681,
+      "demand": 1220,
+      "marketUpdatedAt": "2026-12-26T01:40:41.000Z"
     },
     {
       "id": "3712050432",
