@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T17:01:00.000Z",
+  "generatedAt": "2026-12-26T17:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -6967,36 +6967,6 @@
       "marketUpdatedAt": "2026-10-23T17:48:29.000Z"
     },
     {
-      "id": "3920839168",
-      "station": "Anotidaishe's Manufacturings",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 1795.170814,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57450,
-      "demand": 104,
-      "marketUpdatedAt": "2026-10-23T11:34:04.000Z"
-    },
-    {
-      "id": "3920829952",
-      "station": "Chakladar Research Enterprise",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 9967.171696,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57626,
-      "demand": 691,
-      "marketUpdatedAt": "2026-12-17T16:04:19.000Z"
-    },
-    {
       "id": "3920833024",
       "station": "Cartier's Laboratory",
       "system": "Carcosa",
@@ -7124,6 +7094,36 @@
       "sellPrice": 2565,
       "demand": 507,
       "marketUpdatedAt": "2026-08-22T15:59:29.000Z"
+    },
+    {
+      "id": "3920839168",
+      "station": "Anotidaishe's Manufacturings",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 1795.170814,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57450,
+      "demand": 104,
+      "marketUpdatedAt": "2026-10-23T11:34:04.000Z"
+    },
+    {
+      "id": "3920829952",
+      "station": "Chakladar Research Enterprise",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 9967.171696,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57626,
+      "demand": 691,
+      "marketUpdatedAt": "2026-12-17T16:04:19.000Z"
     },
     {
       "id": "3920836864",
