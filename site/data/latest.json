@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T04:01:00.000Z",
+  "generatedAt": "2026-12-26T05:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1037,12 +1037,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1577.981059,
+      "arrivalLs": 1577.363059,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
-      "demand": 42,
-      "marketUpdatedAt": "2026-12-26T02:44:47.000Z"
+      "demand": 43,
+      "marketUpdatedAt": "2026-12-26T03:42:16.000Z"
     },
     {
       "id": "3700353792",
@@ -1760,7 +1760,7 @@
       "typeLabel": "Settlement",
       "maxPad": "S",
       "distanceLy": 8.62460370466377,
-      "arrivalLs": 1731.038491,
+      "arrivalLs": 1728.325464,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53675,
@@ -5206,21 +5206,6 @@
       "marketUpdatedAt": "2026-01-06T06:00:57.000Z"
     },
     {
-      "id": "128791778",
-      "station": "Neugebauer Mines",
-      "system": "Luchtaine",
-      "kind": "orbital",
-      "typeLabel": "Outpost",
-      "maxPad": "M",
-      "distanceLy": 19.6307963175848,
-      "arrivalLs": 1493.434365,
-      "buyPrice": 53317,
-      "supply": 45,
-      "sellPrice": 52222,
-      "demand": 1,
-      "marketUpdatedAt": "2026-12-25T17:37:35.000Z"
-    },
-    {
       "id": "3712336896",
       "station": "PAN I PANI",
       "callsign": "W5W-05G",
@@ -5237,6 +5222,21 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-04-09T20:51:02.000Z"
+    },
+    {
+      "id": "128791778",
+      "station": "Neugebauer Mines",
+      "system": "Luchtaine",
+      "kind": "orbital",
+      "typeLabel": "Outpost",
+      "maxPad": "M",
+      "distanceLy": 19.6307963175848,
+      "arrivalLs": 1493.434365,
+      "buyPrice": 53317,
+      "supply": 45,
+      "sellPrice": 52222,
+      "demand": 1,
+      "marketUpdatedAt": "2026-12-25T17:37:35.000Z"
     },
     {
       "id": "128780753",
@@ -6073,7 +6073,7 @@
       "supply": 17764,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-26T01:38:18.000Z"
+      "marketUpdatedAt": "2026-12-26T03:38:20.000Z"
     },
     {
       "id": "3700076032",
@@ -6769,54 +6769,6 @@
       "marketUpdatedAt": "2026-12-21T05:19:18.000Z"
     },
     {
-      "id": "3920837120",
-      "station": "Kambanda Command Point",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 9984.946389,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57432,
-      "demand": 231,
-      "marketUpdatedAt": "2026-11-03T02:54:20.000Z"
-    },
-    {
-      "id": "3920837376",
-      "station": "Arai's Command",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 9985.56891,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53692,
-      "demand": 239,
-      "marketUpdatedAt": "2026-10-21T23:51:47.000Z"
-    },
-    {
-      "id": "3706464512",
-      "station": "QFT-BTY",
-      "callsign": "QFT-BTY",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Carcosa",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 9943.453858,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 51707,
-      "demand": 3963,
-      "marketUpdatedAt": "2026-10-23T17:42:24.000Z"
-    },
-    {
       "id": "3920832256",
       "station": "Mahto Biochemical Facility",
       "system": "Carcosa",
@@ -6875,6 +6827,54 @@
       "sellPrice": 57432,
       "demand": 231,
       "marketUpdatedAt": "2026-12-18T16:46:37.000Z"
+    },
+    {
+      "id": "3920837120",
+      "station": "Kambanda Command Point",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 9984.946389,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57432,
+      "demand": 231,
+      "marketUpdatedAt": "2026-11-03T02:54:20.000Z"
+    },
+    {
+      "id": "3920837376",
+      "station": "Arai's Command",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 9985.56891,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53692,
+      "demand": 239,
+      "marketUpdatedAt": "2026-10-21T23:51:47.000Z"
+    },
+    {
+      "id": "3706464512",
+      "station": "QFT-BTY",
+      "callsign": "QFT-BTY",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Carcosa",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 9943.453858,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 51707,
+      "demand": 3963,
+      "marketUpdatedAt": "2026-10-23T17:42:24.000Z"
     },
     {
       "id": "3920832000",
@@ -7060,21 +7060,6 @@
       "marketUpdatedAt": "2026-09-27T01:59:55.000Z"
     },
     {
-      "id": "3920831744",
-      "station": "Nechuy Research Expedition",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 9973.685499,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53892,
-      "demand": 715,
-      "marketUpdatedAt": "2026-10-21T11:12:03.000Z"
-    },
-    {
       "id": "128792546",
       "station": "Aragon Silo",
       "system": "Carcosa",
@@ -7142,6 +7127,21 @@
       "sellPrice": 2565,
       "demand": 507,
       "marketUpdatedAt": "2026-08-22T15:59:29.000Z"
+    },
+    {
+      "id": "3920831744",
+      "station": "Nechuy Research Expedition",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 9973.685499,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53892,
+      "demand": 715,
+      "marketUpdatedAt": "2026-10-21T11:12:03.000Z"
     },
     {
       "id": "3920836864",
