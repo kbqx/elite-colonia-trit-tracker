@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T01:46:00.000Z",
+  "generatedAt": "2026-12-26T02:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -5791,24 +5791,6 @@
       "marketUpdatedAt": "2026-12-25T19:53:32.000Z"
     },
     {
-      "id": "3707879424",
-      "station": "W0X-70K",
-      "callsign": "W0X-70K",
-      "dockingAccess": null,
-      "carrierClass": "drake",
-      "system": "Asura",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 22.2922045301155,
-      "arrivalLs": 3387.230044,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 52407,
-      "demand": 7832,
-      "marketUpdatedAt": "2023-04-20T16:52:28.000Z"
-    },
-    {
       "id": "3707206144",
       "station": "USS CYGNUS II",
       "callsign": "KLZ-32Z",
@@ -5825,6 +5807,24 @@
       "sellPrice": 90206,
       "demand": 160,
       "marketUpdatedAt": "2026-08-09T01:59:25.000Z"
+    },
+    {
+      "id": "3707879424",
+      "station": "W0X-70K",
+      "callsign": "W0X-70K",
+      "dockingAccess": null,
+      "carrierClass": "drake",
+      "system": "Asura",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 22.2922045301155,
+      "arrivalLs": 3387.230044,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 52407,
+      "demand": 7832,
+      "marketUpdatedAt": "2023-04-20T16:52:28.000Z"
     },
     {
       "id": "128677255",
