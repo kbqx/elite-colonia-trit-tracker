@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T10:31:00.000Z",
+  "generatedAt": "2026-12-27T11:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1037,12 +1037,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1578.642145,
+      "arrivalLs": 1578.573981,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
       "demand": 34,
-      "marketUpdatedAt": "2026-12-27T09:29:54.000Z"
+      "marketUpdatedAt": "2026-12-27T10:11:29.000Z"
     },
     {
       "id": "3700353792",
@@ -2695,66 +2695,6 @@
       "marketUpdatedAt": "2026-09-22T10:24:10.000Z"
     },
     {
-      "id": "3920541440",
-      "station": "Wallis Munitions Complex",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 969.801334,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57464,
-      "demand": 90,
-      "marketUpdatedAt": "2026-12-20T16:31:35.000Z"
-    },
-    {
-      "id": "3920541952",
-      "station": "Cukkemane Honour",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1157.137286,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57444,
-      "demand": 87,
-      "marketUpdatedAt": "2026-12-26T01:17:16.000Z"
-    },
-    {
-      "id": "3920542208",
-      "station": "Rymill Munitions Stockade",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1253.105091,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57444,
-      "demand": 87,
-      "marketUpdatedAt": "2026-10-28T17:32:18.000Z"
-    },
-    {
-      "id": "3922073344",
-      "station": "Boumal Research Institution",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1781.598715,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57439,
-      "demand": 259,
-      "marketUpdatedAt": "2026-11-11T09:42:51.000Z"
-    },
-    {
       "id": "3702714880",
       "station": "Spirit of Freedom",
       "callsign": "B2L-01B",
@@ -2897,6 +2837,66 @@
       "sellPrice": 86622,
       "demand": 1802,
       "marketUpdatedAt": "2026-03-24T09:57:33.000Z"
+    },
+    {
+      "id": "3920541440",
+      "station": "Wallis Munitions Complex",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 969.801334,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57464,
+      "demand": 90,
+      "marketUpdatedAt": "2026-12-20T16:31:35.000Z"
+    },
+    {
+      "id": "3920541952",
+      "station": "Cukkemane Honour",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1157.137286,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57444,
+      "demand": 87,
+      "marketUpdatedAt": "2026-12-26T01:17:16.000Z"
+    },
+    {
+      "id": "3920542208",
+      "station": "Rymill Munitions Stockade",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1253.105091,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57444,
+      "demand": 87,
+      "marketUpdatedAt": "2026-10-28T17:32:18.000Z"
+    },
+    {
+      "id": "3922073344",
+      "station": "Boumal Research Institution",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1781.598715,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57439,
+      "demand": 259,
+      "marketUpdatedAt": "2026-11-11T09:42:51.000Z"
     },
     {
       "id": "3920542464",
@@ -3938,12 +3938,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 11.5479215527081,
-      "arrivalLs": 1011.777918,
+      "arrivalLs": 1013.064346,
       "buyPrice": 56488,
-      "supply": 38,
+      "supply": 62,
       "sellPrice": 55878,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-26T18:13:10.000Z"
+      "marketUpdatedAt": "2026-12-27T09:43:37.000Z"
     },
     {
       "id": "3712907776",
@@ -5018,12 +5018,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 18.5187299611771,
-      "arrivalLs": 224.444453,
+      "arrivalLs": 224.467524,
       "buyPrice": 53928,
-      "supply": 27,
+      "supply": 46,
       "sellPrice": 53217,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-26T23:48:52.000Z"
+      "marketUpdatedAt": "2026-12-27T10:03:57.000Z"
     },
     {
       "id": "3703429120",
@@ -5351,7 +5351,7 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1464.149729,
+      "arrivalLs": 1464.131486,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53523,
@@ -5513,7 +5513,7 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1464.142965,
+      "arrivalLs": 1464.124926,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 2565,
@@ -6034,10 +6034,10 @@
       "distanceLy": 24.6587253193469,
       "arrivalLs": 0,
       "buyPrice": 130142,
-      "supply": 17764,
+      "supply": 16547,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-27T07:38:47.000Z"
+      "marketUpdatedAt": "2026-12-27T10:23:04.000Z"
     },
     {
       "id": "3700076032",
@@ -6137,9 +6137,9 @@
       "arrivalLs": 215.705785,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 57689,
-      "demand": 1227,
-      "marketUpdatedAt": "2026-12-27T03:54:07.000Z"
+      "sellPrice": 57690,
+      "demand": 1228,
+      "marketUpdatedAt": "2026-12-27T09:43:30.000Z"
     },
     {
       "id": "3712050432",
