@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T04:01:00.000Z",
+  "generatedAt": "2026-12-27T04:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -6137,9 +6137,9 @@
       "arrivalLs": 215.705785,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 57685,
-      "demand": 1224,
-      "marketUpdatedAt": "2026-12-26T14:32:43.000Z"
+      "sellPrice": 57689,
+      "demand": 1227,
+      "marketUpdatedAt": "2026-12-27T03:54:07.000Z"
     },
     {
       "id": "3712050432",
