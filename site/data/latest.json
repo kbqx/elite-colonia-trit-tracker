@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T16:38:00.000Z",
+  "generatedAt": "2026-12-27T17:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -664,6 +664,36 @@
       "marketUpdatedAt": "2026-03-14T02:29:50.000Z"
     },
     {
+      "id": "3810703360",
+      "station": "Lavoie Genetics Institution",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1493.41759,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 56712,
+      "demand": 537,
+      "marketUpdatedAt": "2026-12-25T23:24:34.000Z"
+    },
+    {
+      "id": "3810704128",
+      "station": "Qian Synthetics Exchange",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1491.185919,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53781,
+      "demand": 162,
+      "marketUpdatedAt": "2026-12-27T01:34:52.000Z"
+    },
+    {
       "id": "3810701568",
       "station": "Taylor Engineering Foundry",
       "system": "Colonia",
@@ -788,36 +818,6 @@
       "sellPrice": 59998,
       "demand": 4000,
       "marketUpdatedAt": "2026-10-22T23:06:53.000Z"
-    },
-    {
-      "id": "3810703360",
-      "station": "Lavoie Genetics Institution",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1493.41759,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 56712,
-      "demand": 537,
-      "marketUpdatedAt": "2026-12-25T23:24:34.000Z"
-    },
-    {
-      "id": "3810704128",
-      "station": "Qian Synthetics Exchange",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 1491.185919,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53781,
-      "demand": 162,
-      "marketUpdatedAt": "2026-12-27T01:34:52.000Z"
     },
     {
       "id": "3811459328",
@@ -5018,12 +5018,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 18.5187299611771,
-      "arrivalLs": 224.467524,
+      "arrivalLs": 224.642975,
       "buyPrice": 53928,
-      "supply": 46,
+      "supply": 90,
       "sellPrice": 53217,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-27T10:03:57.000Z"
+      "marketUpdatedAt": "2026-12-27T16:00:48.000Z"
     },
     {
       "id": "3703429120",
