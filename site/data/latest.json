@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T02:31:00.000Z",
+  "generatedAt": "2026-12-27T02:33:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -428,12 +428,12 @@
       "typeLabel": "Settlement",
       "maxPad": "S",
       "distanceLy": 0,
-      "arrivalLs": 1491.668184,
+      "arrivalLs": 1491.127687,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53781,
       "demand": 164,
-      "marketUpdatedAt": "2026-12-21T17:06:57.000Z"
+      "marketUpdatedAt": "2026-12-27T01:42:59.000Z"
     },
     {
       "id": "3810709760",
@@ -533,12 +533,12 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 3700.805698,
+      "arrivalLs": 3692.264163,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 56470,
       "demand": 359,
-      "marketUpdatedAt": "2026-12-22T21:59:02.000Z"
+      "marketUpdatedAt": "2026-12-27T01:49:13.000Z"
     },
     {
       "id": "3810707968",
@@ -686,12 +686,12 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1484.98005,
+      "arrivalLs": 1491.185919,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53781,
       "demand": 162,
-      "marketUpdatedAt": "2026-12-24T23:03:42.000Z"
+      "marketUpdatedAt": "2026-12-27T01:34:52.000Z"
     },
     {
       "id": "3810701568",
@@ -1037,7 +1037,7 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1577.54291,
+      "arrivalLs": 1577.447259,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
@@ -2899,6 +2899,66 @@
       "marketUpdatedAt": "2026-03-24T09:57:33.000Z"
     },
     {
+      "id": "3920542464",
+      "station": "Neborak Astrophysics Institution",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "S",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1291.634356,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 54635,
+      "demand": 182,
+      "marketUpdatedAt": "2026-09-30T14:55:02.000Z"
+    },
+    {
+      "id": "3920539904",
+      "station": "Navarrete's Analytics",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1154.062465,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57468,
+      "demand": 272,
+      "marketUpdatedAt": "2026-11-18T14:46:18.000Z"
+    },
+    {
+      "id": "3920541184",
+      "station": "Howarth's Astrophysics",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1780.189349,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57468,
+      "demand": 272,
+      "marketUpdatedAt": "2026-12-22T18:13:34.000Z"
+    },
+    {
+      "id": "3921625856",
+      "station": "Florianz Defence Installation",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1762.035075,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57464,
+      "demand": 90,
+      "marketUpdatedAt": "2026-10-23T02:49:20.000Z"
+    },
+    {
       "id": "3921626112",
       "station": "Gonchar Biological Lab",
       "system": "Ratraii",
@@ -2999,66 +3059,6 @@
       "sellPrice": 51294,
       "demand": 3851,
       "marketUpdatedAt": "2026-10-24T16:36:43.000Z"
-    },
-    {
-      "id": "3920542464",
-      "station": "Neborak Astrophysics Institution",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "S",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1291.634356,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 54635,
-      "demand": 182,
-      "marketUpdatedAt": "2026-09-30T14:55:02.000Z"
-    },
-    {
-      "id": "3920539904",
-      "station": "Navarrete's Analytics",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1154.062465,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57468,
-      "demand": 272,
-      "marketUpdatedAt": "2026-11-18T14:46:18.000Z"
-    },
-    {
-      "id": "3920541184",
-      "station": "Howarth's Astrophysics",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1780.189349,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57468,
-      "demand": 272,
-      "marketUpdatedAt": "2026-12-22T18:13:34.000Z"
-    },
-    {
-      "id": "3921625856",
-      "station": "Florianz Defence Installation",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1762.035075,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57464,
-      "demand": 90,
-      "marketUpdatedAt": "2026-10-23T02:49:20.000Z"
     },
     {
       "id": "3711410176",
@@ -3545,12 +3545,12 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 10.2365097964345,
-      "arrivalLs": 2419.694674,
+      "arrivalLs": 2419.657183,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53747,
       "demand": 36,
-      "marketUpdatedAt": "2026-12-26T18:39:30.000Z"
+      "marketUpdatedAt": "2026-12-27T02:23:45.000Z"
     },
     {
       "id": "3702780928",
@@ -4796,12 +4796,12 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 16.298635151831,
-      "arrivalLs": 3664.200955,
+      "arrivalLs": 3664.199452,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53481,
       "demand": 5,
-      "marketUpdatedAt": "2026-12-26T21:26:14.000Z"
+      "marketUpdatedAt": "2026-12-27T02:05:07.000Z"
     },
     {
       "id": "3716477184",
@@ -6037,7 +6037,7 @@
       "supply": 17764,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-26T23:38:40.000Z"
+      "marketUpdatedAt": "2026-12-27T01:38:43.000Z"
     },
     {
       "id": "3700076032",
@@ -6697,6 +6697,21 @@
       "marketUpdatedAt": "2026-12-21T05:19:18.000Z"
     },
     {
+      "id": "3920832256",
+      "station": "Mahto Biochemical Facility",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "S",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 1923.281021,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57450,
+      "demand": 121,
+      "marketUpdatedAt": "2024-10-24T19:21:02.000Z"
+    },
+    {
       "id": "3920832512",
       "station": "Holthausen Military Expedition",
       "system": "Carcosa",
@@ -6770,21 +6785,6 @@
       "sellPrice": 53692,
       "demand": 239,
       "marketUpdatedAt": "2026-10-21T23:51:47.000Z"
-    },
-    {
-      "id": "3920832256",
-      "station": "Mahto Biochemical Facility",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "S",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 1923.281021,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57450,
-      "demand": 121,
-      "marketUpdatedAt": "2024-10-24T19:21:02.000Z"
     },
     {
       "id": "3706464512",
