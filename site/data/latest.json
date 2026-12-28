@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T16:01:00.000Z",
+  "generatedAt": "2026-12-28T16:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -5036,12 +5036,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 18.5187299611771,
-      "arrivalLs": 224.450926,
+      "arrivalLs": 224.633754,
       "buyPrice": 57703,
-      "supply": 11,
+      "supply": 87,
       "sellPrice": 56943,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-28T05:07:05.000Z"
+      "marketUpdatedAt": "2026-12-28T11:52:21.000Z"
     },
     {
       "id": "3703429120",
@@ -6679,21 +6679,6 @@
       "marketUpdatedAt": "2026-12-21T05:19:18.000Z"
     },
     {
-      "id": "3920832512",
-      "station": "Holthausen Military Expedition",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "M",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 1875.155293,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53692,
-      "demand": 80,
-      "marketUpdatedAt": "2026-12-26T08:23:36.000Z"
-    },
-    {
       "id": "3920832256",
       "station": "Mahto Biochemical Facility",
       "system": "Carcosa",
@@ -6707,6 +6692,21 @@
       "sellPrice": 57450,
       "demand": 121,
       "marketUpdatedAt": "2024-10-24T19:21:02.000Z"
+    },
+    {
+      "id": "3920832512",
+      "station": "Holthausen Military Expedition",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "M",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 1875.155293,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53692,
+      "demand": 80,
+      "marketUpdatedAt": "2026-12-26T08:23:36.000Z"
     },
     {
       "id": "3920832768",
