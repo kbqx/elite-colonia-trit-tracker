@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T23:31:00.000Z",
+  "generatedAt": "2026-12-29T23:36:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -436,21 +436,6 @@
       "marketUpdatedAt": "2026-12-29T22:01:44.000Z"
     },
     {
-      "id": "3810709760",
-      "station": "Bak Industrial Facility",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 2533.152111,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 56470,
-      "demand": 162,
-      "marketUpdatedAt": "2026-12-24T15:41:30.000Z"
-    },
-    {
       "id": "3811459072",
       "station": "Degefa Industrial Enterprise",
       "system": "Colonia",
@@ -664,19 +649,19 @@
       "marketUpdatedAt": "2026-03-14T02:29:50.000Z"
     },
     {
-      "id": "3810703360",
-      "station": "Lavoie Genetics Institution",
+      "id": "3810709760",
+      "station": "Bak Industrial Facility",
       "system": "Colonia",
       "kind": "planetary",
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1494.603586,
+      "arrivalLs": 2533.152111,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 56712,
-      "demand": 537,
-      "marketUpdatedAt": "2026-12-29T20:33:23.000Z"
+      "sellPrice": 56470,
+      "demand": 162,
+      "marketUpdatedAt": "2026-12-24T15:41:30.000Z"
     },
     {
       "id": "3810704128",
@@ -818,6 +803,21 @@
       "sellPrice": 59998,
       "demand": 4000,
       "marketUpdatedAt": "2026-10-22T23:06:53.000Z"
+    },
+    {
+      "id": "3810703360",
+      "station": "Lavoie Genetics Institution",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 1494.603586,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 56712,
+      "demand": 537,
+      "marketUpdatedAt": "2026-12-29T20:33:23.000Z"
     },
     {
       "id": "3811459328",
@@ -1037,12 +1037,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1578.127357,
+      "arrivalLs": 1577.719401,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
       "demand": 42,
-      "marketUpdatedAt": "2026-12-29T22:26:14.000Z"
+      "marketUpdatedAt": "2026-12-29T23:02:35.000Z"
     },
     {
       "id": "3700353792",
@@ -1225,21 +1225,6 @@
       "marketUpdatedAt": "2026-08-20T16:12:03.000Z"
     },
     {
-      "id": "3810704896",
-      "station": "Barthwal Synthetics Plant",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 2539.67342,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 56470,
-      "demand": 359,
-      "marketUpdatedAt": "2026-12-29T13:17:46.000Z"
-    },
-    {
       "id": "3810705152",
       "station": "Arias Industrial Installation",
       "system": "Colonia",
@@ -1268,24 +1253,6 @@
       "sellPrice": 54011,
       "demand": 537,
       "marketUpdatedAt": "2026-12-24T04:34:20.000Z"
-    },
-    {
-      "id": "3701642496",
-      "station": "SPACE KORBO [PBSF]",
-      "callsign": "K5H-78W",
-      "dockingAccess": null,
-      "carrierClass": "drake",
-      "system": "Colonia",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 0,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 2586,
-      "demand": 1869,
-      "marketUpdatedAt": "2023-02-26T21:51:53.000Z"
     },
     {
       "id": "3704322560",
@@ -1322,6 +1289,39 @@
       "sellPrice": 51294,
       "demand": 10000,
       "marketUpdatedAt": "2026-08-09T06:03:52.000Z"
+    },
+    {
+      "id": "3810704896",
+      "station": "Barthwal Synthetics Plant",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 2539.67342,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 56470,
+      "demand": 359,
+      "marketUpdatedAt": "2026-12-29T13:17:46.000Z"
+    },
+    {
+      "id": "3701642496",
+      "station": "SPACE KORBO [PBSF]",
+      "callsign": "K5H-78W",
+      "dockingAccess": null,
+      "carrierClass": "drake",
+      "system": "Colonia",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 0,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 2586,
+      "demand": 1869,
+      "marketUpdatedAt": "2023-02-26T21:51:53.000Z"
     },
     {
       "id": "3710511360",
@@ -3581,12 +3581,12 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 10.2365097964345,
-      "arrivalLs": 2420.225795,
+      "arrivalLs": 2420.273746,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 53747,
+      "sellPrice": 53794,
       "demand": 36,
-      "marketUpdatedAt": "2026-12-29T18:17:17.000Z"
+      "marketUpdatedAt": "2026-12-29T22:42:28.000Z"
     },
     {
       "id": "3702780928",
@@ -4955,12 +4955,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 17.8389879810347,
-      "arrivalLs": 1425.371157,
+      "arrivalLs": 1425.887111,
       "buyPrice": 54242,
-      "supply": 528,
+      "supply": 593,
       "sellPrice": 53217,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-29T17:37:59.000Z"
+      "marketUpdatedAt": "2026-12-29T22:37:44.000Z"
     },
     {
       "id": "128781009",
@@ -5210,7 +5210,7 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1469.892148,
+      "arrivalLs": 1470.153089,
       "buyPrice": 57739,
       "supply": 105,
       "sellPrice": 56943,
@@ -5236,24 +5236,6 @@
       "marketUpdatedAt": "2026-03-20T19:26:05.000Z"
     },
     {
-      "id": "3702252800",
-      "station": "VFT-99H",
-      "callsign": "VFT-99H",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Luchtaine",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 19.6307963175848,
-      "arrivalLs": 1456.759385,
-      "buyPrice": 2565,
-      "supply": 14427,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2026-08-28T09:19:25.000Z"
-    },
-    {
       "id": "3707364352",
       "station": "H6J-T5V",
       "callsign": "H6J-T5V",
@@ -5270,6 +5252,24 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-12-24T16:59:13.000Z"
+    },
+    {
+      "id": "3702252800",
+      "station": "VFT-99H",
+      "callsign": "VFT-99H",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Luchtaine",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 19.6307963175848,
+      "arrivalLs": 1456.759385,
+      "buyPrice": 2565,
+      "supply": 14427,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2026-08-28T09:19:25.000Z"
     },
     {
       "id": "3700671744",
@@ -5629,6 +5629,24 @@
       "marketUpdatedAt": "2021-01-07T10:16:03.000Z"
     },
     {
+      "id": "3702280448",
+      "station": "[ISDR] The Outlook",
+      "callsign": "T6X-04Q",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Asura",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 22.2922045301155,
+      "arrivalLs": 3188.522425,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 67166,
+      "demand": 2385,
+      "marketUpdatedAt": "2026-08-24T03:39:57.000Z"
+    },
+    {
       "id": "3708542208",
       "station": "VZZ-64W",
       "callsign": "VZZ-64W",
@@ -5681,24 +5699,6 @@
       "sellPrice": 100357,
       "demand": 2242,
       "marketUpdatedAt": "2026-08-05T01:53:55.000Z"
-    },
-    {
-      "id": "3702280448",
-      "station": "[ISDR] The Outlook",
-      "callsign": "T6X-04Q",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Asura",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 22.2922045301155,
-      "arrivalLs": 3188.522425,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 67166,
-      "demand": 2385,
-      "marketUpdatedAt": "2026-08-24T03:39:57.000Z"
     },
     {
       "id": "3715256320",
@@ -6119,9 +6119,9 @@
       "arrivalLs": 215.705785,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 57690,
-      "demand": 1228,
-      "marketUpdatedAt": "2026-12-27T09:43:30.000Z"
+      "sellPrice": 53976,
+      "demand": 1292,
+      "marketUpdatedAt": "2026-12-29T22:54:26.000Z"
     },
     {
       "id": "3712050432",
@@ -6347,12 +6347,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 30.153011484137,
-      "arrivalLs": 3735.258703,
+      "arrivalLs": 3735.367943,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 57726,
-      "demand": 2619,
-      "marketUpdatedAt": "2026-12-27T17:45:11.000Z"
+      "sellPrice": 57700,
+      "demand": 2494,
+      "marketUpdatedAt": "2026-12-29T22:45:53.000Z"
     },
     {
       "id": "3706110720",
@@ -6385,7 +6385,7 @@
       "supply": 0,
       "sellPrice": 57742,
       "demand": 1436,
-      "marketUpdatedAt": "2026-12-28T19:10:42.000Z"
+      "marketUpdatedAt": "2026-12-29T22:37:49.000Z"
     },
     {
       "id": "3703747072",
@@ -6817,6 +6817,21 @@
       "marketUpdatedAt": "2026-11-04T11:06:00.000Z"
     },
     {
+      "id": "3920830976",
+      "station": "Bonetti Genetics Lab",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "S",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 11323.769014,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53692,
+      "demand": 67,
+      "marketUpdatedAt": "2024-05-17T08:38:48.000Z"
+    },
+    {
       "id": "3920836096",
       "station": "Sumlak's Watch",
       "system": "Carcosa",
@@ -6845,21 +6860,6 @@
       "sellPrice": 57426,
       "demand": 46,
       "marketUpdatedAt": "2026-12-21T18:09:28.000Z"
-    },
-    {
-      "id": "3920830976",
-      "station": "Bonetti Genetics Lab",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "S",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 11323.769014,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53692,
-      "demand": 67,
-      "marketUpdatedAt": "2024-05-17T08:38:48.000Z"
     },
     {
       "id": "3920831488",
@@ -6893,6 +6893,42 @@
       "sellPrice": 51806,
       "demand": 1076,
       "marketUpdatedAt": "2026-10-23T17:48:29.000Z"
+    },
+    {
+      "id": "3706347520",
+      "station": "ALTAISKI KRAJ",
+      "callsign": "Q0Q-95M",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Carcosa",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 1792.340076,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 2579,
+      "demand": 1,
+      "marketUpdatedAt": "2024-04-25T16:52:55.000Z"
+    },
+    {
+      "id": "3712445440",
+      "station": "T9K-50X",
+      "callsign": "T9K-50X",
+      "dockingAccess": null,
+      "carrierClass": "drake",
+      "system": "Carcosa",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 8.567704,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 2565,
+      "demand": 507,
+      "marketUpdatedAt": "2026-08-22T15:59:29.000Z"
     },
     {
       "id": "3920833024",
@@ -7031,42 +7067,6 @@
       "sellPrice": 51701,
       "demand": 1,
       "marketUpdatedAt": "2026-08-22T16:35:03.000Z"
-    },
-    {
-      "id": "3706347520",
-      "station": "ALTAISKI KRAJ",
-      "callsign": "Q0Q-95M",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Carcosa",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 1792.340076,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 2579,
-      "demand": 1,
-      "marketUpdatedAt": "2024-04-25T16:52:55.000Z"
-    },
-    {
-      "id": "3712445440",
-      "station": "T9K-50X",
-      "callsign": "T9K-50X",
-      "dockingAccess": null,
-      "carrierClass": "drake",
-      "system": "Carcosa",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 8.567704,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 2565,
-      "demand": 507,
-      "marketUpdatedAt": "2026-08-22T15:59:29.000Z"
     },
     {
       "id": "3920836864",
@@ -7235,7 +7235,7 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 41.1664044041072,
-      "arrivalLs": 163.466003,
+      "arrivalLs": 163.466108,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53747,
