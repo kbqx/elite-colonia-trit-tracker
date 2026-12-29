@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T17:01:00.000Z",
+  "generatedAt": "2026-12-29T17:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -3563,7 +3563,7 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 10.2365097964345,
-      "arrivalLs": 2419.998731,
+      "arrivalLs": 2420.155517,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53747,
@@ -4967,12 +4967,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 18.2348770817766,
-      "arrivalLs": 688.495263,
+      "arrivalLs": 688.263842,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57700,
       "demand": 2685,
-      "marketUpdatedAt": "2026-12-28T22:59:26.000Z"
+      "marketUpdatedAt": "2026-12-29T16:32:23.000Z"
     },
     {
       "id": "3706923008",
@@ -5333,12 +5333,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1470.903015,
+      "arrivalLs": 1471.758803,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 53527,
-      "demand": 91,
-      "marketUpdatedAt": "2026-12-29T05:14:02.000Z"
+      "sellPrice": 53531,
+      "demand": 92,
+      "marketUpdatedAt": "2026-12-29T16:57:35.000Z"
     },
     {
       "id": "3703700736",
@@ -5501,24 +5501,6 @@
       "sellPrice": 80901,
       "demand": 1000,
       "marketUpdatedAt": "2026-08-10T23:18:39.000Z"
-    },
-    {
-      "id": "3714227200",
-      "station": "V1G-4QZ",
-      "callsign": "V1G-4QZ",
-      "dockingAccess": "Squadron",
-      "carrierClass": "drake",
-      "system": "Luchtaine",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 19.6307963175848,
-      "arrivalLs": 1492.316633,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 2565,
-      "demand": 203,
-      "marketUpdatedAt": "2026-10-24T18:17:04.000Z"
     },
     {
       "id": "3701148672",
