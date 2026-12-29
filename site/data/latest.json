@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T02:24:00.000Z",
+  "generatedAt": "2026-12-29T03:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1037,12 +1037,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1577.869834,
+      "arrivalLs": 1577.522918,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
-      "demand": 29,
-      "marketUpdatedAt": "2026-12-29T00:43:08.000Z"
+      "demand": 30,
+      "marketUpdatedAt": "2026-12-29T02:27:59.000Z"
     },
     {
       "id": "3700353792",
@@ -2350,6 +2350,51 @@
       "marketUpdatedAt": "2026-08-06T13:59:12.000Z"
     },
     {
+      "id": "3920540672",
+      "station": "Ozarkevich Defence Outpost",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1162.218664,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57444,
+      "demand": 87,
+      "marketUpdatedAt": "2026-12-28T19:05:31.000Z"
+    },
+    {
+      "id": "3921626880",
+      "station": "Campos Biochemical Laboratory",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1208.207314,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57468,
+      "demand": 272,
+      "marketUpdatedAt": "2026-12-16T23:12:15.000Z"
+    },
+    {
+      "id": "3921627136",
+      "station": "Madan Garrison",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1206.965045,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57444,
+      "demand": 87,
+      "marketUpdatedAt": "2026-09-26T07:28:47.000Z"
+    },
+    {
       "id": "3921627392",
       "station": "Zoungrana Command Garrison",
       "system": "Ratraii",
@@ -2459,51 +2504,6 @@
       "sellPrice": 54366,
       "demand": 4365,
       "marketUpdatedAt": "2026-12-23T17:42:03.000Z"
-    },
-    {
-      "id": "3920540672",
-      "station": "Ozarkevich Defence Outpost",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1162.218664,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57444,
-      "demand": 87,
-      "marketUpdatedAt": "2026-12-28T19:05:31.000Z"
-    },
-    {
-      "id": "3921626880",
-      "station": "Campos Biochemical Laboratory",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1208.207314,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57468,
-      "demand": 272,
-      "marketUpdatedAt": "2026-12-16T23:12:15.000Z"
-    },
-    {
-      "id": "3921627136",
-      "station": "Madan Garrison",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1206.965045,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57444,
-      "demand": 87,
-      "marketUpdatedAt": "2026-09-26T07:28:47.000Z"
     },
     {
       "id": "3920540416",
@@ -5333,12 +5333,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1468.579327,
+      "arrivalLs": 1468.80897,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53527,
       "demand": 91,
-      "marketUpdatedAt": "2026-12-29T01:08:21.000Z"
+      "marketUpdatedAt": "2026-12-29T02:16:52.000Z"
     },
     {
       "id": "3703700736",
@@ -5719,24 +5719,6 @@
       "marketUpdatedAt": "2026-12-27T22:07:14.000Z"
     },
     {
-      "id": "3707206144",
-      "station": "USS CYGNUS II",
-      "callsign": "KLZ-32Z",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Asura",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 22.2922045301155,
-      "arrivalLs": 3249.512016,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 90206,
-      "demand": 160,
-      "marketUpdatedAt": "2026-08-09T01:59:25.000Z"
-    },
-    {
       "id": "3707879424",
       "station": "W0X-70K",
       "callsign": "W0X-70K",
@@ -5753,6 +5735,24 @@
       "sellPrice": 52407,
       "demand": 7832,
       "marketUpdatedAt": "2023-04-20T16:52:28.000Z"
+    },
+    {
+      "id": "3707206144",
+      "station": "USS CYGNUS II",
+      "callsign": "KLZ-32Z",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Asura",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 22.2922045301155,
+      "arrivalLs": 3249.512016,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 90206,
+      "demand": 160,
+      "marketUpdatedAt": "2026-08-09T01:59:25.000Z"
     },
     {
       "id": "128677255",
@@ -5983,7 +5983,7 @@
       "supply": 13036,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-29T00:24:40.000Z"
+      "marketUpdatedAt": "2026-12-29T02:24:45.000Z"
     },
     {
       "id": "3700076032",
