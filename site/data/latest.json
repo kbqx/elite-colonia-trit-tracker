@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T01:31:00.000Z",
+  "generatedAt": "2026-12-29T02:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1037,12 +1037,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1578.527831,
+      "arrivalLs": 1577.869834,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
       "demand": 29,
-      "marketUpdatedAt": "2026-12-29T00:13:43.000Z"
+      "marketUpdatedAt": "2026-12-29T00:43:08.000Z"
     },
     {
       "id": "3700353792",
@@ -1412,6 +1412,24 @@
       "sellPrice": 155624,
       "demand": 370,
       "marketUpdatedAt": "2026-09-28T22:52:06.000Z"
+    },
+    {
+      "id": "3705230336",
+      "station": "Q9Q-G3Q",
+      "callsign": "Q9Q-G3Q",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Eol Prou LW-L c8-197",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 2.89007596137195,
+      "arrivalLs": 0,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 52674,
+      "demand": 1000,
+      "marketUpdatedAt": "2026-10-18T21:14:13.000Z"
     },
     {
       "id": "3712567040",
@@ -2332,51 +2350,6 @@
       "marketUpdatedAt": "2026-08-06T13:59:12.000Z"
     },
     {
-      "id": "3920540672",
-      "station": "Ozarkevich Defence Outpost",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1162.218664,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57444,
-      "demand": 87,
-      "marketUpdatedAt": "2026-12-28T19:05:31.000Z"
-    },
-    {
-      "id": "3921626880",
-      "station": "Campos Biochemical Laboratory",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1208.207314,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57468,
-      "demand": 272,
-      "marketUpdatedAt": "2026-12-16T23:12:15.000Z"
-    },
-    {
-      "id": "3921627136",
-      "station": "Madan Garrison",
-      "system": "Ratraii",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 8.88143472714291,
-      "arrivalLs": 1206.965045,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57444,
-      "demand": 87,
-      "marketUpdatedAt": "2026-09-26T07:28:47.000Z"
-    },
-    {
       "id": "3921627392",
       "station": "Zoungrana Command Garrison",
       "system": "Ratraii",
@@ -2486,6 +2459,51 @@
       "sellPrice": 54366,
       "demand": 4365,
       "marketUpdatedAt": "2026-12-23T17:42:03.000Z"
+    },
+    {
+      "id": "3920540672",
+      "station": "Ozarkevich Defence Outpost",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1162.218664,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57444,
+      "demand": 87,
+      "marketUpdatedAt": "2026-12-28T19:05:31.000Z"
+    },
+    {
+      "id": "3921626880",
+      "station": "Campos Biochemical Laboratory",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1208.207314,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57468,
+      "demand": 272,
+      "marketUpdatedAt": "2026-12-16T23:12:15.000Z"
+    },
+    {
+      "id": "3921627136",
+      "station": "Madan Garrison",
+      "system": "Ratraii",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 8.88143472714291,
+      "arrivalLs": 1206.965045,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57444,
+      "demand": 87,
+      "marketUpdatedAt": "2026-09-26T07:28:47.000Z"
     },
     {
       "id": "3920540416",
@@ -5315,12 +5333,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1468.307689,
+      "arrivalLs": 1468.579327,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53527,
       "demand": 91,
-      "marketUpdatedAt": "2026-12-28T23:46:30.000Z"
+      "marketUpdatedAt": "2026-12-29T01:08:21.000Z"
     },
     {
       "id": "3703700736",
@@ -5465,24 +5483,6 @@
       "sellPrice": 51294,
       "demand": 200,
       "marketUpdatedAt": "2026-01-30T22:34:57.000Z"
-    },
-    {
-      "id": "3705230336",
-      "station": "Q9Q-G3Q",
-      "callsign": "Q9Q-G3Q",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Luchtaine",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 19.6307963175848,
-      "arrivalLs": 0,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 52674,
-      "demand": 1000,
-      "marketUpdatedAt": "2026-10-18T21:14:13.000Z"
     },
     {
       "id": "3706168576",
@@ -5647,24 +5647,6 @@
       "marketUpdatedAt": "2025-03-27T22:07:18.000Z"
     },
     {
-      "id": "3709534976",
-      "station": "XBB-8TX",
-      "callsign": "XBB-8TX",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Asura",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 22.2922045301155,
-      "arrivalLs": 3250.103607,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 100357,
-      "demand": 2242,
-      "marketUpdatedAt": "2026-08-05T01:53:55.000Z"
-    },
-    {
       "id": "3708808960",
       "station": "DSS Nightingale",
       "callsign": "V8X-L9T",
@@ -5681,6 +5663,24 @@
       "sellPrice": 60496,
       "demand": 5000,
       "marketUpdatedAt": "2025-09-01T07:42:42.000Z"
+    },
+    {
+      "id": "3709534976",
+      "station": "XBB-8TX",
+      "callsign": "XBB-8TX",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Asura",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 22.2922045301155,
+      "arrivalLs": 3250.103607,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 100357,
+      "demand": 2242,
+      "marketUpdatedAt": "2026-08-05T01:53:55.000Z"
     },
     {
       "id": "3715256320",
