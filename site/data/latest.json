@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T06:31:00.000Z",
+  "generatedAt": "2026-12-30T07:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1037,7 +1037,7 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1577.512009,
+      "arrivalLs": 1577.956977,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
@@ -5780,12 +5780,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3188.498139,
+      "arrivalLs": 3190.049911,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53422,
       "demand": 59,
-      "marketUpdatedAt": "2026-12-30T00:44:25.000Z"
+      "marketUpdatedAt": "2026-12-30T05:30:27.000Z"
     },
     {
       "id": "3703725056",
@@ -6001,7 +6001,7 @@
       "supply": 13036,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-30T03:33:17.000Z"
+      "marketUpdatedAt": "2026-12-30T05:33:25.000Z"
     },
     {
       "id": "3700076032",
