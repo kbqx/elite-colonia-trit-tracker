@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T14:31:00.000Z",
+  "generatedAt": "2026-12-30T15:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1037,12 +1037,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1578.380644,
+      "arrivalLs": 1578.314268,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
       "demand": 52,
-      "marketUpdatedAt": "2026-12-30T14:10:05.000Z"
+      "marketUpdatedAt": "2026-12-30T14:16:15.000Z"
     },
     {
       "id": "3700353792",
@@ -3599,12 +3599,12 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 10.2365097964345,
-      "arrivalLs": 2420.350076,
+      "arrivalLs": 2420.585366,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53794,
       "demand": 36,
-      "marketUpdatedAt": "2026-12-30T02:48:16.000Z"
+      "marketUpdatedAt": "2026-12-30T13:14:56.000Z"
     },
     {
       "id": "3702780928",
@@ -5177,12 +5177,12 @@
       "typeLabel": "Outpost",
       "maxPad": "M",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1488.925783,
+      "arrivalLs": 1488.765098,
       "buyPrice": 58138,
-      "supply": 665,
+      "supply": 686,
       "sellPrice": 56943,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-30T13:26:15.000Z"
+      "marketUpdatedAt": "2026-12-30T14:08:56.000Z"
     },
     {
       "id": "3712336896",
@@ -5729,7 +5729,7 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3191.968989,
+      "arrivalLs": 3180.084439,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 103006,
@@ -5780,12 +5780,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3190.049911,
+      "arrivalLs": 3191.361037,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 53422,
-      "demand": 59,
-      "marketUpdatedAt": "2026-12-30T05:30:27.000Z"
+      "sellPrice": 53426,
+      "demand": 60,
+      "marketUpdatedAt": "2026-12-30T14:08:45.000Z"
     },
     {
       "id": "3703725056",
