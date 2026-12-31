@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T17:31:00.000Z",
+  "generatedAt": "2026-12-31T18:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1019,7 +1019,7 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1578.321795,
+      "arrivalLs": 1578.086517,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
@@ -3499,24 +3499,6 @@
       "marketUpdatedAt": "2025-11-13T19:42:44.000Z"
     },
     {
-      "id": "3710780416",
-      "station": "TRITON SANGLANT",
-      "callsign": "XFH-16L",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Deriso",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 10.2365097964345,
-      "arrivalLs": 0,
-      "buyPrice": 2565,
-      "supply": 794,
-      "sellPrice": null,
-      "demand": 0,
-      "marketUpdatedAt": "2025-11-19T23:07:57.000Z"
-    },
-    {
       "id": "3709750272",
       "station": "JFL-03Y",
       "callsign": "JFL-03Y",
@@ -3533,6 +3515,24 @@
       "sellPrice": null,
       "demand": 0,
       "marketUpdatedAt": "2026-08-21T03:42:06.000Z"
+    },
+    {
+      "id": "3710780416",
+      "station": "TRITON SANGLANT",
+      "callsign": "XFH-16L",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Deriso",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 10.2365097964345,
+      "arrivalLs": 0,
+      "buyPrice": 2565,
+      "supply": 794,
+      "sellPrice": null,
+      "demand": 0,
+      "marketUpdatedAt": "2025-11-19T23:07:57.000Z"
     },
     {
       "id": "3704276480",
@@ -3658,24 +3658,6 @@
       "marketUpdatedAt": "2026-03-18T18:32:16.000Z"
     },
     {
-      "id": "3712686848",
-      "station": "Forgotten Puma",
-      "callsign": "KHN-24L",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Deriso",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 10.2365097964345,
-      "arrivalLs": 1267.940841,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 2565,
-      "demand": 8289,
-      "marketUpdatedAt": "2026-12-28T14:42:42.000Z"
-    },
-    {
       "id": "3703489536",
       "station": "Q4Q-9QJ",
       "callsign": "Q4Q-9QJ",
@@ -3710,6 +3692,24 @@
       "sellPrice": 61600,
       "demand": 20000,
       "marketUpdatedAt": "2026-08-06T19:49:26.000Z"
+    },
+    {
+      "id": "3712686848",
+      "station": "Forgotten Puma",
+      "callsign": "KHN-24L",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Deriso",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 10.2365097964345,
+      "arrivalLs": 1267.940841,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 2565,
+      "demand": 8289,
+      "marketUpdatedAt": "2026-12-28T14:42:42.000Z"
     },
     {
       "id": "3702028800",
@@ -5788,21 +5788,6 @@
       "marketUpdatedAt": "2023-04-20T16:52:28.000Z"
     },
     {
-      "id": "128677255",
-      "station": "Sanctuary",
-      "system": "Asura",
-      "kind": "planetary",
-      "typeLabel": "Planetary Port",
-      "maxPad": "L",
-      "distanceLy": 22.2922045301155,
-      "arrivalLs": 3183.268253,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53426,
-      "demand": 60,
-      "marketUpdatedAt": "2026-12-31T15:06:52.000Z"
-    },
-    {
       "id": "3703725056",
       "station": "QBY-B5Q",
       "callsign": "QBY-B5Q",
@@ -5819,6 +5804,21 @@
       "sellPrice": 51572,
       "demand": 250,
       "marketUpdatedAt": "2026-10-19T00:41:00.000Z"
+    },
+    {
+      "id": "128677255",
+      "station": "Sanctuary",
+      "system": "Asura",
+      "kind": "planetary",
+      "typeLabel": "Planetary Port",
+      "maxPad": "L",
+      "distanceLy": 22.2922045301155,
+      "arrivalLs": 3183.268253,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53426,
+      "demand": 60,
+      "marketUpdatedAt": "2026-12-31T15:06:52.000Z"
     },
     {
       "id": "3704665856",
@@ -6016,7 +6016,7 @@
       "supply": 13036,
       "sellPrice": null,
       "demand": 0,
-      "marketUpdatedAt": "2026-12-31T15:25:27.000Z"
+      "marketUpdatedAt": "2026-12-31T17:25:27.000Z"
     },
     {
       "id": "3700076032",
