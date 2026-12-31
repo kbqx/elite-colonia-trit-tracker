@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T22:30:00.000Z",
+  "generatedAt": "2026-12-31T23:01:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -440,12 +440,12 @@
       "typeLabel": "Settlement",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 3716.609512,
+      "arrivalLs": 3704.483528,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 56470,
       "demand": 359,
-      "marketUpdatedAt": "2026-12-24T05:04:51.000Z"
+      "marketUpdatedAt": "2026-12-31T21:54:26.000Z"
     },
     {
       "id": "3811460352",
@@ -802,21 +802,6 @@
       "marketUpdatedAt": "2026-10-22T23:06:53.000Z"
     },
     {
-      "id": "3811459328",
-      "station": "Alvarado Synthetics Complex",
-      "system": "Colonia",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 0,
-      "arrivalLs": 3701.817031,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 53781,
-      "demand": 359,
-      "marketUpdatedAt": "2026-12-24T04:51:30.000Z"
-    },
-    {
       "id": "3811460608",
       "station": "Flores Industrial Moulding",
       "system": "Colonia",
@@ -967,6 +952,21 @@
       "marketUpdatedAt": "2025-04-27T00:54:07.000Z"
     },
     {
+      "id": "3811459328",
+      "station": "Alvarado Synthetics Complex",
+      "system": "Colonia",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 0,
+      "arrivalLs": 3701.817031,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 53781,
+      "demand": 359,
+      "marketUpdatedAt": "2026-12-24T04:51:30.000Z"
+    },
+    {
       "id": "3810701056",
       "station": "Otto's Foundry",
       "system": "Colonia",
@@ -1019,12 +1019,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1578.429684,
+      "arrivalLs": 1578.240359,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
-      "demand": 73,
-      "marketUpdatedAt": "2026-12-31T21:17:29.000Z"
+      "demand": 61,
+      "marketUpdatedAt": "2026-12-31T22:27:16.000Z"
     },
     {
       "id": "3700353792",
@@ -2303,7 +2303,7 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 8.88143472714291,
-      "arrivalLs": 26.025917,
+      "arrivalLs": 25.999729,
       "buyPrice": 53764,
       "supply": 48,
       "sellPrice": 53061,
@@ -4159,24 +4159,6 @@
       "marketUpdatedAt": "2026-11-29T16:30:12.000Z"
     },
     {
-      "id": "3707600128",
-      "station": "Q9N-82L",
-      "callsign": "Q9N-82L",
-      "dockingAccess": "Friends",
-      "carrierClass": "drake",
-      "system": "Eol Prou WI-W b17-2",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 14.8827776410353,
-      "arrivalLs": 852.195937,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 2565,
-      "demand": 1000,
-      "marketUpdatedAt": "2026-11-30T02:26:59.000Z"
-    },
-    {
       "id": "3710057216",
       "station": "BAREAN",
       "callsign": "T5B-N7Z",
@@ -4193,6 +4175,24 @@
       "sellPrice": 104030,
       "demand": 836,
       "marketUpdatedAt": "2026-09-17T19:47:44.000Z"
+    },
+    {
+      "id": "3707600128",
+      "station": "Q9N-82L",
+      "callsign": "Q9N-82L",
+      "dockingAccess": "Friends",
+      "carrierClass": "drake",
+      "system": "Eol Prou WI-W b17-2",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 14.8827776410353,
+      "arrivalLs": 852.195937,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 2565,
+      "demand": 1000,
+      "marketUpdatedAt": "2026-11-30T02:26:59.000Z"
     },
     {
       "id": "3702499584",
@@ -5708,12 +5708,12 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3183.821916,
+      "arrivalLs": 3181.352373,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 2565,
       "demand": 1124,
-      "marketUpdatedAt": "2026-12-31T05:05:25.000Z"
+      "marketUpdatedAt": "2026-12-31T22:34:57.000Z"
     },
     {
       "id": "3708657408",
@@ -5777,12 +5777,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3182.75582,
+      "arrivalLs": 3181.366392,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 53426,
-      "demand": 60,
-      "marketUpdatedAt": "2026-12-31T17:50:52.000Z"
+      "sellPrice": 53440,
+      "demand": 64,
+      "marketUpdatedAt": "2026-12-31T22:31:16.000Z"
     },
     {
       "id": "3703725056",
@@ -6616,21 +6616,6 @@
       "marketUpdatedAt": "2026-12-30T03:59:32.000Z"
     },
     {
-      "id": "3920830208",
-      "station": "Oliveira Genetics Exploration",
-      "system": "Carcosa",
-      "kind": "planetary",
-      "typeLabel": "Settlement",
-      "maxPad": "L",
-      "distanceLy": 36.3891322418177,
-      "arrivalLs": 9683.454,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 57626,
-      "demand": 691,
-      "marketUpdatedAt": "2026-12-21T05:19:18.000Z"
-    },
-    {
       "id": "3920836352",
       "station": "Wells Astrophysics Installation",
       "system": "Carcosa",
@@ -6674,6 +6659,21 @@
       "sellPrice": 57664,
       "demand": 428,
       "marketUpdatedAt": "2026-12-30T16:12:37.000Z"
+    },
+    {
+      "id": "3920830208",
+      "station": "Oliveira Genetics Exploration",
+      "system": "Carcosa",
+      "kind": "planetary",
+      "typeLabel": "Settlement",
+      "maxPad": "L",
+      "distanceLy": 36.3891322418177,
+      "arrivalLs": 9683.454,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 57626,
+      "demand": 691,
+      "marketUpdatedAt": "2026-12-21T05:19:18.000Z"
     },
     {
       "id": "3920832256",
