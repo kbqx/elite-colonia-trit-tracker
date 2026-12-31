@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T20:01:00.000Z",
+  "generatedAt": "2026-12-31T20:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1622,12 +1622,12 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 4.4983721013829,
-      "arrivalLs": 1044.002603,
+      "arrivalLs": 1045.297252,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 2565,
-      "demand": 5727,
-      "marketUpdatedAt": "2026-12-31T12:05:06.000Z"
+      "demand": 5461,
+      "marketUpdatedAt": "2026-12-31T17:52:13.000Z"
     },
     {
       "id": "3704732160",
