@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T21:01:00.000Z",
+  "generatedAt": "2026-12-31T21:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -4670,7 +4670,7 @@
       "typeLabel": "Coriolis Starport",
       "maxPad": "L",
       "distanceLy": 16.1253936482958,
-      "arrivalLs": 353.953313,
+      "arrivalLs": 353.90376,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 57700,
@@ -5033,12 +5033,12 @@
       "typeLabel": "Asteroid base",
       "maxPad": "L",
       "distanceLy": 18.5187299611771,
-      "arrivalLs": 224.517636,
+      "arrivalLs": 224.60475,
       "buyPrice": 57703,
-      "supply": 5,
+      "supply": 23,
       "sellPrice": 56943,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-31T11:00:38.000Z"
+      "marketUpdatedAt": "2026-12-31T12:38:56.000Z"
     },
     {
       "id": "3703429120",
