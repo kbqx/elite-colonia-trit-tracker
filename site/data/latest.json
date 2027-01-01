@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T17:01:00.000Z",
+  "generatedAt": "2027-01-01T17:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1831,6 +1831,24 @@
       "marketUpdatedAt": "2027-01-01T04:56:13.000Z"
     },
     {
+      "id": "3707012096",
+      "station": "RAHMAS REACH",
+      "callsign": "VZV-21F",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Ogmar",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 8.62460370466377,
+      "arrivalLs": 0,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 2565,
+      "demand": 1000,
+      "marketUpdatedAt": "2026-12-07T14:20:37.000Z"
+    },
+    {
       "id": "3921008128",
       "station": "Chauhan Genetics Institution",
       "system": "Ogmar",
@@ -1861,24 +1879,6 @@
       "marketUpdatedAt": "2026-12-24T16:33:20.000Z"
     },
     {
-      "id": "3707012096",
-      "station": "RAHMAS REACH",
-      "callsign": "VZV-21F",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Ogmar",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 8.62460370466377,
-      "arrivalLs": 0,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 2565,
-      "demand": 1000,
-      "marketUpdatedAt": "2026-12-07T14:20:37.000Z"
-    },
-    {
       "id": "3921005312",
       "station": "Lewis Defence Site",
       "system": "Ogmar",
@@ -1892,6 +1892,21 @@
       "sellPrice": 54561,
       "demand": 188,
       "marketUpdatedAt": "2026-11-19T23:50:25.000Z"
+    },
+    {
+      "id": "128843832",
+      "station": "Whirling Station",
+      "system": "Ogmar",
+      "kind": "orbital",
+      "typeLabel": "Coriolis Starport",
+      "maxPad": "L",
+      "distanceLy": 8.62460370466377,
+      "arrivalLs": 23.715223,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 56806,
+      "demand": 569,
+      "marketUpdatedAt": "2027-01-01T16:46:07.000Z"
     },
     {
       "id": "3921006080",
@@ -1924,19 +1939,22 @@
       "marketUpdatedAt": "2026-11-16T02:12:28.000Z"
     },
     {
-      "id": "128843832",
-      "station": "Whirling Station",
+      "id": "3702445824",
+      "station": "Sons of Jamis",
+      "callsign": "C1U-1TJ",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
       "system": "Ogmar",
-      "kind": "orbital",
-      "typeLabel": "Coriolis Starport",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 8.62460370466377,
-      "arrivalLs": 23.712822,
+      "arrivalLs": 520.43281,
       "buyPrice": null,
       "supply": 0,
-      "sellPrice": 56806,
-      "demand": 569,
-      "marketUpdatedAt": "2027-01-01T14:56:37.000Z"
+      "sellPrice": 51294,
+      "demand": 440,
+      "marketUpdatedAt": "2025-09-08T23:55:47.000Z"
     },
     {
       "id": "3921008640",
@@ -2042,24 +2060,6 @@
       "sellPrice": 53675,
       "demand": 124,
       "marketUpdatedAt": "2026-12-23T02:34:41.000Z"
-    },
-    {
-      "id": "3702445824",
-      "station": "Sons of Jamis",
-      "callsign": "C1U-1TJ",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Ogmar",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 8.62460370466377,
-      "arrivalLs": 520.43281,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 51294,
-      "demand": 440,
-      "marketUpdatedAt": "2025-09-08T23:55:47.000Z"
     },
     {
       "id": "3702588672",
@@ -3596,7 +3596,7 @@
       "typeLabel": "Planetary Outpost",
       "maxPad": "L",
       "distanceLy": 10.2365097964345,
-      "arrivalLs": 2421.872988,
+      "arrivalLs": 2421.941385,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53794,
@@ -5384,7 +5384,7 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 19.6307963175848,
-      "arrivalLs": 1471.918868,
+      "arrivalLs": 1471.880151,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53535,
