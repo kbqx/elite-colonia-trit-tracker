@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T04:01:00.000Z",
+  "generatedAt": "2027-01-01T04:31:00.000Z",
   "source": "spansh",
   "referenceSystem": "Colonia",
   "commodity": "Tritium",
@@ -1037,12 +1037,12 @@
       "typeLabel": "Orbis Starport",
       "maxPad": "L",
       "distanceLy": 0,
-      "arrivalLs": 1578.385632,
+      "arrivalLs": 1578.10469,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 55744,
-      "demand": 64,
-      "marketUpdatedAt": "2027-01-01T02:50:09.000Z"
+      "demand": 65,
+      "marketUpdatedAt": "2027-01-01T04:06:59.000Z"
     },
     {
       "id": "3700353792",
@@ -5053,10 +5053,10 @@
       "distanceLy": 18.5187299611771,
       "arrivalLs": 224.415128,
       "buyPrice": 57703,
-      "supply": 23,
+      "supply": 188,
       "sellPrice": 56943,
       "demand": 1,
-      "marketUpdatedAt": "2026-12-31T12:38:56.000Z"
+      "marketUpdatedAt": "2027-01-01T03:33:36.000Z"
     },
     {
       "id": "3703429120",
@@ -5726,12 +5726,12 @@
       "typeLabel": "Drake-Class Carrier",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3181.352373,
+      "arrivalLs": 3180.565919,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 2565,
       "demand": 1124,
-      "marketUpdatedAt": "2026-12-31T22:34:57.000Z"
+      "marketUpdatedAt": "2027-01-01T03:55:15.000Z"
     },
     {
       "id": "3708657408",
@@ -5795,12 +5795,12 @@
       "typeLabel": "Planetary Port",
       "maxPad": "L",
       "distanceLy": 22.2922045301155,
-      "arrivalLs": 3180.631577,
+      "arrivalLs": 3180.560361,
       "buyPrice": null,
       "supply": 0,
       "sellPrice": 53440,
       "demand": 64,
-      "marketUpdatedAt": "2027-01-01T03:01:35.000Z"
+      "marketUpdatedAt": "2027-01-01T04:01:10.000Z"
     },
     {
       "id": "3703725056",
@@ -6508,24 +6508,6 @@
       "marketUpdatedAt": "2026-12-20T14:22:57.000Z"
     },
     {
-      "id": "3714851072",
-      "station": "H9T-NKJ",
-      "callsign": "H9T-NKJ",
-      "dockingAccess": "All",
-      "carrierClass": "drake",
-      "system": "Los",
-      "kind": "carrier",
-      "typeLabel": "Drake-Class Carrier",
-      "maxPad": "L",
-      "distanceLy": 34.1480290884408,
-      "arrivalLs": 0,
-      "buyPrice": null,
-      "supply": 0,
-      "sellPrice": 45150,
-      "demand": 3616,
-      "marketUpdatedAt": "2026-11-24T03:11:23.000Z"
-    },
-    {
       "id": "3703274496",
       "station": "X8T-3VT",
       "callsign": "X8T-3VT",
@@ -6542,6 +6524,24 @@
       "sellPrice": 2128,
       "demand": 1930,
       "marketUpdatedAt": "2020-07-03T19:59:18.000Z"
+    },
+    {
+      "id": "3714851072",
+      "station": "H9T-NKJ",
+      "callsign": "H9T-NKJ",
+      "dockingAccess": "All",
+      "carrierClass": "drake",
+      "system": "Los",
+      "kind": "carrier",
+      "typeLabel": "Drake-Class Carrier",
+      "maxPad": "L",
+      "distanceLy": 34.1480290884408,
+      "arrivalLs": 0,
+      "buyPrice": null,
+      "supply": 0,
+      "sellPrice": 45150,
+      "demand": 3616,
+      "marketUpdatedAt": "2026-11-24T03:11:23.000Z"
     },
     {
       "id": "3700974848",
